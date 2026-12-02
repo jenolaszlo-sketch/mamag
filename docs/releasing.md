@@ -35,6 +35,11 @@ Zhinu runtime phase.
 
 ## Exact-source release handoff
 
+The Zhinu publisher workflows are disabled in Mamag pending the separately
+authorized publisher cutover. The release procedure below describes the
+existing controls. Review the NuGet trusted publishing configuration for
+the new repository URL before enabling publication.
+
 Publication remains unauthorized during ZG-RQ-02. RG-02 is OWNER DECISION REQUIRED;
 the owner explicitly requested no live protection-policy changes. Current owner
 self-review is a manual checkpoint, not independent approval.

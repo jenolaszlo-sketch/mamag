@@ -2,6 +2,12 @@
 
 Mamag combines the Zhinu durable workflow engine with the Fuwen typed workflow language, compiler, and execution adapters.
 
+Clone the repository for combined development.
+
+```bash
+git clone https://github.com/jenolaszlo-sketch/mamag.git
+```
+
 Open [Mamag.slnx](Mamag.slnx) for combined development. Zhinu keeps its projects at the repository root. Fuwen lives under [components/fuwen](components/fuwen/README.md). The component solutions remain available for focused development and qualification.
 
 With the .NET 10 SDK, the .NET 8 and .NET 10 runtimes, and PowerShell 7 installed, run the combined validation from the repository root.
@@ -16,11 +22,11 @@ Develop on main after integration review. [Mamag integration CI](.github/workflo
 
 ## Penghou.Zhinu
 
-[![CI](https://github.com/jenolaszlo-sketch/penghou-zhinu/actions/workflows/ci.yml/badge.svg)](https://github.com/jenolaszlo-sketch/penghou-zhinu/actions/workflows/ci.yml)
+[![CI](https://github.com/jenolaszlo-sketch/mamag/actions/workflows/ci.yml/badge.svg)](https://github.com/jenolaszlo-sketch/mamag/actions/workflows/ci.yml)
 [![NuGet Core](https://img.shields.io/nuget/vpre/Penghou.Zhinu?label=NuGet%20Core)](https://www.nuget.org/packages/Penghou.Zhinu)
 [![NuGet SQLite](https://img.shields.io/nuget/vpre/Penghou.Zhinu.Sqlite?label=NuGet%20SQLite)](https://www.nuget.org/packages/Penghou.Zhinu.Sqlite)
 [![NuGet Hosting](https://img.shields.io/nuget/vpre/Penghou.Zhinu.Hosting?label=NuGet%20Hosting)](https://www.nuget.org/packages/Penghou.Zhinu.Hosting)
-[![License](https://img.shields.io/github/license/jenolaszlo-sketch/penghou-zhinu)](LICENSE)
+[![License](https://img.shields.io/github/license/jenolaszlo-sketch/mamag)](LICENSE)
 
 Penghou.Zhinu is a lightweight, embedded durable workflow engine for .NET. It
 persists workflow and step state in SQLite, allowing applications to recover
@@ -92,7 +98,7 @@ dotnet add package Penghou.Zhinu.Hosting --prerelease
 These commands select the latest published preview. The authorization APIs
 below require `0.2.0-preview.1` or later; a `main` push and ordinary CI do not
 publish NuGet packages. See [release and upgrade instructions](docs/releasing.md)
-for the input-free publish workflow and schema migration.
+for publication status, release workflow details, and schema migration.
 
 ## Five-minute quick start
 
