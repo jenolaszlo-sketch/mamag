@@ -18,7 +18,13 @@ pwsh -File eng/Test-Mamag.ps1
 
 This command verifies the signed public Zhinu dependency, restores and builds the combined solution, and runs formatting checks and both component test suites. The combined restore uses the Fuwen NuGet configuration to keep the dependency on the published Zhinu packages. Component projects still use their own build properties and package versions.
 
-Develop on main after integration review. [Mamag integration CI](.github/workflows/mamag-integration.yml) runs combined validation on Ubuntu and Windows and retains Fuwen package-consumer checks. The [Zhinu CI and qualification workflow](.github/workflows/ci.yml) and the existing [release controls](docs/releasing.md) continue to govern Zhinu releases. Fuwen's imported workflow definitions and qualification records remain in its subtree.
+Use `-Component Zhinu` or `-Component Fuwen` for focused source validation. For the full qualification, install Python alongside the SDKs and run the following command. Install the .NET 8 and .NET 10 SDKs for the package-consumer stage so both platform apphost packs are available.
+
+```powershell
+pwsh -File eng/Invoke-MamagQualification.ps1
+```
+
+[Qualification guide](docs/qualification-lifecycle.md) · [Hosted CI](.github/workflows/ci.yml) · [Release controls](docs/releasing.md)
 
 ## Penghou.Zhinu
 

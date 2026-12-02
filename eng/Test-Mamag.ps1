@@ -1,5 +1,8 @@
 [CmdletBinding()]
 param(
+    [ValidateSet('All', 'Zhinu', 'Fuwen')]
+    [string] $Component = 'All',
+
     [string] $ResultsDirectory
 )
 
@@ -19,12 +22,11 @@ function Invoke-DotNet {
     }
 }
 
-Push-Location $repository
-try {
+function Restore-WithPublicZhinu([string] $Solution) {
     $receiptPath = Join-Path $results 'zhinu-public-baseline.json'
     & "$fuwen/eng/Verify-PublicZhinuBaseline.ps1" -OutputDirectory (Join-Path $results 'public-zhinu') -ReceiptPath $receiptPath
     $baseline = Get-Content -LiteralPath $receiptPath -Raw | ConvertFrom-Json
-    Invoke-DotNet restore Mamag.slnx --configfile components/fuwen/NuGet.config --force
+    Invoke-DotNet restore $Solution --configfile components/fuwen/NuGet.config --force
 
     $fuwenProjects = @(
         'src/Penghou.Fuwen.Zhinu'
@@ -52,16 +54,25 @@ try {
             }
         }
     }
+}
 
-    Invoke-DotNet build Mamag.slnx -c Release --no-restore
-    $suites = [ordered]@{
-        zhinu = 'Penghou.Zhinu.slnx'
-        fuwen = 'components/fuwen/Penghou.Fuwen.slnx'
+$suites = [ordered]@{}
+if ($Component -ne 'Fuwen') { $suites['zhinu'] = 'Penghou.Zhinu.slnx' }
+if ($Component -ne 'Zhinu') { $suites['fuwen'] = 'components/fuwen/Penghou.Fuwen.slnx' }
+$buildSolution = if ($Component -eq 'All') { 'Mamag.slnx' } else { @($suites.Values)[0] }
+
+Push-Location $repository
+try {
+    if ($Component -eq 'Zhinu') {
+        Invoke-DotNet restore $buildSolution
+    } else {
+        Restore-WithPublicZhinu $buildSolution
     }
-    foreach ($component in $suites.Keys) {
-        $solution = $suites[$component]
+    Invoke-DotNet build $buildSolution -c Release --no-restore
+    foreach ($suite in $suites.Keys) {
+        $solution = $suites[$suite]
         Invoke-DotNet format $solution --verify-no-changes --no-restore
-        Invoke-DotNet test $solution -c Release --no-build --no-restore --logger trx --logger 'console;verbosity=normal' --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory (Join-Path $results $component)
+        Invoke-DotNet test $solution -c Release --no-build --no-restore --logger trx --logger 'console;verbosity=normal' --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory (Join-Path $results $suite)
     }
 }
 finally {
