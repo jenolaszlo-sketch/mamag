@@ -1,4 +1,20 @@
-# Penghou.Zhinu
+# Mamag
+
+Mamag combines the Zhinu durable workflow engine with the Fuwen typed workflow language, compiler, and execution adapters.
+
+Open [Mamag.slnx](Mamag.slnx) for combined development. Zhinu keeps its projects at the repository root. Fuwen lives under [components/fuwen](components/fuwen/README.md). The component solutions remain available for focused development and qualification.
+
+With the .NET 10 SDK, the .NET 8 and .NET 10 runtimes, and PowerShell 7 installed, run the combined validation from the repository root.
+
+```powershell
+pwsh -File eng/Test-Mamag.ps1
+```
+
+This command verifies the signed public Zhinu dependency, restores and builds the combined solution, and runs formatting checks and both component test suites. The combined restore uses the Fuwen NuGet configuration to keep the dependency on the published Zhinu packages. Component projects still use their own build properties and package versions.
+
+Develop on main after integration review. [Mamag integration CI](.github/workflows/mamag-integration.yml) runs combined validation on Ubuntu and Windows and retains Fuwen package-consumer checks. The [Zhinu CI and qualification workflow](.github/workflows/ci.yml) and the existing [release controls](docs/releasing.md) continue to govern Zhinu releases. Fuwen's imported workflow definitions and qualification records remain in its subtree.
+
+## Penghou.Zhinu
 
 [![CI](https://github.com/jenolaszlo-sketch/penghou-zhinu/actions/workflows/ci.yml/badge.svg)](https://github.com/jenolaszlo-sketch/penghou-zhinu/actions/workflows/ci.yml)
 [![NuGet Core](https://img.shields.io/nuget/vpre/Penghou.Zhinu?label=NuGet%20Core)](https://www.nuget.org/packages/Penghou.Zhinu)
