@@ -1,0 +1,1374 @@
+#nullable enable
+abstract Penghou.Fuwen.InferenceTurnResult.IsToolCall.get -> bool
+const Penghou.Fuwen.InferenceConversationMessage.MaximumTextUtf8Bytes = 65536 -> int
+const Penghou.Fuwen.InferenceConversationMessage.MaximumToolCallIdUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceFeatureManifest.MaximumBindings = 256 -> int
+const Penghou.Fuwen.InferenceFeatureManifest.MaximumVersions = 32 -> int
+const Penghou.Fuwen.InferenceFinalCandidateResult.MaximumCandidateUtf8Bytes = 262144 -> int
+const Penghou.Fuwen.InferenceLimitSet.MaximumDimensions = 16 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.CurrentSemantics = "fuwen-inference-protocol/v1" -> string!
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumFailureCodeUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumInteractionIdUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumOperationIdUtf8Bytes = 512 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumOperations = 256 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumProtectedPayloads = 64 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumSemanticsUtf8Bytes = 128 -> int
+const Penghou.Fuwen.InferenceProtocolEvidence.MaximumToolOutcomes = 256 -> int
+const Penghou.Fuwen.InferenceReadToolRequest.MaximumOperationKeyUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceReadToolRequest.MaximumScopeUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceToolCallProposal.MaximumArgumentsUtf8Bytes = 65536 -> int
+const Penghou.Fuwen.InferenceToolCallProposal.MaximumCallIdUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceTurnRequest.MaximumInteractionIdUtf8Bytes = 256 -> int
+const Penghou.Fuwen.InferenceTurnRequest.MaximumMessages = 64 -> int
+const Penghou.Fuwen.InferenceTurnRequest.MaximumProposals = 16 -> int
+const Penghou.Fuwen.ProtectedPayloadReference.MaximumIdentityUtf8Bytes = 256 -> int
+const Penghou.Fuwen.ProtectedPayloadReference.MaximumPayloadIdUtf8Bytes = 512 -> int
+const Penghou.Fuwen.WorkflowGroupManifest.ContractVersion = "fuwen-group-manifest/v1" -> string!
+override Penghou.Fuwen.InferenceFinalCandidateResult.IsToolCall.get -> bool
+override Penghou.Fuwen.InferenceToolCallTurnResult.IsToolCall.get -> bool
+Penghou.Fuwen.DeterministicFakeReadToolExecutor
+Penghou.Fuwen.DeterministicFakeReadToolExecutor.DeterministicFakeReadToolExecutor() -> void
+Penghou.Fuwen.DeterministicFakeReadToolExecutor.ExecuteAsync(Penghou.Fuwen.InferenceReadToolRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceReadToolResult!>
+Penghou.Fuwen.DeterministicFakeReadToolExecutor.ObservedRequests.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceReadToolRequest!>!
+Penghou.Fuwen.DeterministicFakeReadToolExecutor.Register(Penghou.Fuwen.DescriptorReference! tool, System.Func<Penghou.Fuwen.InferenceReadToolRequest!, Penghou.Fuwen.InferenceReadToolResult!>! handler) -> Penghou.Fuwen.DeterministicFakeReadToolExecutor!
+Penghou.Fuwen.DeterministicFakeReadToolExecutor.RegisterSuccess(Penghou.Fuwen.DescriptorReference! tool, Penghou.Fuwen.RuntimeValue! output) -> Penghou.Fuwen.DeterministicFakeReadToolExecutor!
+Penghou.Fuwen.DeterministicFakeTurnExecutor
+Penghou.Fuwen.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(System.Collections.Generic.IEnumerable<Penghou.Fuwen.InferenceTurnResult!>! script) -> void
+Penghou.Fuwen.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(System.Func<Penghou.Fuwen.InferenceTurnRequest!, Penghou.Fuwen.InferenceTurnResult!>! responder) -> void
+Penghou.Fuwen.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(bool supportsHardCompletionTokenLimit, System.Collections.Generic.IEnumerable<Penghou.Fuwen.InferenceTurnResult!>! script) -> void
+Penghou.Fuwen.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(bool supportsHardCompletionTokenLimit, System.Func<Penghou.Fuwen.InferenceTurnRequest!, Penghou.Fuwen.InferenceTurnResult!>! responder) -> void
+Penghou.Fuwen.DeterministicFakeTurnExecutor.ExecuteTurnAsync(Penghou.Fuwen.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceTurnResult!>
+Penghou.Fuwen.DeterministicFakeTurnExecutor.ObservedRequests.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceTurnRequest!>!
+Penghou.Fuwen.DeterministicFakeTurnExecutor.PreflightTurnDetailed(Penghou.Fuwen.InferenceExecutionRequirement! requirement) -> Penghou.Fuwen.InferencePreflightReport!
+Penghou.Fuwen.DeterministicFakeTurnExecutor.TurnFeatureManifest.get -> Penghou.Fuwen.InferenceFeatureManifest!
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore.DirectoryWorkflowDefinitionStore(string! directory) -> void
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionDocument?>
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore.ReadGroupedAsync(string! fingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.GroupedWorkflowDefinitionDocument?>
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore.StoreAsync(Penghou.Fuwen.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionWriteDisposition>
+Penghou.Fuwen.DirectoryWorkflowDefinitionStore.StoreGroupedAsync(Penghou.Fuwen.GroupedWorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionWriteDisposition>
+Penghou.Fuwen.ExecutionFailureCode.AmbiguousOperation = 27 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.BudgetUnknown = 26 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.CostLimitExceeded = 24 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ModelCallLimitExceeded = 21 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.PayloadLimitExceeded = 25 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.PerCallLimitExceeded = 28 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.TokenLimitExceeded = 23 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ToolCallLimitExceeded = 22 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.TurnLimitExceeded = 20 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.Unknown = 29 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.GroupedWorkflowDefinitionDocument
+Penghou.Fuwen.GroupedWorkflowDefinitionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Penghou.Fuwen.GroupedWorkflowDefinitionDocument.Definition.get -> Penghou.Fuwen.WorkflowDefinitionDocument!
+Penghou.Fuwen.GroupedWorkflowDefinitionDocument.Fingerprint.get -> string!
+Penghou.Fuwen.GroupedWorkflowDefinitionDocument.Groups.get -> Penghou.Fuwen.WorkflowGroupManifest!
+Penghou.Fuwen.IGroupedWorkflowDefinitionStore
+Penghou.Fuwen.IGroupedWorkflowDefinitionStore.ReadGroupedAsync(string! fingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.GroupedWorkflowDefinitionDocument?>
+Penghou.Fuwen.IGroupedWorkflowDefinitionStore.StoreGroupedAsync(Penghou.Fuwen.GroupedWorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionWriteDisposition>
+Penghou.Fuwen.IInferenceEvidenceSink
+Penghou.Fuwen.IInferenceEvidenceSink.RecordAsync(Penghou.Fuwen.InferenceProtocolEvidence! evidence, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.IInferenceReadToolExecutor
+Penghou.Fuwen.IInferenceReadToolExecutor.ExecuteAsync(Penghou.Fuwen.InferenceReadToolRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceReadToolResult!>
+Penghou.Fuwen.IInferenceTurnExecutor
+Penghou.Fuwen.IInferenceTurnExecutor.ExecuteTurnAsync(Penghou.Fuwen.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceTurnResult!>
+Penghou.Fuwen.IInferenceTurnExecutorManifest
+Penghou.Fuwen.IInferenceTurnExecutorManifest.PreflightTurnDetailed(Penghou.Fuwen.InferenceExecutionRequirement! requirement) -> Penghou.Fuwen.InferencePreflightReport!
+Penghou.Fuwen.IInferenceTurnExecutorManifest.TurnFeatureManifest.get -> Penghou.Fuwen.InferenceFeatureManifest!
+Penghou.Fuwen.InferenceConversationMessage
+Penghou.Fuwen.InferenceConversationMessage.InferenceConversationMessage(Penghou.Fuwen.InferenceTurnRole role, string! text, string? toolCallId = null, Penghou.Fuwen.DescriptorReference? tool = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolCallProposal!>? toolCalls = null) -> void
+Penghou.Fuwen.InferenceConversationMessage.Role.get -> Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceConversationMessage.Text.get -> string!
+Penghou.Fuwen.InferenceConversationMessage.Tool.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.InferenceConversationMessage.ToolCallId.get -> string?
+Penghou.Fuwen.InferenceConversationMessage.ToolCalls.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolCallProposal!>?
+Penghou.Fuwen.InferenceConversationMessage.ToolName.get -> string?
+Penghou.Fuwen.InferenceExecutionRequirement.InferenceExecutionRequirement(Penghou.Fuwen.DescriptorReference! profile, Penghou.Fuwen.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools, bool hasContextInputs, Penghou.Fuwen.InferenceModality? modality, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>? toolRequirements = null, Penghou.Fuwen.InferenceLimitSet? limits = null, Penghou.Fuwen.InferenceRecoveryQuality minimumRecoveryQuality = Penghou.Fuwen.InferenceRecoveryQuality.Unsupported, int? maximumContextPayloadUtf8Bytes = null, bool requiresExactUsageEvidence = false, bool requiresExactPricingEvidence = false, bool requiresStructuredOutput = false) -> void
+Penghou.Fuwen.InferenceExecutionRequirement.InferenceExecutionRequirement(bool requiresHardCompletionTokenLimit, Penghou.Fuwen.DescriptorReference! profile, Penghou.Fuwen.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools, bool hasContextInputs, Penghou.Fuwen.InferenceModality? modality, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>? toolRequirements = null, Penghou.Fuwen.InferenceLimitSet? limits = null, Penghou.Fuwen.InferenceRecoveryQuality minimumRecoveryQuality = Penghou.Fuwen.InferenceRecoveryQuality.Unsupported, int? maximumContextPayloadUtf8Bytes = null, bool requiresExactUsageEvidence = false, bool requiresExactPricingEvidence = false, bool requiresStructuredOutput = false) -> void
+Penghou.Fuwen.InferenceExecutionRequirement.Limits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.InferenceExecutionRequirement.MaximumContextPayloadUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceExecutionRequirement.MinimumRecoveryQuality.get -> Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceExecutionRequirement.Modality.get -> Penghou.Fuwen.InferenceModality?
+Penghou.Fuwen.InferenceExecutionRequirement.PromptForm.get -> Penghou.Fuwen.InferencePromptForm
+Penghou.Fuwen.InferenceExecutionRequirement.RequiresExactPricingEvidence.get -> bool
+Penghou.Fuwen.InferenceExecutionRequirement.RequiresExactUsageEvidence.get -> bool
+Penghou.Fuwen.InferenceExecutionRequirement.RequiresStructuredOutput.get -> bool
+Penghou.Fuwen.InferenceExecutionRequirement.RequiresHardCompletionTokenLimit.get -> bool
+Penghou.Fuwen.InferenceExecutionRequirement.ToolRequirements.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>!
+Penghou.Fuwen.InferenceFeatureManifest
+Penghou.Fuwen.InferenceFeatureManifest.InferenceFeatureManifest(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferencePromptForm>! supportedPromptForms, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceModality>! supportedModalities, bool supportsContextDelivery, int? maximumContextPayloadUtf8Bytes, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolEffect>! supportedToolEffects, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceLimit!>! supportedLimits, Penghou.Fuwen.InferenceRecoveryQuality recoveryQuality, Penghou.Fuwen.InferenceUsageQuality usageQuality, Penghou.Fuwen.InferencePricingQuality pricingQuality, bool supportsStructuredOutput = true, bool supportsSyntheticStructuredOutput = false, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? profiles = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? promptTemplates = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools = null, System.Collections.Generic.IReadOnlyList<string!>? workflowPromptDigests = null) -> void
+Penghou.Fuwen.InferenceFeatureManifest.InferenceFeatureManifest(bool supportsHardCompletionTokenLimit, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferencePromptForm>! supportedPromptForms, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceModality>! supportedModalities, bool supportsContextDelivery, int? maximumContextPayloadUtf8Bytes, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolEffect>! supportedToolEffects, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceLimit!>! supportedLimits, Penghou.Fuwen.InferenceRecoveryQuality recoveryQuality, Penghou.Fuwen.InferenceUsageQuality usageQuality, Penghou.Fuwen.InferencePricingQuality pricingQuality, bool supportsStructuredOutput = true, bool supportsSyntheticStructuredOutput = false, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? profiles = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? promptTemplates = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools = null, System.Collections.Generic.IReadOnlyList<string!>? workflowPromptDigests = null) -> void
+Penghou.Fuwen.InferenceFeatureManifest.MaximumContextPayloadUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceFeatureManifest.Preflight(Penghou.Fuwen.InferenceExecutionRequirement! requirement) -> Penghou.Fuwen.InferencePreflightReport!
+Penghou.Fuwen.InferenceFeatureManifest.PricingQuality.get -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferenceFeatureManifest.Profiles.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.InferenceFeatureManifest.PromptTemplates.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.InferenceFeatureManifest.RecoveryQuality.get -> Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceFeatureManifest.SupportedLimits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.InferenceFeatureManifest.SupportedModalities.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceModality>!
+Penghou.Fuwen.InferenceFeatureManifest.SupportedPromptForms.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferencePromptForm>!
+Penghou.Fuwen.InferenceFeatureManifest.SupportedToolEffects.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolEffect>!
+Penghou.Fuwen.InferenceFeatureManifest.SupportsContextDelivery.get -> bool
+Penghou.Fuwen.InferenceFeatureManifest.SupportsHardCompletionTokenLimit.get -> bool
+Penghou.Fuwen.InferenceFeatureManifest.SupportsStructuredOutput.get -> bool
+Penghou.Fuwen.InferenceFeatureManifest.SupportsSyntheticStructuredOutput.get -> bool
+Penghou.Fuwen.InferenceFeatureManifest.Tools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.InferenceFeatureManifest.UsageQuality.get -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceFeatureManifest.WorkflowPromptDigests.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.InferenceFinalCandidateResult
+Penghou.Fuwen.InferenceFinalCandidateResult.CandidateJson.get -> string!
+Penghou.Fuwen.InferenceFinalCandidateResult.InferenceFinalCandidateResult(string! candidateJson, Penghou.Fuwen.InferenceTurnUsage? usage = null) -> void
+Penghou.Fuwen.InferenceLimit
+Penghou.Fuwen.InferenceLimit.Dimension.get -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimit.InferenceLimit(Penghou.Fuwen.InferenceLimitDimension dimension, long maximum) -> void
+Penghou.Fuwen.InferenceLimit.Maximum.get -> long
+Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.CompletionTokens = 4 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.CostMicrounits = 7 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.DurationMilliseconds = 6 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.ModelCalls = 1 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.PromptTokens = 3 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.RetainedConversationBytes = 10 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.RetainedEvidenceBytes = 11 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.ToolArgumentBytes = 8 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.ToolCalls = 2 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.ToolResultBytes = 9 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.TotalTokens = 5 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitDimension.Turns = 0 -> Penghou.Fuwen.InferenceLimitDimension
+Penghou.Fuwen.InferenceLimitSet
+Penghou.Fuwen.InferenceLimitSet.GetMaximum(Penghou.Fuwen.InferenceLimitDimension dimension) -> long?
+Penghou.Fuwen.InferenceLimitSet.InferenceLimitSet(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceLimit!>? limits = null) -> void
+Penghou.Fuwen.InferenceLimitSet.Limits.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceLimit!>!
+Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationDisposition.Ambiguous = 3 -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationDisposition.Failed = 1 -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationDisposition.Reused = 2 -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationDisposition.Succeeded = 0 -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationEvidence
+Penghou.Fuwen.InferenceOperationEvidence.CompletionTokens.get -> int?
+Penghou.Fuwen.InferenceOperationEvidence.Cost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceOperationEvidence.Disposition.get -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceOperationEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceOperationEvidence.FailureCode.get -> string?
+Penghou.Fuwen.InferenceOperationEvidence.InferenceOperationEvidence(int ordinal, Penghou.Fuwen.InferenceOperationKind kind, string! operationId, Penghou.Fuwen.InferenceOperationDisposition disposition, bool mayHaveCommittedEffect = false, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Penghou.Fuwen.InferenceCostEvidence? cost = null, Penghou.Fuwen.InferenceUsageQuality usageQuality = Penghou.Fuwen.InferenceUsageQuality.Unknown, Penghou.Fuwen.InferencePricingQuality pricingQuality = Penghou.Fuwen.InferencePricingQuality.Unknown, long? durationMilliseconds = null, string? failureCode = null) -> void
+Penghou.Fuwen.InferenceOperationEvidence.Kind.get -> Penghou.Fuwen.InferenceOperationKind
+Penghou.Fuwen.InferenceOperationEvidence.MayHaveCommittedEffect.get -> bool
+Penghou.Fuwen.InferenceOperationEvidence.OperationId.get -> string!
+Penghou.Fuwen.InferenceOperationEvidence.Ordinal.get -> int
+Penghou.Fuwen.InferenceOperationEvidence.PricingQuality.get -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferenceOperationEvidence.PromptTokens.get -> int?
+Penghou.Fuwen.InferenceOperationEvidence.TotalTokens.get -> int?
+Penghou.Fuwen.InferenceOperationEvidence.UsageQuality.get -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceOperationKind
+Penghou.Fuwen.InferenceOperationKind.ModelTurn = 0 -> Penghou.Fuwen.InferenceOperationKind
+Penghou.Fuwen.InferenceOperationKind.ToolCall = 1 -> Penghou.Fuwen.InferenceOperationKind
+Penghou.Fuwen.InferenceOperationKind.Validation = 2 -> Penghou.Fuwen.InferenceOperationKind
+Penghou.Fuwen.InferencePreflight
+Penghou.Fuwen.InferencePreflightDiagnostic
+Penghou.Fuwen.InferencePreflightDiagnostic.Code.get -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnostic.InferencePreflightDiagnostic(Penghou.Fuwen.InferencePreflightDiagnosticCode code, string! message, bool isError = true, string? subject = null) -> void
+Penghou.Fuwen.InferencePreflightDiagnostic.IsError.get -> bool
+Penghou.Fuwen.InferencePreflightDiagnostic.Message.get -> string!
+Penghou.Fuwen.InferencePreflightDiagnostic.Subject.get -> string?
+Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.ContextDeliveryUnavailable = 3 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.ContextPayloadTooLarge = 4 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.LimitExceedsHostMaximum = 10 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.MissingProfileBinding = 5 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.MissingPromptTemplateBinding = 6 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.MissingWorkflowPromptBinding = 14 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.MissingToolBinding = 7 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.PricingEvidenceUnavailable = 13 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.RecoveryUnsupported = 11 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.StructuredOutputUnavailable = 2 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.UnsupportedLimit = 9 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.UnsupportedModality = 1 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.UnsupportedPromptForm = 0 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.UnsupportedToolEffect = 8 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.UsageEvidenceUnavailable = 12 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightDiagnosticCode.HardCompletionTokenLimitUnavailable = 15 -> Penghou.Fuwen.InferencePreflightDiagnosticCode
+Penghou.Fuwen.InferencePreflightReport
+Penghou.Fuwen.InferencePreflightReport.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferencePreflightDiagnostic!>!
+Penghou.Fuwen.InferencePreflightReport.EffectiveLimits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.InferencePreflightReport.Failure.get -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.InferencePreflightReport.IsExecutable.get -> bool
+Penghou.Fuwen.InferencePreflightReport.Manifest.get -> Penghou.Fuwen.InferenceFeatureManifest!
+Penghou.Fuwen.InferencePreflightReport.MatchedFeatures.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.InferencePreflightReport.MissingBindings.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.InferencePreflightReport.Requirement.get -> Penghou.Fuwen.InferenceExecutionRequirement!
+Penghou.Fuwen.InferencePreflightReportRenderer
+Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferencePricingQuality.Estimated = 1 -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferencePricingQuality.Exact = 2 -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferencePricingQuality.Unknown = 0 -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferencePromptForm
+Penghou.Fuwen.InferencePromptForm.RegisteredTemplate = 0 -> Penghou.Fuwen.InferencePromptForm
+Penghou.Fuwen.InferencePromptForm.WorkflowOwned = 1 -> Penghou.Fuwen.InferencePromptForm
+Penghou.Fuwen.InferenceProtocolEvidence
+Penghou.Fuwen.InferenceProtocolEvidence.CommitmentUncertainty.get -> bool
+Penghou.Fuwen.InferenceProtocolEvidence.CompletionTokens.get -> int?
+Penghou.Fuwen.InferenceProtocolEvidence.Cost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceProtocolEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceProtocolEvidence.EffectiveLimits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.InferenceProtocolEvidence.Failure.get -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.InferenceProtocolEvidence.InferenceProtocolEvidence(string! interactionId, Penghou.Fuwen.InferenceLimitSet! effectiveLimits, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceOperationEvidence!>! operations, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolOutcomeEvidence!>! toolOutcomes, int validationAttempts = 0, Penghou.Fuwen.InferenceRecoveryDisposition recoveryDisposition = Penghou.Fuwen.InferenceRecoveryDisposition.Fresh, bool commitmentUncertainty = false, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Penghou.Fuwen.InferenceUsageQuality usageQuality = Penghou.Fuwen.InferenceUsageQuality.Unknown, Penghou.Fuwen.InferenceCostEvidence? cost = null, Penghou.Fuwen.InferencePricingQuality pricingQuality = Penghou.Fuwen.InferencePricingQuality.Unknown, long? durationMilliseconds = null, Penghou.Fuwen.ExecutionFailure? failure = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ProtectedPayloadReference!>? protectedPayloads = null, string! semantics = "fuwen-inference-protocol/v1", bool operationsTruncated = false, bool toolOutcomesTruncated = false) -> void
+Penghou.Fuwen.InferenceProtocolEvidence.InteractionId.get -> string!
+Penghou.Fuwen.InferenceProtocolEvidence.Operations.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceOperationEvidence!>!
+Penghou.Fuwen.InferenceProtocolEvidence.OperationsTruncated.get -> bool
+Penghou.Fuwen.InferenceProtocolEvidence.PricingQuality.get -> Penghou.Fuwen.InferencePricingQuality
+Penghou.Fuwen.InferenceProtocolEvidence.PromptTokens.get -> int?
+Penghou.Fuwen.InferenceProtocolEvidence.ProtectedPayloads.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ProtectedPayloadReference!>!
+Penghou.Fuwen.InferenceProtocolEvidence.RecoveryDisposition.get -> Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceProtocolEvidence.Semantics.get -> string!
+Penghou.Fuwen.InferenceProtocolEvidence.ToolOutcomes.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolOutcomeEvidence!>!
+Penghou.Fuwen.InferenceProtocolEvidence.ToolOutcomesTruncated.get -> bool
+Penghou.Fuwen.InferenceProtocolEvidence.TotalTokens.get -> int?
+Penghou.Fuwen.InferenceProtocolEvidence.UsageQuality.get -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceProtocolEvidence.ValidationAttempts.get -> int
+Penghou.Fuwen.InferenceProtocolEvidenceRenderer
+Penghou.Fuwen.InferenceReadToolEvidence
+Penghou.Fuwen.InferenceReadToolEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceReadToolEvidence.InferenceReadToolEvidence(Penghou.Fuwen.DescriptorReference! tool, string! operationKey, int? resultUtf8Bytes = null, long? durationMilliseconds = null) -> void
+Penghou.Fuwen.InferenceReadToolEvidence.OperationKey.get -> string!
+Penghou.Fuwen.InferenceReadToolEvidence.ResultUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceReadToolEvidence.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceReadToolRequest
+Penghou.Fuwen.InferenceReadToolRequest.Arguments.get -> Penghou.Fuwen.RuntimeValue!
+Penghou.Fuwen.InferenceReadToolRequest.InferenceReadToolRequest(Penghou.Fuwen.DescriptorReference! tool, Penghou.Fuwen.RuntimeValue! arguments, string! scope, string! operationKey, Penghou.Fuwen.InferenceReadToolRetrySafety retrySafety = Penghou.Fuwen.InferenceReadToolRetrySafety.Safe, int? maximumResultUtf8Bytes = null) -> void
+Penghou.Fuwen.InferenceReadToolRequest.MaximumResultUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceReadToolRequest.OperationKey.get -> string!
+Penghou.Fuwen.InferenceReadToolRequest.RetrySafety.get -> Penghou.Fuwen.InferenceReadToolRetrySafety
+Penghou.Fuwen.InferenceReadToolRequest.Scope.get -> string!
+Penghou.Fuwen.InferenceReadToolRequest.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceReadToolResult
+Penghou.Fuwen.InferenceReadToolResult.Evidence.get -> Penghou.Fuwen.InferenceReadToolEvidence?
+Penghou.Fuwen.InferenceReadToolResult.Failure.get -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.InferenceReadToolResult.IsSuccess.get -> bool
+Penghou.Fuwen.InferenceReadToolResult.Output.get -> Penghou.Fuwen.RuntimeValue?
+Penghou.Fuwen.InferenceReadToolRetrySafety
+Penghou.Fuwen.InferenceReadToolRetrySafety.Safe = 0 -> Penghou.Fuwen.InferenceReadToolRetrySafety
+Penghou.Fuwen.InferenceReadToolRetrySafety.Unsafe = 1 -> Penghou.Fuwen.InferenceReadToolRetrySafety
+Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceRecoveryDisposition.Ambiguous = 3 -> Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceRecoveryDisposition.Fresh = 0 -> Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceRecoveryDisposition.Reconciled = 2 -> Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceRecoveryDisposition.Replayed = 1 -> Penghou.Fuwen.InferenceRecoveryDisposition
+Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceRecoveryQuality.Reconcilable = 2 -> Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceRecoveryQuality.Resumable = 1 -> Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceRecoveryQuality.Unsupported = 0 -> Penghou.Fuwen.InferenceRecoveryQuality
+Penghou.Fuwen.InferenceToolCallProposal
+Penghou.Fuwen.InferenceToolCallProposal.ArgumentsJson.get -> string!
+Penghou.Fuwen.InferenceToolCallProposal.CallId.get -> string!
+Penghou.Fuwen.InferenceToolCallProposal.InferenceToolCallProposal(string! callId, Penghou.Fuwen.DescriptorReference! tool, string! argumentsJson) -> void
+Penghou.Fuwen.InferenceToolCallProposal.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceToolCallTurnResult
+Penghou.Fuwen.InferenceToolCallTurnResult.InferenceToolCallTurnResult(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolCallProposal!>! proposals, Penghou.Fuwen.InferenceTurnUsage? usage = null, string? assistantText = null) -> void
+Penghou.Fuwen.InferenceToolCallTurnResult.AssistantText.get -> string?
+Penghou.Fuwen.InferenceToolCallTurnResult.Proposals.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolCallProposal!>!
+Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolEffect.Destructive = 3 -> Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolEffect.ExternalWrite = 2 -> Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolEffect.IdempotentWrite = 1 -> Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolEffect.ReadOnly = 0 -> Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolOutcomeEvidence
+Penghou.Fuwen.InferenceToolOutcomeEvidence.Disposition.get -> Penghou.Fuwen.InferenceOperationDisposition
+Penghou.Fuwen.InferenceToolOutcomeEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceToolOutcomeEvidence.FailureCode.get -> string?
+Penghou.Fuwen.InferenceToolOutcomeEvidence.InferenceToolOutcomeEvidence(Penghou.Fuwen.DescriptorReference! tool, string! operationKey, Penghou.Fuwen.InferenceOperationDisposition disposition, bool mayHaveCommittedEffect = false, Penghou.Fuwen.ContentDigest? resultDigest = null, int? resultUtf8Bytes = null, Penghou.Fuwen.InferenceReadToolRetrySafety retrySafety = Penghou.Fuwen.InferenceReadToolRetrySafety.Safe, long? durationMilliseconds = null, string? failureCode = null) -> void
+Penghou.Fuwen.InferenceToolOutcomeEvidence.MayHaveCommittedEffect.get -> bool
+Penghou.Fuwen.InferenceToolOutcomeEvidence.OperationKey.get -> string!
+Penghou.Fuwen.InferenceToolOutcomeEvidence.ResultDigest.get -> Penghou.Fuwen.ContentDigest?
+Penghou.Fuwen.InferenceToolOutcomeEvidence.ResultUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceToolOutcomeEvidence.RetrySafety.get -> Penghou.Fuwen.InferenceReadToolRetrySafety
+Penghou.Fuwen.InferenceToolOutcomeEvidence.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceToolRequirement
+Penghou.Fuwen.InferenceToolRequirement.Descriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceToolRequirement.Effect.get -> Penghou.Fuwen.InferenceToolEffect
+Penghou.Fuwen.InferenceToolRequirement.InferenceToolRequirement(Penghou.Fuwen.DescriptorReference! descriptor, Penghou.Fuwen.InferenceToolEffect effect = Penghou.Fuwen.InferenceToolEffect.ReadOnly, Penghou.Fuwen.InferenceModelToolContract? modelContract = null) -> void
+Penghou.Fuwen.InferenceToolRequirement.ModelContract.get -> Penghou.Fuwen.InferenceModelToolContract?
+Penghou.Fuwen.InferenceModelToolContract
+Penghou.Fuwen.InferenceModelToolContract.ContractDigest.get -> string!
+Penghou.Fuwen.InferenceModelToolContract.DescriptorDigest.get -> string!
+Penghou.Fuwen.InferenceModelToolContract.InferenceModelToolContract(string! providerName, string! parametersSchemaJson, string! resultSchemaJson, string! descriptorDigest, string! validatorIdentity, string! contractDigest) -> void
+Penghou.Fuwen.InferenceModelToolContract.ParametersSchemaJson.get -> string!
+Penghou.Fuwen.InferenceModelToolContract.ProviderName.get -> string!
+Penghou.Fuwen.InferenceModelToolContract.ResultSchemaJson.get -> string!
+Penghou.Fuwen.InferenceModelToolContract.ValidatorIdentity.get -> string!
+Penghou.Fuwen.InferenceTurnRequest
+Penghou.Fuwen.InferenceTurnRequest.Conversation.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceConversationMessage!>!
+Penghou.Fuwen.InferenceTurnRequest.InferenceTurnRequest(string! interactionId, int turnOrdinal, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceConversationMessage!>! conversation, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>! visibleTools, Penghou.Fuwen.InferenceLimitSet? remainingLimits = null, int? maximumNewToolCalls = null, int? maxCompletionTokens = null, int? timeoutSeconds = null) -> void
+Penghou.Fuwen.InferenceTurnRequest.InteractionId.get -> string!
+Penghou.Fuwen.InferenceTurnRequest.MaxCompletionTokens.get -> int?
+Penghou.Fuwen.InferenceTurnRequest.MaximumNewToolCalls.get -> int?
+Penghou.Fuwen.InferenceTurnRequest.RemainingLimits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.InferenceTurnRequest.TimeoutSeconds.get -> int?
+Penghou.Fuwen.InferenceTurnRequest.TurnOrdinal.get -> int
+Penghou.Fuwen.InferenceTurnRequest.VisibleTools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>!
+Penghou.Fuwen.InferenceTurnResult
+Penghou.Fuwen.InferenceTurnResult.Usage.get -> Penghou.Fuwen.InferenceTurnUsage?
+Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceTurnRole.Assistant = 2 -> Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceTurnRole.System = 0 -> Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceTurnRole.Tool = 3 -> Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceTurnRole.User = 1 -> Penghou.Fuwen.InferenceTurnRole
+Penghou.Fuwen.InferenceTurnToolConformance
+Penghou.Fuwen.InferenceTurnUsage
+Penghou.Fuwen.InferenceTurnUsage.CompletionTokens.get -> int?
+Penghou.Fuwen.InferenceTurnUsage.Cost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceTurnUsage.InferenceTurnUsage(int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Penghou.Fuwen.InferenceCostEvidence? cost = null) -> void
+Penghou.Fuwen.InferenceTurnUsage.PromptTokens.get -> int?
+Penghou.Fuwen.InferenceTurnUsage.TotalTokens.get -> int?
+Penghou.Fuwen.InferenceTurnValidation
+Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceUsageQuality.Estimated = 1 -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceUsageQuality.Exact = 2 -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.InferenceUsageQuality.Unknown = 0 -> Penghou.Fuwen.InferenceUsageQuality
+Penghou.Fuwen.ProtectedPayloadReference
+Penghou.Fuwen.ProtectedPayloadReference.ByteLength.get -> long?
+Penghou.Fuwen.ProtectedPayloadReference.Descriptor.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.ProtectedPayloadReference.Digest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.ProtectedPayloadReference.PayloadId.get -> string!
+Penghou.Fuwen.ProtectedPayloadReference.ProtectedPayloadReference(string! provider, string! payloadId, Penghou.Fuwen.ContentDigest! digest, Penghou.Fuwen.DescriptorReference? descriptor = null, long? byteLength = null, string? retentionPolicyRevision = null, string? storageIdentity = null) -> void
+Penghou.Fuwen.ProtectedPayloadReference.Provider.get -> string!
+Penghou.Fuwen.ProtectedPayloadReference.RetentionPolicyRevision.get -> string?
+Penghou.Fuwen.ProtectedPayloadReference.StorageIdentity.get -> string?
+Penghou.Fuwen.RuntimeValueJson
+Penghou.Fuwen.WorkflowGroupDefinition
+Penghou.Fuwen.WorkflowGroupDefinition.ChildOrdinal.get -> int
+Penghou.Fuwen.WorkflowGroupDefinition.ChildOrdinal.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.DisplayName.get -> string!
+Penghou.Fuwen.WorkflowGroupDefinition.DisplayName.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.GroupKey.get -> string!
+Penghou.Fuwen.WorkflowGroupDefinition.GroupKey.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.Kind.get -> Penghou.Fuwen.WorkflowGroupKind
+Penghou.Fuwen.WorkflowGroupDefinition.Kind.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.ParentGroupKey.get -> string?
+Penghou.Fuwen.WorkflowGroupDefinition.ParentGroupKey.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.Provenance.get -> Penghou.Fuwen.WorkflowMacroProvenance?
+Penghou.Fuwen.WorkflowGroupDefinition.Provenance.init -> void
+Penghou.Fuwen.WorkflowGroupDefinition.WorkflowGroupDefinition(string! GroupKey, string? ParentGroupKey, Penghou.Fuwen.WorkflowGroupKind Kind, string! DisplayName, int ChildOrdinal, Penghou.Fuwen.WorkflowMacroProvenance? Provenance = null) -> void
+Penghou.Fuwen.WorkflowGroupKind
+Penghou.Fuwen.WorkflowGroupKind.Logical = 0 -> Penghou.Fuwen.WorkflowGroupKind
+Penghou.Fuwen.WorkflowGroupKind.Macro = 1 -> Penghou.Fuwen.WorkflowGroupKind
+Penghou.Fuwen.WorkflowGroupManifest
+Penghou.Fuwen.WorkflowGroupManifest.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Penghou.Fuwen.WorkflowGroupManifest.Fingerprint.get -> string!
+Penghou.Fuwen.WorkflowGroupManifest.Groups.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowGroupDefinition!>!
+Penghou.Fuwen.WorkflowGroupManifest.Members.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowGroupMember!>!
+Penghou.Fuwen.WorkflowGroupMember
+Penghou.Fuwen.WorkflowGroupMember.GroupKey.get -> string!
+Penghou.Fuwen.WorkflowGroupMember.GroupKey.init -> void
+Penghou.Fuwen.WorkflowGroupMember.NodePath.get -> string!
+Penghou.Fuwen.WorkflowGroupMember.NodePath.init -> void
+Penghou.Fuwen.WorkflowGroupMember.WorkflowGroupMember(string! NodePath, string! GroupKey) -> void
+Penghou.Fuwen.WorkflowMacroProvenance
+Penghou.Fuwen.WorkflowMacroProvenance.DefinitionFingerprint.get -> string!
+Penghou.Fuwen.WorkflowMacroProvenance.DefinitionFingerprint.init -> void
+Penghou.Fuwen.WorkflowMacroProvenance.DefinitionSource.get -> Penghou.Fuwen.SourceSpan?
+Penghou.Fuwen.WorkflowMacroProvenance.DefinitionSource.init -> void
+Penghou.Fuwen.WorkflowMacroProvenance.InvocationKey.get -> string!
+Penghou.Fuwen.WorkflowMacroProvenance.InvocationKey.init -> void
+Penghou.Fuwen.WorkflowMacroProvenance.InvocationSource.get -> Penghou.Fuwen.SourceSpan?
+Penghou.Fuwen.WorkflowMacroProvenance.InvocationSource.init -> void
+Penghou.Fuwen.WorkflowMacroProvenance.MacroName.get -> string!
+Penghou.Fuwen.WorkflowMacroProvenance.MacroName.init -> void
+Penghou.Fuwen.WorkflowMacroProvenance.WorkflowMacroProvenance(string! MacroName, string! DefinitionFingerprint, string! InvocationKey, Penghou.Fuwen.SourceSpan? DefinitionSource = null, Penghou.Fuwen.SourceSpan? InvocationSource = null) -> void
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.Cancelling() -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.FinalCandidate(string! candidateJson, Penghou.Fuwen.InferenceTurnUsage? usage = null) -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.FinalCandidate(bool supportsHardCompletionTokenLimit, string! candidateJson, Penghou.Fuwen.InferenceTurnUsage? usage = null) -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.FromResponder(System.Func<Penghou.Fuwen.InferenceTurnRequest!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceTurnResult!>>! responder) -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.FromResponder(bool supportsHardCompletionTokenLimit, System.Func<Penghou.Fuwen.InferenceTurnRequest!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceTurnResult!>>! responder) -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.DeterministicFakeTurnExecutor.ToolCalls(params Penghou.Fuwen.InferenceToolCallProposal![]! proposals) -> Penghou.Fuwen.DeterministicFakeTurnExecutor!
+static Penghou.Fuwen.GroupedWorkflowDefinitionDocument.Create(Penghou.Fuwen.WorkflowDefinitionDocument! definition, Penghou.Fuwen.WorkflowGroupManifest! groups) -> Penghou.Fuwen.GroupedWorkflowDefinitionDocument!
+static Penghou.Fuwen.GroupedWorkflowDefinitionDocument.LoadVerified(string! fingerprint, System.ReadOnlySpan<byte> bytes) -> Penghou.Fuwen.GroupedWorkflowDefinitionDocument!
+static Penghou.Fuwen.InferencePreflight.Evaluate(Penghou.Fuwen.InferenceExecutionRequirement! requirement, Penghou.Fuwen.InferenceFeatureManifest! manifest) -> Penghou.Fuwen.InferencePreflightReport!
+static Penghou.Fuwen.InferencePreflightReportRenderer.RenderHuman(Penghou.Fuwen.InferencePreflightReport! report) -> string!
+static Penghou.Fuwen.InferencePreflightReportRenderer.RenderJson(Penghou.Fuwen.InferencePreflightReport! report) -> string!
+static Penghou.Fuwen.InferencePreflightReportRenderer.ToHumanString(Penghou.Fuwen.InferencePreflightReport! report) -> string!
+static Penghou.Fuwen.InferencePreflightReportRenderer.ToJson(Penghou.Fuwen.InferencePreflightReport! report) -> string!
+Penghou.Fuwen.IInferenceExecutorManifest
+Penghou.Fuwen.IInferenceExecutorManifest.FeatureManifest.get -> Penghou.Fuwen.InferenceFeatureManifest!
+Penghou.Fuwen.IInferenceExecutorManifest.PreflightDetailed(Penghou.Fuwen.InferenceExecutionRequirement! requirement) -> Penghou.Fuwen.InferencePreflightReport!
+static Penghou.Fuwen.InferenceProtocolEvidenceRenderer.RenderHuman(Penghou.Fuwen.InferenceProtocolEvidence! evidence) -> string!
+static Penghou.Fuwen.InferenceProtocolEvidenceRenderer.RenderJson(Penghou.Fuwen.InferenceProtocolEvidence! evidence) -> string!
+static Penghou.Fuwen.InferenceReadToolResult.Failed(Penghou.Fuwen.ExecutionFailure! failure, Penghou.Fuwen.InferenceReadToolEvidence? evidence = null) -> Penghou.Fuwen.InferenceReadToolResult!
+static Penghou.Fuwen.InferenceReadToolResult.Succeeded(Penghou.Fuwen.RuntimeValue! output, Penghou.Fuwen.InferenceReadToolEvidence? evidence = null) -> Penghou.Fuwen.InferenceReadToolResult!
+static Penghou.Fuwen.InferenceTurnToolConformance.OperationKeyFor(string! interactionId, int toolOrdinal, string! callId) -> string!
+static Penghou.Fuwen.InferenceTurnToolConformance.ScopeFor(Penghou.Fuwen.DescriptorReference! tool) -> string!
+static Penghou.Fuwen.InferenceTurnToolConformance.VerifyReadToolExecutorAsync(Penghou.Fuwen.IInferenceReadToolExecutor! executor, Penghou.Fuwen.InferenceReadToolRequest! sample, Penghou.Fuwen.RuntimeValue! expectedOutput, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Penghou.Fuwen.InferenceTurnToolConformance.VerifyTurnExecutorAsync(Penghou.Fuwen.IInferenceTurnExecutor! executor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Penghou.Fuwen.InferenceTurnValidation.ValidateProposals(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolCallProposal!>! proposals, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>! visibleTools, int maximumArgumentBytes) -> Penghou.Fuwen.ExecutionFailure?
+static Penghou.Fuwen.RuntimeValueJson.Normalize(Penghou.Fuwen.RuntimeValue! value, Penghou.Fuwen.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas) -> Penghou.Fuwen.RuntimeValue!
+static Penghou.Fuwen.RuntimeValueJson.Normalize(System.Text.Json.JsonElement value, Penghou.Fuwen.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas) -> Penghou.Fuwen.RuntimeValue!
+static Penghou.Fuwen.RuntimeValueJson.NormalizeList(Penghou.Fuwen.RuntimeValue! value, Penghou.Fuwen.FuwenType! itemType, int maximumItems, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas) -> Penghou.Fuwen.ListRuntimeValue!
+static Penghou.Fuwen.RuntimeValueJson.ToJsonElement(Penghou.Fuwen.RuntimeValue! value) -> System.Text.Json.JsonElement
+Penghou.Fuwen.FanOutItemBinding
+Penghou.Fuwen.FanOutItemBinding.FanOutItemBinding(string! Name, Penghou.Fuwen.FuwenType! Type) -> void
+Penghou.Fuwen.FanOutItemBinding.Name.get -> string!
+Penghou.Fuwen.FanOutItemBinding.Name.init -> void
+Penghou.Fuwen.FanOutItemBinding.Type.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.FanOutItemBinding.Type.init -> void
+Penghou.Fuwen.FanOutItemValueBinding
+Penghou.Fuwen.FanOutItemValueBinding.FanOutItemValueBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Penghou.Fuwen.FanOutItemValueBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.FanOutItemValueBinding.Projection.init -> void
+Penghou.Fuwen.LoopStateBinding
+Penghou.Fuwen.LoopStateBinding.LoopStateBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Penghou.Fuwen.LoopStateBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.LoopStateBinding.Projection.init -> void
+Penghou.Fuwen.LoopIterationBinding
+Penghou.Fuwen.LoopIterationBinding.LoopIterationBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Penghou.Fuwen.LoopIterationBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.LoopIterationBinding.Projection.init -> void
+Penghou.Fuwen.RepeatNode
+Penghou.Fuwen.RepeatNode.RepeatNode(string! Name, string! StructuralPath, int MaxIterations, Penghou.Fuwen.FuwenType! StateType, Penghou.Fuwen.Binding! InitialState, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>! Body, Penghou.Fuwen.Binding! ContinueWith, Penghou.Fuwen.ConditionExpression! BreakWhen, Penghou.Fuwen.FuwenType! ResultType) -> void
+Penghou.Fuwen.RepeatNode.Body.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>!
+Penghou.Fuwen.RepeatNode.Body.init -> void
+Penghou.Fuwen.RepeatNode.BreakWhen.get -> Penghou.Fuwen.ConditionExpression!
+Penghou.Fuwen.RepeatNode.BreakWhen.init -> void
+Penghou.Fuwen.RepeatNode.ContinueWith.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.RepeatNode.ContinueWith.init -> void
+Penghou.Fuwen.RepeatNode.InitialState.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.RepeatNode.InitialState.init -> void
+Penghou.Fuwen.RepeatNode.MaxIterations.get -> int
+Penghou.Fuwen.RepeatNode.MaxIterations.init -> void
+Penghou.Fuwen.RepeatNode.ResultType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.RepeatNode.ResultType.init -> void
+Penghou.Fuwen.RepeatNode.StateType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.RepeatNode.StateType.init -> void
+Penghou.Fuwen.FanOutNode
+Penghou.Fuwen.FanOutNode.FanOutNode(string! Name, string! StructuralPath, Penghou.Fuwen.Binding! Source, Penghou.Fuwen.FanOutItemBinding! Item, Penghou.Fuwen.Binding! Key, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>! Body, Penghou.Fuwen.Binding! Yield, Penghou.Fuwen.FuwenType! ResultType, int MaximumItems, int MaximumConcurrency) -> void
+Penghou.Fuwen.FanOutNode.Body.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>!
+Penghou.Fuwen.FanOutNode.Body.init -> void
+Penghou.Fuwen.FanOutNode.Item.get -> Penghou.Fuwen.FanOutItemBinding!
+Penghou.Fuwen.FanOutNode.Item.init -> void
+Penghou.Fuwen.FanOutNode.Key.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.FanOutNode.Key.init -> void
+Penghou.Fuwen.FanOutNode.MaximumConcurrency.get -> int
+Penghou.Fuwen.FanOutNode.MaximumConcurrency.init -> void
+Penghou.Fuwen.FanOutNode.MaximumItems.get -> int
+Penghou.Fuwen.FanOutNode.MaximumItems.init -> void
+Penghou.Fuwen.FanOutNode.ResultType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.FanOutNode.ResultType.init -> void
+Penghou.Fuwen.FanOutNode.Source.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.FanOutNode.Source.init -> void
+Penghou.Fuwen.FanOutNode.Yield.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.FanOutNode.Yield.init -> void
+Penghou.Fuwen.CheckpointNode
+Penghou.Fuwen.CheckpointNode.CheckpointNode(string! Name, string! StructuralPath, Penghou.Fuwen.Binding! Value, Penghou.Fuwen.FuwenType! OutputType) -> void
+Penghou.Fuwen.CheckpointNode.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.CheckpointNode.OutputType.init -> void
+Penghou.Fuwen.CheckpointNode.Value.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.CheckpointNode.Value.init -> void
+Penghou.Fuwen.WaitNode
+Penghou.Fuwen.WaitNode.WaitNode(string! Name, string! StructuralPath, string! SignalName, Penghou.Fuwen.FuwenType! OutputType, int? TimeoutSeconds = null) -> void
+Penghou.Fuwen.WaitNode.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.WaitNode.OutputType.init -> void
+Penghou.Fuwen.WaitNode.SignalName.get -> string!
+Penghou.Fuwen.WaitNode.SignalName.init -> void
+Penghou.Fuwen.WaitNode.TimeoutSeconds.get -> int?
+Penghou.Fuwen.WaitNode.TimeoutSeconds.init -> void
+Penghou.Fuwen.ApprovalOutcome
+Penghou.Fuwen.ApprovalOutcome.Approved = 0 -> Penghou.Fuwen.ApprovalOutcome
+Penghou.Fuwen.ApprovalOutcome.Denied = 1 -> Penghou.Fuwen.ApprovalOutcome
+const Penghou.Fuwen.ContextSnapshotReference.MaximumProvenanceReceiptUtf8Bytes = 2048 -> int
+const Penghou.Fuwen.ContextSnapshotReference.MaximumSnapshotIdUtf8Bytes = 512 -> int
+const Penghou.Fuwen.ContextSnapshotReference.MaximumSourceRevisions = 64 -> int
+const Penghou.Fuwen.FuwenContracts.CanonicalJsonVersion = "penghou-canonical-json/v1" -> string!
+const Penghou.Fuwen.FuwenContracts.CompilerSemanticVersion = "compiler-semantics/1" -> string!
+const Penghou.Fuwen.FuwenContracts.ExecutionFingerprintVersion = "fuwen-execution/v1" -> string!
+const Penghou.Fuwen.FuwenContracts.IrVersion = "fuwen-ir/v1" -> string!
+const Penghou.Fuwen.FuwenContracts.InferenceFallbackIrVersion = "fuwen-ir/v2-inference-fallback" -> string!
+const Penghou.Fuwen.FuwenContracts.MaximumCanonicalPlanBytes = 4194304 -> int
+const Penghou.Fuwen.FuwenContracts.SourceFingerprintVersion = "fuwen-source/v1" -> string!
+const Penghou.Fuwen.JsonRuntimeValue.MaximumJsonDepth = 128 -> int
+const Penghou.Fuwen.JsonRuntimeValue.MaximumJsonNodes = 100000 -> int
+const Penghou.Fuwen.JsonRuntimeValue.MaximumJsonUtf8Bytes = 4194304 -> int
+const Penghou.Fuwen.ListRuntimeValue.MaximumItems = 100000 -> int
+const Penghou.Fuwen.ObjectRuntimeValue.MaximumProperties = 10000 -> int
+const Penghou.Fuwen.ObjectRuntimeValue.MaximumPropertyNameUtf8Bytes = 512 -> int
+const Penghou.Fuwen.RuntimeValue.MaximumCompositeDepth = 128 -> int
+const Penghou.Fuwen.RuntimeValue.MaximumCompositeNodes = 100000 -> int
+const Penghou.Fuwen.RuntimeNodeIdentity.MaximumKeyUtf8Bytes = 256 -> int
+const Penghou.Fuwen.StructuralNodeIdentity.MaximumPathUtf8Bytes = 1024 -> int
+const Penghou.Fuwen.StructuralNodeIdentity.MaximumSegmentCharacters = 64 -> int
+Penghou.Fuwen.ActivityExecutionRequest.ActivityExecutionRequest(Penghou.Fuwen.ExecutionInvocation! invocation, Penghou.Fuwen.DescriptorReference! activity, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>! arguments, Penghou.Fuwen.FuwenType! outputType) -> void
+Penghou.Fuwen.ActivityExecutionRequest.ActivityExecutionRequest(Penghou.Fuwen.ExecutionInvocation! invocation, Penghou.Fuwen.DescriptorReference! activity, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>! arguments, Penghou.Fuwen.FuwenType! outputType, Penghou.Fuwen.ActivityExecutionIntent? executionIntent) -> void
+Penghou.Fuwen.ActivityExecutionRequest.ExecutionIntent.get -> Penghou.Fuwen.ActivityExecutionIntent?
+Penghou.Fuwen.ActivityNode
+Penghou.Fuwen.ActivityNode.Activity.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ActivityNode.Activity.init -> void
+Penghou.Fuwen.ActivityNode.ActivityNode(string! Name, string! StructuralPath, Penghou.Fuwen.DescriptorReference! Activity, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>! Arguments, Penghou.Fuwen.FuwenType! OutputType) -> void
+Penghou.Fuwen.ActivityNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>!
+Penghou.Fuwen.ActivityNode.Arguments.init -> void
+Penghou.Fuwen.ActivityNode.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.ActivityNode.OutputType.init -> void
+Penghou.Fuwen.ActivityNode.ExecutionIntent.get -> Penghou.Fuwen.ActivityExecutionIntent?
+Penghou.Fuwen.ActivityNode.ExecutionIntent.init -> void
+Penghou.Fuwen.ActivityExecutionIntent
+Penghou.Fuwen.ActivityExecutionIntent.ActivityExecutionIntent(string! Profile, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionGuarantee!>! Required, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionGuarantee!>! Preferred) -> void
+Penghou.Fuwen.ActivityExecutionIntent.Preferred.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionGuarantee!>!
+Penghou.Fuwen.ActivityExecutionIntent.Preferred.init -> void
+Penghou.Fuwen.ActivityExecutionIntent.Profile.get -> string!
+Penghou.Fuwen.ActivityExecutionIntent.Profile.init -> void
+Penghou.Fuwen.ActivityExecutionIntent.Required.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionGuarantee!>!
+Penghou.Fuwen.ActivityExecutionIntent.Required.init -> void
+Penghou.Fuwen.ExecutionGuarantee
+Penghou.Fuwen.ExecutionGuarantee.Capability.get -> string!
+Penghou.Fuwen.ExecutionGuarantee.Capability.init -> void
+Penghou.Fuwen.ExecutionGuarantee.ExecutionGuarantee(string! Capability, Penghou.Fuwen.ExecutionGuaranteeLevel Minimum) -> void
+Penghou.Fuwen.ExecutionGuarantee.Minimum.get -> Penghou.Fuwen.ExecutionGuaranteeLevel
+Penghou.Fuwen.ExecutionGuarantee.Minimum.init -> void
+Penghou.Fuwen.ExecutionGuaranteeLevel
+Penghou.Fuwen.ExecutionGuaranteeLevel.Full = 1 -> Penghou.Fuwen.ExecutionGuaranteeLevel
+Penghou.Fuwen.ExecutionGuaranteeLevel.Partial = 0 -> Penghou.Fuwen.ExecutionGuaranteeLevel
+const Penghou.Fuwen.FuwenContracts.ExecutionIntentIrVersion = "fuwen-ir/v3-execution-intent" -> string!
+const Penghou.Fuwen.FuwenContracts.GroupExpansionIrVersion = "fuwen-ir/v4-group-expansion" -> string!
+Penghou.Fuwen.ArgumentBinding
+Penghou.Fuwen.ArgumentBinding.ArgumentBinding(string! Name, Penghou.Fuwen.Binding! Value) -> void
+Penghou.Fuwen.ArgumentBinding.Name.get -> string!
+Penghou.Fuwen.ArgumentBinding.Name.init -> void
+Penghou.Fuwen.ArgumentBinding.Value.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.ArgumentBinding.Value.init -> void
+Penghou.Fuwen.ArtifactPublicationReceipt
+Penghou.Fuwen.ArtifactPublicationReceipt.Artifact.get -> Penghou.Fuwen.ArtifactReference!
+Penghou.Fuwen.ArtifactPublicationReceipt.Artifact.init -> void
+Penghou.Fuwen.ArtifactPublicationReceipt.ArtifactPublicationReceipt(string! IdempotencyKey, Penghou.Fuwen.ArtifactReference! Artifact, string! ProviderReceiptId, Penghou.Fuwen.PublicationDisposition Disposition) -> void
+Penghou.Fuwen.ArtifactPublicationReceipt.Disposition.get -> Penghou.Fuwen.PublicationDisposition
+Penghou.Fuwen.ArtifactPublicationReceipt.Disposition.init -> void
+Penghou.Fuwen.ArtifactPublicationReceipt.IdempotencyKey.get -> string!
+Penghou.Fuwen.ArtifactPublicationReceipt.IdempotencyKey.init -> void
+Penghou.Fuwen.ArtifactPublicationReceipt.ProviderReceiptId.get -> string!
+Penghou.Fuwen.ArtifactPublicationReceipt.ProviderReceiptId.init -> void
+Penghou.Fuwen.ArtifactReference
+Penghou.Fuwen.ArtifactReference.ArtifactDescriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ArtifactReference.ArtifactDescriptor.init -> void
+Penghou.Fuwen.ArtifactReference.ArtifactId.get -> string!
+Penghou.Fuwen.ArtifactReference.ArtifactId.init -> void
+Penghou.Fuwen.ArtifactReference.ArtifactReference(string! Provider, string! ArtifactId, Penghou.Fuwen.DescriptorReference! ArtifactDescriptor, Penghou.Fuwen.ContentDigest! ContentDigest, long? ByteLength = null, string? LogicalName = null) -> void
+Penghou.Fuwen.ArtifactReference.ByteLength.get -> long?
+Penghou.Fuwen.ArtifactReference.ByteLength.init -> void
+Penghou.Fuwen.ArtifactReference.ContentDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.ArtifactReference.ContentDigest.init -> void
+Penghou.Fuwen.ArtifactReference.LogicalName.get -> string?
+Penghou.Fuwen.ArtifactReference.LogicalName.init -> void
+Penghou.Fuwen.ArtifactReference.Provider.get -> string!
+Penghou.Fuwen.ArtifactReference.Provider.init -> void
+Penghou.Fuwen.ArtifactRuntimeValue
+Penghou.Fuwen.ArtifactRuntimeValue.Artifact.get -> Penghou.Fuwen.ArtifactReference!
+Penghou.Fuwen.ArtifactRuntimeValue.ArtifactRuntimeValue(Penghou.Fuwen.ArtifactReference! artifact) -> void
+Penghou.Fuwen.ArtifactType
+Penghou.Fuwen.ArtifactType.ArtifactDescriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ArtifactType.ArtifactDescriptor.init -> void
+Penghou.Fuwen.ArtifactType.ArtifactType(Penghou.Fuwen.DescriptorReference! ArtifactDescriptor) -> void
+Penghou.Fuwen.Binding
+Penghou.Fuwen.CanonicalJson
+Penghou.Fuwen.CapabilityManifest
+Penghou.Fuwen.CapabilityManifest.CapabilityManifest(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.CapabilityRequirement!>! Requirements) -> void
+Penghou.Fuwen.CapabilityManifest.Requirements.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.CapabilityRequirement!>!
+Penghou.Fuwen.CapabilityManifest.Requirements.init -> void
+Penghou.Fuwen.CapabilityRequirement
+Penghou.Fuwen.CapabilityRequirement.CapabilityRequirement(string! Name, string? ScopeClass = null) -> void
+Penghou.Fuwen.CapabilityRequirement.Name.get -> string!
+Penghou.Fuwen.CapabilityRequirement.Name.init -> void
+Penghou.Fuwen.CapabilityRequirement.ScopeClass.get -> string?
+Penghou.Fuwen.CapabilityRequirement.ScopeClass.init -> void
+Penghou.Fuwen.ConditionalMerge
+Penghou.Fuwen.ConditionalMerge.ConditionalMerge(Penghou.Fuwen.Binding! ThenValue, Penghou.Fuwen.Binding! ElseValue, Penghou.Fuwen.FuwenType! ResultType) -> void
+Penghou.Fuwen.ConditionalMerge.ThenValue.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.ConditionalMerge.ThenValue.init -> void
+Penghou.Fuwen.ConditionalMerge.ElseValue.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.ConditionalMerge.ElseValue.init -> void
+Penghou.Fuwen.ConditionalMerge.ResultType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.ConditionalMerge.ResultType.init -> void
+Penghou.Fuwen.ConditionalNode
+Penghou.Fuwen.ConditionalNode.Condition.get -> Penghou.Fuwen.ConditionExpression!
+Penghou.Fuwen.ConditionalNode.Condition.init -> void
+Penghou.Fuwen.ConditionalNode.ConditionalNode(string! Name, string! StructuralPath, Penghou.Fuwen.ConditionExpression! Condition, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>! Then, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>! Else, Penghou.Fuwen.ConditionalMerge? Merge = null) -> void
+Penghou.Fuwen.ConditionalNode.Else.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>!
+Penghou.Fuwen.ConditionalNode.Else.init -> void
+Penghou.Fuwen.ConditionalNode.Merge.get -> Penghou.Fuwen.ConditionalMerge?
+Penghou.Fuwen.ConditionalNode.Merge.init -> void
+Penghou.Fuwen.ConditionalNode.Then.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>!
+Penghou.Fuwen.ConditionalNode.Then.init -> void
+Penghou.Fuwen.ConditionExpression
+Penghou.Fuwen.ConditionExpression.ConditionExpression(Penghou.Fuwen.ConditionOperator Operator, Penghou.Fuwen.Binding! Left, Penghou.Fuwen.Binding? Right = null) -> void
+Penghou.Fuwen.ConditionExpression.Left.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.ConditionExpression.Left.init -> void
+Penghou.Fuwen.ConditionExpression.Operator.get -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionExpression.Operator.init -> void
+Penghou.Fuwen.ConditionExpression.Right.get -> Penghou.Fuwen.Binding?
+Penghou.Fuwen.ConditionExpression.Right.init -> void
+Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.And = 6 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.Equal = 0 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.Exists = 9 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.GreaterThan = 4 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.GreaterThanOrEqual = 5 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.LessThan = 2 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.LessThanOrEqual = 3 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.Not = 8 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.NotEqual = 1 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ConditionOperator.Or = 7 -> Penghou.Fuwen.ConditionOperator
+Penghou.Fuwen.ContentDigest
+Penghou.Fuwen.ContentDigest.Algorithm.get -> string!
+Penghou.Fuwen.ContentDigest.Algorithm.init -> void
+Penghou.Fuwen.ContentDigest.ContentDigest(string! Algorithm, string! Contract, string! Value) -> void
+Penghou.Fuwen.ContentDigest.Contract.get -> string!
+Penghou.Fuwen.ContentDigest.Contract.init -> void
+Penghou.Fuwen.ContentDigest.Value.get -> string!
+Penghou.Fuwen.ContentDigest.Value.init -> void
+Penghou.Fuwen.ContextExecutionRequest.ContextExecutionRequest(Penghou.Fuwen.ExecutionInvocation! invocation, Penghou.Fuwen.DescriptorReference! provider, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>! arguments, Penghou.Fuwen.FuwenType! outputType) -> void
+Penghou.Fuwen.ContextExecutionResult.ContextExecutionResult(Penghou.Fuwen.RuntimeValue! output, Penghou.Fuwen.ContextSnapshotReference! contextSnapshot) -> void
+Penghou.Fuwen.ContextNode
+Penghou.Fuwen.ContextNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>!
+Penghou.Fuwen.ContextNode.Arguments.init -> void
+Penghou.Fuwen.ContextNode.ContextNode(string! Name, string! StructuralPath, Penghou.Fuwen.DescriptorReference! Provider, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>! Arguments, Penghou.Fuwen.FuwenType! OutputType) -> void
+Penghou.Fuwen.ContextNode.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.ContextNode.OutputType.init -> void
+Penghou.Fuwen.ContextNode.Provider.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ContextNode.Provider.init -> void
+Penghou.Fuwen.ContextRequirement
+Penghou.Fuwen.ContextRequirement.ContextRequirement(string! Name, Penghou.Fuwen.NodeOutputBinding! Source, Penghou.Fuwen.FuwenType! ExpectedType) -> void
+Penghou.Fuwen.ContextRequirement.ExpectedType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.ContextRequirement.ExpectedType.init -> void
+Penghou.Fuwen.ContextRequirement.Name.get -> string!
+Penghou.Fuwen.ContextRequirement.Name.init -> void
+Penghou.Fuwen.ContextRequirement.Source.get -> Penghou.Fuwen.NodeOutputBinding!
+Penghou.Fuwen.ContextRequirement.Source.init -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.ContextSnapshotBudgetEvidence(bool WasTruncated, long? MaximumItems, long? MaximumBytes, long? ObservedItems, long? ObservedBytes) -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.MaximumBytes.get -> long?
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.MaximumBytes.init -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.MaximumItems.get -> long?
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.MaximumItems.init -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.ObservedBytes.get -> long?
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.ObservedBytes.init -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.ObservedItems.get -> long?
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.ObservedItems.init -> void
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.WasTruncated.get -> bool
+Penghou.Fuwen.ContextSnapshotBudgetEvidence.WasTruncated.init -> void
+Penghou.Fuwen.ContextSnapshotReference
+Penghou.Fuwen.ContextSnapshotReference.Budget.get -> Penghou.Fuwen.ContextSnapshotBudgetEvidence!
+Penghou.Fuwen.ContextSnapshotReference.ContentDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.ContextSnapshotReference.ContextSnapshotReference(Penghou.Fuwen.DescriptorReference! provider, string! snapshotId, Penghou.Fuwen.ContentDigest! requestDigest, Penghou.Fuwen.ContentDigest! contentDigest, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ContextSourceRevisionReference!>! sourceRevisions, string! policyRevision, Penghou.Fuwen.ContextSnapshotBudgetEvidence! budget, System.DateTimeOffset createdAt, string? provenanceReceipt = null) -> void
+Penghou.Fuwen.ContextSnapshotReference.CreatedAt.get -> System.DateTimeOffset
+Penghou.Fuwen.ContextSnapshotReference.PolicyRevision.get -> string!
+Penghou.Fuwen.ContextSnapshotReference.ProvenanceReceipt.get -> string?
+Penghou.Fuwen.ContextSnapshotReference.Provider.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ContextSnapshotReference.RequestDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.ContextSnapshotReference.SnapshotId.get -> string!
+Penghou.Fuwen.ContextSnapshotReference.SourceRevisions.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ContextSourceRevisionReference!>!
+Penghou.Fuwen.ContextSourceRevisionReference
+Penghou.Fuwen.ContextSourceRevisionReference.ContentDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.ContextSourceRevisionReference.ContentDigest.init -> void
+Penghou.Fuwen.ContextSourceRevisionReference.ContextSourceRevisionReference(string! SourceId, string! Revision, Penghou.Fuwen.ContentDigest! ContentDigest) -> void
+Penghou.Fuwen.ContextSourceRevisionReference.Revision.get -> string!
+Penghou.Fuwen.ContextSourceRevisionReference.Revision.init -> void
+Penghou.Fuwen.ContextSourceRevisionReference.SourceId.get -> string!
+Penghou.Fuwen.ContextSourceRevisionReference.SourceId.init -> void
+Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.Activity = 2 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.Artifact = 1 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.ContextProvider = 3 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.InferenceProfile = 4 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.PromptTemplate = 5 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.Schema = 0 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorKind.Tool = 6 -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorReference
+Penghou.Fuwen.DescriptorReference.ContentDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.DescriptorReference.ContentDigest.init -> void
+Penghou.Fuwen.DescriptorReference.DescriptorReference(Penghou.Fuwen.DescriptorKind Kind, string! Name, string! Version, Penghou.Fuwen.ContentDigest! ContentDigest) -> void
+Penghou.Fuwen.DescriptorReference.Kind.get -> Penghou.Fuwen.DescriptorKind
+Penghou.Fuwen.DescriptorReference.Kind.init -> void
+Penghou.Fuwen.DescriptorReference.Name.get -> string!
+Penghou.Fuwen.DescriptorReference.Name.init -> void
+Penghou.Fuwen.DescriptorReference.Version.get -> string!
+Penghou.Fuwen.DescriptorReference.Version.init -> void
+Penghou.Fuwen.EnumMember
+Penghou.Fuwen.EnumMember.EnumMember(string! Name, string! Value) -> void
+Penghou.Fuwen.EnumMember.Name.get -> string!
+Penghou.Fuwen.EnumMember.Name.init -> void
+Penghou.Fuwen.EnumMember.Value.get -> string!
+Penghou.Fuwen.EnumMember.Value.init -> void
+Penghou.Fuwen.EnumRuntimeKey
+Penghou.Fuwen.EnumRuntimeKey.EnumRuntimeKey(Penghou.Fuwen.DescriptorReference! EnumSchema, string! Value) -> void
+Penghou.Fuwen.EnumRuntimeKey.EnumSchema.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.EnumRuntimeKey.EnumSchema.init -> void
+Penghou.Fuwen.EnumRuntimeKey.Value.get -> string!
+Penghou.Fuwen.EnumRuntimeKey.Value.init -> void
+Penghou.Fuwen.EnumSchemaDefinition
+Penghou.Fuwen.EnumSchemaDefinition.EnumSchemaDefinition(Penghou.Fuwen.DescriptorReference! Descriptor, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.EnumMember!>! Members) -> void
+Penghou.Fuwen.EnumSchemaDefinition.Members.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.EnumMember!>!
+Penghou.Fuwen.EnumSchemaDefinition.Members.init -> void
+Penghou.Fuwen.ExecutionFailure.Code.get -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailure.ExecutionFailure(Penghou.Fuwen.ExecutionFailureKind kind, Penghou.Fuwen.ExecutionFailureCode code, string! message, Penghou.Fuwen.ExecutionRetryDisposition retryDisposition = Penghou.Fuwen.ExecutionRetryDisposition.Never, bool mayHaveCommittedEffect = false, string? providerCode = null) -> void
+Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.BindingFailure = 4 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.Cancelled = 16 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ContextSnapshotMismatch = 6 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.DescriptorUnavailable = 1 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.FencingLost = 15 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.InvalidInput = 3 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.LoopLimitExceeded = 18 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.MalformedOutput = 7 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.NotAdmitted = 0 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ObserverFailure = 19 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.OutputTypeMismatch = 5 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.PolicyRejected = 2 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ProviderError = 12 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.PublicationRejected = 17 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.RepairedOutputSchemaInvalid = 8 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.SchemaMismatch = 9 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.Timeout = 14 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.ToolMappingFailure = 10 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.TransientInfrastructureFailure = 13 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureCode.TruncatedOutput = 11 -> Penghou.Fuwen.ExecutionFailureCode
+Penghou.Fuwen.ExecutionFailureKind.Admission = 0 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Cancelled = 6 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Contract = 1 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Infrastructure = 4 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Observation = 7 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Provider = 3 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.ProviderOutput = 2 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Timeout = 5 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailureKind.Unknown = 8 -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionInvocation.ExecutionInvocation(string! executionFingerprint, string! structuralPath, string! runtimePath, long stepRevision, string! effectiveRequestFingerprint) -> void
+Penghou.Fuwen.ExecutionInvocation.ExecutionInvocation(string! executionFingerprint, string! structuralPath, string! runtimePath, string! stepRevision, string! effectiveRequestFingerprint) -> void
+Penghou.Fuwen.ExecutionRequest.ExecutionRequest(Penghou.Fuwen.ExecutionInvocation! invocation, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>! arguments, Penghou.Fuwen.FuwenType! outputType) -> void
+Penghou.Fuwen.ExecutionRequest.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.FuwenContracts
+Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.Boolean = 1 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.Duration = 4 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.Integer = 2 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.Json = 5 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.Number = 3 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenPrimitiveKind.String = 0 -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.FuwenType
+Penghou.Fuwen.InferenceContextInput.ExpectedType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.InferenceContextInput.InferenceContextInput(string! name, Penghou.Fuwen.FuwenType! expectedType, Penghou.Fuwen.RuntimeValue! value, Penghou.Fuwen.ContextSnapshotReference! contextSnapshot) -> void
+Penghou.Fuwen.InferenceExecutionRequest.InferenceExecutionRequest(Penghou.Fuwen.ExecutionInvocation! invocation, Penghou.Fuwen.DescriptorReference! profile, Penghou.Fuwen.DescriptorReference? promptTemplate, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>! arguments, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceContextInput!>! contextInputs, Penghou.Fuwen.FuwenType! outputType, Penghou.Fuwen.PromptDefinition? prompt = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RenderedPromptMessage!>? renderedPrompt = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools = null, Penghou.Fuwen.InferenceLimits? limits = null) -> void
+Penghou.Fuwen.InferenceExecutionRequest.Tools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>?
+Penghou.Fuwen.InferenceExecutionRequest.Limits.get -> Penghou.Fuwen.InferenceLimits?
+Penghou.Fuwen.InferenceLimits
+Penghou.Fuwen.InferenceLimits.InferenceLimits(int? MaxTokens, int? TimeoutSeconds) -> void
+Penghou.Fuwen.InferenceLimits.MaxTokens.get -> int?
+Penghou.Fuwen.InferenceLimits.MaxTokens.init -> void
+Penghou.Fuwen.InferenceLimits.TimeoutSeconds.get -> int?
+Penghou.Fuwen.InferenceLimits.TimeoutSeconds.init -> void
+Penghou.Fuwen.InferenceCostLimit
+Penghou.Fuwen.InferenceCostLimit.Currency.get -> string!
+Penghou.Fuwen.InferenceCostLimit.InferenceCostLimit(string! currency, long maximumMicrounits) -> void
+Penghou.Fuwen.InferenceCostLimit.MaximumMicrounits.get -> long
+Penghou.Fuwen.InferenceBudgetEnforcement
+Penghou.Fuwen.InferenceBudgetEnforcement.Strict = 0 -> Penghou.Fuwen.InferenceBudgetEnforcement
+Penghou.Fuwen.InferenceBudgetEnforcement.Advisory = 1 -> Penghou.Fuwen.InferenceBudgetEnforcement
+Penghou.Fuwen.InferenceProtocol
+Penghou.Fuwen.InferenceProtocol.InferenceProtocol(Penghou.Fuwen.InferenceProtocolLimits! limits) -> void
+Penghou.Fuwen.InferenceProtocol.InferenceProtocol(Penghou.Fuwen.InferenceProtocolLimits! limits, Penghou.Fuwen.InferenceBudgetEnforcement budgetEnforcement) -> void
+Penghou.Fuwen.InferenceProtocol.BudgetEnforcement.get -> Penghou.Fuwen.InferenceBudgetEnforcement
+Penghou.Fuwen.InferenceProtocol.Limits.get -> Penghou.Fuwen.InferenceProtocolLimits!
+Penghou.Fuwen.InferenceProtocolLimits
+Penghou.Fuwen.InferenceProtocolLimits.Cost.get -> Penghou.Fuwen.InferenceCostLimit?
+Penghou.Fuwen.InferenceProtocolLimits.InferenceProtocolLimits(long? maxTurns = null, long? maxModelCalls = null, long? maxToolCalls = null, long? maxPromptTokens = null, long? maxCompletionTokens = null, long? maxTotalTokens = null, long? maxDurationMilliseconds = null, long? maxToolArgumentBytes = null, long? maxToolResultBytes = null, long? maxRetainedConversationBytes = null, long? maxRetainedEvidenceBytes = null, Penghou.Fuwen.InferenceCostLimit? cost = null) -> void
+Penghou.Fuwen.InferenceProtocolLimits.MaxCompletionTokens.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxDurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxModelCalls.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxPromptTokens.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxRetainedConversationBytes.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxRetainedEvidenceBytes.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxToolArgumentBytes.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxToolCalls.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxToolResultBytes.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxTotalTokens.get -> long?
+Penghou.Fuwen.InferenceProtocolLimits.MaxTurns.get -> long?
+Penghou.Fuwen.InferenceFailureFallback
+Penghou.Fuwen.InferenceFailureFallback.CanHandle(Penghou.Fuwen.ExecutionFailure! failure) -> bool
+Penghou.Fuwen.InferenceFailureFallback.Codes.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionFailureCode>!
+Penghou.Fuwen.InferenceFailureFallback.Codes.init -> void
+Penghou.Fuwen.InferenceFailureFallback.InferenceFailureFallback(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ExecutionFailureCode>! Codes, Penghou.Fuwen.Binding! Value) -> void
+const Penghou.Fuwen.InferenceFailureFallback.MaximumValueUtf8Bytes = 65536 -> int
+static Penghou.Fuwen.InferenceFailureFallback.IsSupportedCode(Penghou.Fuwen.ExecutionFailureCode code) -> bool
+Penghou.Fuwen.InferenceFailureFallback.Value.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.InferenceFailureFallback.Value.init -> void
+Penghou.Fuwen.InferenceNode
+Penghou.Fuwen.InferenceNode.FailureFallback.get -> Penghou.Fuwen.InferenceFailureFallback?
+Penghou.Fuwen.InferenceNode.FailureFallback.init -> void
+Penghou.Fuwen.InferenceNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>!
+Penghou.Fuwen.InferenceNode.Arguments.init -> void
+Penghou.Fuwen.InferenceNode.ContextSnapshots.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.NodeOutputBinding!>!
+Penghou.Fuwen.InferenceNode.ContextSnapshots.init -> void
+Penghou.Fuwen.InferenceNode.ContextRequirements.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ContextRequirement!>?
+Penghou.Fuwen.InferenceNode.ContextRequirements.init -> void
+Penghou.Fuwen.InferenceNode.InferenceNode(string! Name, string! StructuralPath, Penghou.Fuwen.DescriptorReference! Profile, Penghou.Fuwen.DescriptorReference? PromptTemplate, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArgumentBinding!>! Arguments, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.NodeOutputBinding!>! ContextSnapshots, Penghou.Fuwen.FuwenType! OutputType, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ContextRequirement!>? ContextRequirements = null, string? PromptName = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptBinding!>? PromptBindings = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? Tools = null, Penghou.Fuwen.InferenceLimits? Limits = null, Penghou.Fuwen.InferenceProtocol? Protocol = null) -> void
+Penghou.Fuwen.InferenceNode.Tools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>?
+Penghou.Fuwen.InferenceNode.Tools.init -> void
+Penghou.Fuwen.InferenceNode.Limits.get -> Penghou.Fuwen.InferenceLimits?
+Penghou.Fuwen.InferenceNode.Limits.init -> void
+Penghou.Fuwen.InferenceNode.Protocol.get -> Penghou.Fuwen.InferenceProtocol?
+Penghou.Fuwen.InferenceNode.Protocol.init -> void
+Penghou.Fuwen.InferenceNode.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.InferenceNode.OutputType.init -> void
+Penghou.Fuwen.InferenceNode.Profile.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceNode.Profile.init -> void
+Penghou.Fuwen.InferenceNode.PromptTemplate.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.InferenceNode.PromptTemplate.init -> void
+Penghou.Fuwen.InferenceNode.PromptName.get -> string?
+Penghou.Fuwen.InferenceNode.PromptName.init -> void
+Penghou.Fuwen.InferenceNode.PromptBindings.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptBinding!>?
+Penghou.Fuwen.InferenceNode.PromptBindings.init -> void
+Penghou.Fuwen.InMemoryWorkflowDefinitionStore
+Penghou.Fuwen.InMemoryWorkflowDefinitionStore.InMemoryWorkflowDefinitionStore() -> void
+Penghou.Fuwen.InMemoryWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionDocument?>
+Penghou.Fuwen.InMemoryWorkflowDefinitionStore.StoreAsync(Penghou.Fuwen.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionWriteDisposition>
+Penghou.Fuwen.InputBinding
+Penghou.Fuwen.InputBinding.InputBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Penghou.Fuwen.InputBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.InputBinding.Projection.init -> void
+Penghou.Fuwen.IntegerRuntimeKey
+Penghou.Fuwen.IntegerRuntimeKey.IntegerRuntimeKey(long Value) -> void
+Penghou.Fuwen.IntegerRuntimeKey.Value.get -> long
+Penghou.Fuwen.IntegerRuntimeKey.Value.init -> void
+Penghou.Fuwen.IWorkflowDefinitionStore
+Penghou.Fuwen.IWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionDocument?>
+Penghou.Fuwen.IWorkflowDefinitionStore.StoreAsync(Penghou.Fuwen.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.WorkflowDefinitionWriteDisposition>
+Penghou.Fuwen.JsonRuntimeValue
+Penghou.Fuwen.JsonRuntimeValue.JsonRuntimeValue(System.Text.Json.JsonElement value) -> void
+Penghou.Fuwen.JsonRuntimeValue.Value.get -> System.Text.Json.JsonElement
+Penghou.Fuwen.ListRuntimeValue
+Penghou.Fuwen.ListRuntimeValue.Items.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeValue!>!
+Penghou.Fuwen.ListRuntimeValue.ListRuntimeValue(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeValue!>! items) -> void
+Penghou.Fuwen.ListBinding
+Penghou.Fuwen.ListBinding.Items.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Binding!>!
+Penghou.Fuwen.ListBinding.Items.init -> void
+Penghou.Fuwen.ListBinding.ListBinding(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Binding!>! Items) -> void
+Penghou.Fuwen.ListType
+Penghou.Fuwen.ListType.ItemType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.ListType.ItemType.init -> void
+Penghou.Fuwen.ListType.ListType(Penghou.Fuwen.FuwenType! ItemType, int MaxItems) -> void
+Penghou.Fuwen.ListType.MaxItems.get -> int
+Penghou.Fuwen.ListType.MaxItems.init -> void
+Penghou.Fuwen.LiteralBinding
+Penghou.Fuwen.LiteralBinding.LiteralBinding(System.Text.Json.JsonElement Value) -> void
+Penghou.Fuwen.LiteralBinding.Value.get -> System.Text.Json.JsonElement
+Penghou.Fuwen.LiteralBinding.Value.init -> void
+Penghou.Fuwen.NamedTypeReference
+Penghou.Fuwen.NamedTypeReference.NamedTypeReference(Penghou.Fuwen.DescriptorReference! Schema) -> void
+Penghou.Fuwen.NamedTypeReference.Schema.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.NamedTypeReference.Schema.init -> void
+Penghou.Fuwen.NodeOutputBinding
+Penghou.Fuwen.NodeOutputBinding.NodeOutputBinding(string! NodePath, System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Penghou.Fuwen.NodeOutputBinding.NodePath.get -> string!
+Penghou.Fuwen.NodeOutputBinding.NodePath.init -> void
+Penghou.Fuwen.NodeOutputBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.NodeOutputBinding.Projection.init -> void
+Penghou.Fuwen.ObjectBinding
+Penghou.Fuwen.ObjectBinding.ObjectBinding(System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.Binding!>! Properties) -> void
+Penghou.Fuwen.ObjectBinding.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.Binding!>!
+Penghou.Fuwen.ObjectBinding.Properties.init -> void
+Penghou.Fuwen.ObjectSchemaDefinition
+Penghou.Fuwen.ObjectSchemaDefinition.Fields.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SchemaField!>!
+Penghou.Fuwen.ObjectSchemaDefinition.Fields.init -> void
+Penghou.Fuwen.ObjectSchemaDefinition.ObjectSchemaDefinition(Penghou.Fuwen.DescriptorReference! Descriptor, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SchemaField!>! Fields) -> void
+Penghou.Fuwen.OptionalType
+Penghou.Fuwen.OptionalType.OptionalType(Penghou.Fuwen.FuwenType! ValueType) -> void
+Penghou.Fuwen.OptionalType.ValueType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.OptionalType.ValueType.init -> void
+Penghou.Fuwen.PositionalRuntimeKey
+Penghou.Fuwen.PositionalRuntimeKey.Index.get -> long
+Penghou.Fuwen.PositionalRuntimeKey.Index.init -> void
+Penghou.Fuwen.PositionalRuntimeKey.PositionalRuntimeKey(long Index) -> void
+Penghou.Fuwen.PrimitiveType
+Penghou.Fuwen.PrimitiveType.Primitive.get -> Penghou.Fuwen.FuwenPrimitiveKind
+Penghou.Fuwen.PrimitiveType.Primitive.init -> void
+Penghou.Fuwen.PrimitiveType.PrimitiveType(Penghou.Fuwen.FuwenPrimitiveKind Primitive) -> void
+Penghou.Fuwen.PublicationDisposition
+Penghou.Fuwen.PublicationDisposition.Created = 0 -> Penghou.Fuwen.PublicationDisposition
+Penghou.Fuwen.PublicationDisposition.Replayed = 1 -> Penghou.Fuwen.PublicationDisposition
+Penghou.Fuwen.ResolvedSchemaDefinition
+Penghou.Fuwen.ResolvedSchemaDefinition.Descriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ResolvedSchemaDefinition.Descriptor.init -> void
+Penghou.Fuwen.ResolvedSchemaDefinition.ResolvedSchemaDefinition(Penghou.Fuwen.DescriptorReference! Descriptor) -> void
+Penghou.Fuwen.ResourceHandle
+Penghou.Fuwen.ResourceHandle.HandleId.get -> string!
+Penghou.Fuwen.ResourceHandle.HandleId.init -> void
+Penghou.Fuwen.ResourceHandle.Kind.get -> string!
+Penghou.Fuwen.ResourceHandle.Kind.init -> void
+Penghou.Fuwen.ResourceHandle.ResourceHandle(string! Kind, string! HandleId) -> void
+Penghou.Fuwen.ReturnNode
+Penghou.Fuwen.ReturnNode.ReturnNode(string! Name, string! StructuralPath, Penghou.Fuwen.Binding! Value) -> void
+Penghou.Fuwen.ReturnNode.Value.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.ReturnNode.Value.init -> void
+Penghou.Fuwen.RuntimeIdentityKey
+Penghou.Fuwen.RuntimeNodeIdentity
+Penghou.Fuwen.RuntimeValue
+static Penghou.Fuwen.ContextExecutionResult.Succeeded(Penghou.Fuwen.RuntimeValue! output, Penghou.Fuwen.ContextSnapshotReference! contextSnapshot) -> Penghou.Fuwen.ContextExecutionResult!
+static Penghou.Fuwen.ExecutionInvocation.ComputeOperationKey(string! executionFingerprint, string! structuralPath, string! runtimePath, string! stepRevision, string! effectiveRequestFingerprint) -> string!
+static Penghou.Fuwen.RuntimeValue.FromList(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeValue!>! items) -> Penghou.Fuwen.RuntimeValue!
+static Penghou.Fuwen.RuntimeValue.FromObject(System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.RuntimeValue!>! properties) -> Penghou.Fuwen.RuntimeValue!
+Penghou.Fuwen.ObjectRuntimeValue
+Penghou.Fuwen.ObjectRuntimeValue.ObjectRuntimeValue(System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.RuntimeValue!>! properties) -> void
+Penghou.Fuwen.ObjectRuntimeValue.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.RuntimeValue!>!
+Penghou.Fuwen.SchemaField
+Penghou.Fuwen.SchemaField.Name.get -> string!
+Penghou.Fuwen.SchemaField.Name.init -> void
+Penghou.Fuwen.SchemaField.SchemaField(string! Name, Penghou.Fuwen.FuwenType! Type) -> void
+Penghou.Fuwen.SchemaField.Type.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.SchemaField.Type.init -> void
+Penghou.Fuwen.SourceDocumentReference
+Penghou.Fuwen.SourceDocumentReference.ContentDigest.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.SourceDocumentReference.ContentDigest.init -> void
+Penghou.Fuwen.SourceDocumentReference.DocumentId.get -> string!
+Penghou.Fuwen.SourceDocumentReference.DocumentId.init -> void
+Penghou.Fuwen.SourceDocumentReference.LogicalName.get -> string!
+Penghou.Fuwen.SourceDocumentReference.LogicalName.init -> void
+Penghou.Fuwen.SourceDocumentReference.SourceDocumentReference(string! DocumentId, string! LogicalName, Penghou.Fuwen.ContentDigest! ContentDigest, long Utf8ByteLength) -> void
+Penghou.Fuwen.SourceDocumentReference.Utf8ByteLength.get -> long
+Penghou.Fuwen.SourceDocumentReference.Utf8ByteLength.init -> void
+Penghou.Fuwen.SourceIdentity
+Penghou.Fuwen.SourceMapEntry
+Penghou.Fuwen.SourceMapEntry.SourceMapEntry(string! StructuralPath, Penghou.Fuwen.SourceSpan! Span) -> void
+Penghou.Fuwen.SourceMapEntry.Span.get -> Penghou.Fuwen.SourceSpan!
+Penghou.Fuwen.SourceMapEntry.Span.init -> void
+Penghou.Fuwen.SourceMapEntry.StructuralPath.get -> string!
+Penghou.Fuwen.SourceMapEntry.StructuralPath.init -> void
+Penghou.Fuwen.SourceSpan
+Penghou.Fuwen.SourceSpan.DocumentId.get -> string!
+Penghou.Fuwen.SourceSpan.DocumentId.init -> void
+Penghou.Fuwen.SourceSpan.SourceSpan(string! DocumentId, long StartUtf8ByteOffset, long Utf8ByteLength, int StartLine, int StartUtf16Column) -> void
+Penghou.Fuwen.SourceSpan.StartLine.get -> int
+Penghou.Fuwen.SourceSpan.StartLine.init -> void
+Penghou.Fuwen.SourceSpan.StartUtf16Column.get -> int
+Penghou.Fuwen.SourceSpan.StartUtf16Column.init -> void
+Penghou.Fuwen.SourceSpan.StartUtf8ByteOffset.get -> long
+Penghou.Fuwen.SourceSpan.StartUtf8ByteOffset.init -> void
+Penghou.Fuwen.SourceSpan.Utf8ByteLength.get -> long
+Penghou.Fuwen.SourceSpan.Utf8ByteLength.init -> void
+Penghou.Fuwen.StringRuntimeKey
+Penghou.Fuwen.StringRuntimeKey.StringRuntimeKey(string! Value) -> void
+Penghou.Fuwen.StringRuntimeKey.Value.get -> string!
+Penghou.Fuwen.StringRuntimeKey.Value.init -> void
+Penghou.Fuwen.StructuralNodeIdentity
+Penghou.Fuwen.UuidRuntimeKey
+Penghou.Fuwen.UuidRuntimeKey.UuidRuntimeKey(string! Value) -> void
+Penghou.Fuwen.UuidRuntimeKey.Value.get -> string!
+Penghou.Fuwen.UuidRuntimeKey.Value.init -> void
+Penghou.Fuwen.WorkflowDefinitionConflictException
+Penghou.Fuwen.WorkflowDefinitionConflictException.WorkflowDefinitionConflictException(string! executionFingerprint) -> void
+Penghou.Fuwen.WorkflowDefinitionDocument
+Penghou.Fuwen.WorkflowDefinitionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Penghou.Fuwen.WorkflowDefinitionDocument.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.WorkflowDefinitionDocument.ReadPlan() -> Penghou.Fuwen.WorkflowPlan!
+Penghou.Fuwen.WorkflowDefinitionIntegrityException
+Penghou.Fuwen.WorkflowDefinitionIntegrityException.WorkflowDefinitionIntegrityException(string! message) -> void
+Penghou.Fuwen.WorkflowDefinitionWriteDisposition
+Penghou.Fuwen.WorkflowDefinitionWriteDisposition.AlreadyExists = 1 -> Penghou.Fuwen.WorkflowDefinitionWriteDisposition
+Penghou.Fuwen.WorkflowDefinitionWriteDisposition.Created = 0 -> Penghou.Fuwen.WorkflowDefinitionWriteDisposition
+Penghou.Fuwen.WorkflowNode
+Penghou.Fuwen.WorkflowNode.Name.get -> string!
+Penghou.Fuwen.WorkflowNode.Name.init -> void
+Penghou.Fuwen.WorkflowNode.StructuralPath.get -> string!
+Penghou.Fuwen.WorkflowNode.StructuralPath.init -> void
+Penghou.Fuwen.WorkflowNode.WorkflowNode(string! Name, string! StructuralPath) -> void
+Penghou.Fuwen.WorkflowExecutionOrder
+Penghou.Fuwen.WorkflowExecutionOrder.Regions.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowExecutionRegion!>!
+Penghou.Fuwen.WorkflowExecutionOrder.Regions.init -> void
+Penghou.Fuwen.WorkflowExecutionOrder.WorkflowExecutionOrder(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowExecutionRegion!>! Regions) -> void
+Penghou.Fuwen.WorkflowExecutionPhase
+Penghou.Fuwen.WorkflowExecutionPhase.NodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.WorkflowExecutionPhase.NodePaths.init -> void
+Penghou.Fuwen.WorkflowExecutionPhase.WorkflowExecutionPhase(System.Collections.Generic.IReadOnlyList<string!>! NodePaths) -> void
+Penghou.Fuwen.WorkflowExecutionRegion
+Penghou.Fuwen.WorkflowExecutionRegion.Phases.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowExecutionPhase!>!
+Penghou.Fuwen.WorkflowExecutionRegion.Phases.init -> void
+Penghou.Fuwen.WorkflowExecutionRegion.RegionPath.get -> string!
+Penghou.Fuwen.WorkflowExecutionRegion.RegionPath.init -> void
+Penghou.Fuwen.WorkflowExecutionRegion.WorkflowExecutionRegion(string! RegionPath, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowExecutionPhase!>! Phases) -> void
+Penghou.Fuwen.WorkflowPlan
+Penghou.Fuwen.WorkflowPlan.CanonicalJsonVersion.get -> string!
+Penghou.Fuwen.WorkflowPlan.CanonicalJsonVersion.init -> void
+Penghou.Fuwen.WorkflowPlan.CapabilityManifest.get -> Penghou.Fuwen.CapabilityManifest!
+Penghou.Fuwen.WorkflowPlan.CapabilityManifest.init -> void
+Penghou.Fuwen.WorkflowPlan.CatalogueBindings.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.WorkflowPlan.CatalogueBindings.init -> void
+Penghou.Fuwen.WorkflowPlan.ExecutionOrder.get -> Penghou.Fuwen.WorkflowExecutionOrder?
+Penghou.Fuwen.WorkflowPlan.ExecutionOrder.init -> void
+Penghou.Fuwen.WorkflowPlan.Prompts.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptDefinition!>?
+Penghou.Fuwen.WorkflowPlan.Prompts.init -> void
+Penghou.Fuwen.PromptMessageRole
+Penghou.Fuwen.PromptMessageRole.System = 0 -> Penghou.Fuwen.PromptMessageRole
+Penghou.Fuwen.PromptMessageRole.User = 1 -> Penghou.Fuwen.PromptMessageRole
+Penghou.Fuwen.PromptParameter
+Penghou.Fuwen.PromptParameter.PromptParameter(string! Name, Penghou.Fuwen.FuwenType! Type) -> void
+Penghou.Fuwen.PromptParameter.Name.get -> string!
+Penghou.Fuwen.PromptParameter.Name.init -> void
+Penghou.Fuwen.PromptParameter.Type.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.PromptParameter.Type.init -> void
+Penghou.Fuwen.PromptMessage
+Penghou.Fuwen.PromptMessage.PromptMessage(Penghou.Fuwen.PromptMessageRole Role, string! Template) -> void
+Penghou.Fuwen.PromptMessage.Role.get -> Penghou.Fuwen.PromptMessageRole
+Penghou.Fuwen.PromptMessage.Role.init -> void
+Penghou.Fuwen.PromptMessage.Template.get -> string!
+Penghou.Fuwen.PromptMessage.Template.init -> void
+Penghou.Fuwen.PromptDefinition
+Penghou.Fuwen.PromptDefinition.PromptDefinition(string! Name, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptParameter!>! Parameters, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptMessage!>! Messages, Penghou.Fuwen.DescriptorReference? RegisteredSource = null) -> void
+Penghou.Fuwen.PromptDefinition.RegisteredSource.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.PromptDefinition.RegisteredSource.init -> void
+Penghou.Fuwen.PromptBinding
+Penghou.Fuwen.PromptBinding.PromptBinding(string! ParameterName, Penghou.Fuwen.Binding! Value) -> void
+Penghou.Fuwen.PromptBinding.ParameterName.get -> string!
+Penghou.Fuwen.PromptBinding.ParameterName.init -> void
+Penghou.Fuwen.PromptBinding.Value.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.PromptBinding.Value.init -> void
+Penghou.Fuwen.PromptDefinition.Name.get -> string!
+Penghou.Fuwen.PromptDefinition.Name.init -> void
+Penghou.Fuwen.PromptDefinition.Parameters.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptParameter!>!
+Penghou.Fuwen.PromptDefinition.Parameters.init -> void
+Penghou.Fuwen.PromptDefinition.Messages.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptMessage!>!
+Penghou.Fuwen.PromptDefinition.Messages.init -> void
+const Penghou.Fuwen.PromptDefinition.SemanticDigestContract = "prompt-definition/v1" -> string!
+const Penghou.Fuwen.PromptRenderer.RenderedDigestContract = "rendered-prompt/v1" -> string!
+Penghou.Fuwen.PromptRenderer
+static Penghou.Fuwen.PromptRenderer.GetRenderedDigest(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RenderedPromptMessage!>! messages) -> string!
+static Penghou.Fuwen.PromptRenderer.Render(Penghou.Fuwen.PromptDefinition! definition, System.Collections.Generic.IReadOnlyDictionary<string!, Penghou.Fuwen.RuntimeValue!>! values) -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RenderedPromptMessage!>!
+static Penghou.Fuwen.PromptRenderer.RenderValue(Penghou.Fuwen.RuntimeValue! value) -> string!
+Penghou.Fuwen.PromptDefinition.GetSemanticDigest() -> string!
+static Penghou.Fuwen.PromptDefinition.GetPlaceholders(string! template) -> System.Collections.Generic.IReadOnlyList<string!>!
+static Penghou.Fuwen.PromptDefinition.ValidateDefinition(Penghou.Fuwen.PromptDefinition! definition) -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.WorkflowPlan.CompilerSemanticVersion.get -> string!
+Penghou.Fuwen.WorkflowPlan.CompilerSemanticVersion.init -> void
+Penghou.Fuwen.WorkflowPlan.FingerprintVersion.get -> string!
+Penghou.Fuwen.WorkflowPlan.FingerprintVersion.init -> void
+Penghou.Fuwen.WorkflowPlan.InputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.WorkflowPlan.InputType.init -> void
+Penghou.Fuwen.WorkflowPlan.IrVersion.get -> string!
+Penghou.Fuwen.WorkflowPlan.IrVersion.init -> void
+Penghou.Fuwen.WorkflowPlan.LanguageVersion.get -> string!
+Penghou.Fuwen.WorkflowPlan.LanguageVersion.init -> void
+Penghou.Fuwen.WorkflowPlan.Name.get -> string!
+Penghou.Fuwen.WorkflowPlan.Name.init -> void
+Penghou.Fuwen.WorkflowPlan.Nodes.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>!
+Penghou.Fuwen.WorkflowPlan.Nodes.init -> void
+Penghou.Fuwen.WorkflowPlan.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.WorkflowPlan.OutputType.init -> void
+Penghou.Fuwen.WorkflowPlan.Revision.get -> string!
+Penghou.Fuwen.WorkflowPlan.Revision.init -> void
+Penghou.Fuwen.WorkflowPlan.RoutingPolicyRevision.get -> string!
+Penghou.Fuwen.WorkflowPlan.RoutingPolicyRevision.init -> void
+Penghou.Fuwen.WorkflowPlan.Schemas.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>!
+Penghou.Fuwen.WorkflowPlan.Schemas.init -> void
+Penghou.Fuwen.WorkflowPlan.WorkflowPlan(string! IrVersion, string! LanguageVersion, string! CompilerSemanticVersion, string! CanonicalJsonVersion, string! FingerprintVersion, string! Name, string! Revision, Penghou.Fuwen.FuwenType! InputType, Penghou.Fuwen.FuwenType! OutputType, string! RoutingPolicyRevision, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! Schemas, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>! CatalogueBindings, Penghou.Fuwen.CapabilityManifest! CapabilityManifest, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.WorkflowNode!>! Nodes, Penghou.Fuwen.WorkflowExecutionOrder? ExecutionOrder = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PromptDefinition!>? Prompts = null) -> void
+Penghou.Fuwen.WorkflowPlanIdentity
+Penghou.Fuwen.WorkflowPlanValidator
+Penghou.Fuwen.WorkflowSourceMap
+Penghou.Fuwen.WorkflowSourceMap.Documents.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SourceDocumentReference!>!
+Penghou.Fuwen.WorkflowSourceMap.Documents.init -> void
+Penghou.Fuwen.WorkflowSourceMap.Entries.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SourceMapEntry!>!
+Penghou.Fuwen.WorkflowSourceMap.Entries.init -> void
+Penghou.Fuwen.WorkflowSourceMap.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.WorkflowSourceMap.ExecutionFingerprint.init -> void
+Penghou.Fuwen.WorkflowSourceMap.SourceFingerprint.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.WorkflowSourceMap.SourceFingerprint.init -> void
+Penghou.Fuwen.WorkflowSourceMap.WorkflowSourceMap(string! ExecutionFingerprint, Penghou.Fuwen.ContentDigest! SourceFingerprint, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SourceDocumentReference!>! Documents, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.SourceMapEntry!>! Entries) -> void
+Penghou.Fuwen.WorkflowSourceMapValidator
+static Penghou.Fuwen.CanonicalJson.Canonicalize(System.Text.Json.JsonElement element) -> byte[]!
+static Penghou.Fuwen.CanonicalJson.Deserialize<T>(System.ReadOnlySpan<byte> utf8Json) -> T
+static Penghou.Fuwen.CanonicalJson.Serialize<T>(T value) -> byte[]!
+static Penghou.Fuwen.RuntimeNodeIdentity.CreateFanOutItem(string! fanOutStructuralPath, Penghou.Fuwen.RuntimeIdentityKey! key, params string![]! descendantSegments) -> string!
+static Penghou.Fuwen.RuntimeNodeIdentity.CreateIteration(string! loopStructuralPath, int iteration, params string![]! descendantSegments) -> string!
+static Penghou.Fuwen.RuntimeNodeIdentity.GetCanonicalKeyBytes(Penghou.Fuwen.RuntimeIdentityKey! key) -> byte[]!
+static Penghou.Fuwen.RuntimeNodeIdentity.GetKeyPathSegment(Penghou.Fuwen.RuntimeIdentityKey! key) -> string!
+static Penghou.Fuwen.RuntimeNodeIdentity.ValidateUniqueKeys(System.Collections.Generic.IEnumerable<Penghou.Fuwen.RuntimeIdentityKey!>! keys) -> void
+static Penghou.Fuwen.RuntimeValue.FromArtifact(Penghou.Fuwen.ArtifactReference! artifact) -> Penghou.Fuwen.RuntimeValue!
+static Penghou.Fuwen.RuntimeValue.FromJson(System.Text.Json.JsonElement value) -> Penghou.Fuwen.RuntimeValue!
+static Penghou.Fuwen.SourceIdentity.ComputeSourceFingerprint(string! formattedSource) -> string!
+static Penghou.Fuwen.SourceIdentity.NormalizeFormattedSource(string! formattedSource) -> string!
+static Penghou.Fuwen.StructuralNodeIdentity.Create(string! workflowName, params string![]! lexicalSegments) -> string!
+static Penghou.Fuwen.StructuralNodeIdentity.ValidateSegment(string! segment) -> void
+static Penghou.Fuwen.WorkflowDefinitionDocument.Create(Penghou.Fuwen.WorkflowPlan! plan) -> Penghou.Fuwen.WorkflowDefinitionDocument!
+static Penghou.Fuwen.WorkflowDefinitionDocument.LoadVerified(string! executionFingerprint, System.ReadOnlySpan<byte> persistedBytes) -> Penghou.Fuwen.WorkflowDefinitionDocument!
+static Penghou.Fuwen.WorkflowGroupManifest.Create(System.Collections.Generic.IEnumerable<Penghou.Fuwen.WorkflowGroupDefinition!>! groups, System.Collections.Generic.IEnumerable<Penghou.Fuwen.WorkflowGroupMember!>! members) -> Penghou.Fuwen.WorkflowGroupManifest!
+static Penghou.Fuwen.WorkflowPlanIdentity.ComputeExecutionFingerprint(Penghou.Fuwen.WorkflowPlan! plan) -> string!
+static Penghou.Fuwen.WorkflowPlanIdentity.GetCanonicalBytes(Penghou.Fuwen.WorkflowPlan! plan) -> byte[]!
+static Penghou.Fuwen.WorkflowPlanIdentity.ValidateExecutionFingerprint(string! executionFingerprint) -> void
+static Penghou.Fuwen.WorkflowPlanValidator.Validate(Penghou.Fuwen.WorkflowPlan! plan) -> void
+static Penghou.Fuwen.WorkflowSourceMapValidator.Validate(Penghou.Fuwen.WorkflowSourceMap! sourceMap) -> void
+static Penghou.Fuwen.WorkflowSourceMapValidator.ValidateForPlan(Penghou.Fuwen.WorkflowSourceMap! sourceMap, Penghou.Fuwen.WorkflowPlan! plan) -> void
+Penghou.Fuwen.PlanRevisionDocument
+Penghou.Fuwen.PlanRevisionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Penghou.Fuwen.PlanRevisionDocument.EnvelopeFingerprint.get -> string!
+Penghou.Fuwen.PlanRevisionEnvelope
+Penghou.Fuwen.PlanRevisionEnvelope.EnvelopeVersion.get -> string!
+Penghou.Fuwen.PlanRevisionEnvelope.EnvelopeVersion.init -> void
+Penghou.Fuwen.PlanRevisionEnvelope.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.PlanRevisionEnvelope.ExecutionFingerprint.init -> void
+Penghou.Fuwen.PlanRevisionEnvelope.ParentRevisionId.get -> string?
+Penghou.Fuwen.PlanRevisionEnvelope.ParentRevisionId.init -> void
+Penghou.Fuwen.PlanRevisionEnvelope.PlanRevisionEnvelope(string! EnvelopeVersion, string! PlanRevisionId, string! ExecutionFingerprint, string? ParentRevisionId, Penghou.Fuwen.PlanRevisionSemantics! Semantics, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PlanRevisionReference!>! References) -> void
+Penghou.Fuwen.PlanRevisionEnvelope.PlanRevisionId.get -> string!
+Penghou.Fuwen.PlanRevisionEnvelope.PlanRevisionId.init -> void
+Penghou.Fuwen.PlanRevisionEnvelope.References.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PlanRevisionReference!>!
+Penghou.Fuwen.PlanRevisionEnvelope.References.init -> void
+Penghou.Fuwen.PlanRevisionEnvelope.Semantics.get -> Penghou.Fuwen.PlanRevisionSemantics!
+Penghou.Fuwen.PlanRevisionEnvelope.Semantics.init -> void
+Penghou.Fuwen.PlanRevisionIntegrityException
+Penghou.Fuwen.PlanRevisionIntegrityException.PlanRevisionIntegrityException(string! message) -> void
+Penghou.Fuwen.PlanRevisionReference
+Penghou.Fuwen.PlanRevisionReference.Artifact.get -> Penghou.Fuwen.ArtifactReference!
+Penghou.Fuwen.PlanRevisionReference.Artifact.init -> void
+Penghou.Fuwen.PlanRevisionReference.Kind.get -> Penghou.Fuwen.PlanRevisionReferenceKind
+Penghou.Fuwen.PlanRevisionReference.Kind.init -> void
+Penghou.Fuwen.PlanRevisionReference.PlanRevisionReference(Penghou.Fuwen.PlanRevisionReferenceKind Kind, Penghou.Fuwen.ArtifactReference! Artifact) -> void
+Penghou.Fuwen.PlanRevisionReferenceKind
+Penghou.Fuwen.PlanRevisionReferenceKind.Evidence = 2 -> Penghou.Fuwen.PlanRevisionReferenceKind
+Penghou.Fuwen.PlanRevisionReferenceKind.Proposal = 0 -> Penghou.Fuwen.PlanRevisionReferenceKind
+Penghou.Fuwen.PlanRevisionReferenceKind.Reason = 1 -> Penghou.Fuwen.PlanRevisionReferenceKind
+Penghou.Fuwen.PlanRevisionSemantics
+Penghou.Fuwen.PlanRevisionSemantics.AcceptanceCriteria.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.PlanRevisionSemantics.AcceptanceCriteria.init -> void
+Penghou.Fuwen.PlanRevisionSemantics.Objective.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.PlanRevisionSemantics.Objective.init -> void
+Penghou.Fuwen.PlanRevisionSemantics.PlanRevisionSemantics(Penghou.Fuwen.ContentDigest! Objective, Penghou.Fuwen.ContentDigest! AcceptanceCriteria, Penghou.Fuwen.ContentDigest! ValidationRequirements) -> void
+Penghou.Fuwen.PlanRevisionSemantics.ValidationRequirements.get -> Penghou.Fuwen.ContentDigest!
+Penghou.Fuwen.PlanRevisionSemantics.ValidationRequirements.init -> void
+const Penghou.Fuwen.PlanRevisionDocument.EnvelopeVersion = "fuwen-revision/v1" -> string!
+const Penghou.Fuwen.PlanRevisionDocument.MaximumCanonicalBytes = 262144 -> int
+const Penghou.Fuwen.PlanRevisionDocument.MaximumReferences = 64 -> int
+static Penghou.Fuwen.PlanRevisionDocument.Create(Penghou.Fuwen.WorkflowDefinitionDocument! definition, string! planRevisionId, string? parentRevisionId, Penghou.Fuwen.PlanRevisionSemantics! semantics, System.Collections.Generic.IEnumerable<Penghou.Fuwen.PlanRevisionReference!>? references = null) -> Penghou.Fuwen.PlanRevisionDocument!
+static Penghou.Fuwen.PlanRevisionDocument.LoadVerified(string! envelopeFingerprint, System.ReadOnlySpan<byte> persistedBytes) -> Penghou.Fuwen.PlanRevisionDocument!
+static Penghou.Fuwen.PlanRevisionDocument.ValidateEnvelopeFingerprint(string! envelopeFingerprint) -> void
+Penghou.Fuwen.PlanRevisionDocument.ReadEnvelope() -> Penghou.Fuwen.PlanRevisionEnvelope!
+Penghou.Fuwen.IPlanRevisionStore
+Penghou.Fuwen.IPlanRevisionStore.ReadAsync(string! planRevisionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.PlanRevisionDocument?>
+Penghou.Fuwen.IPlanRevisionStore.StoreAsync(Penghou.Fuwen.PlanRevisionDocument! revision, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.PlanRevisionWriteDisposition>
+Penghou.Fuwen.InMemoryPlanRevisionStore
+Penghou.Fuwen.InMemoryPlanRevisionStore.InMemoryPlanRevisionStore() -> void
+Penghou.Fuwen.InMemoryPlanRevisionStore.ReadAsync(string! planRevisionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.PlanRevisionDocument?>
+Penghou.Fuwen.InMemoryPlanRevisionStore.StoreAsync(Penghou.Fuwen.PlanRevisionDocument! revision, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.PlanRevisionWriteDisposition>
+Penghou.Fuwen.PlanRevisionConflictException
+Penghou.Fuwen.PlanRevisionConflictException.PlanRevisionConflictException(string! planRevisionId) -> void
+Penghou.Fuwen.PlanRevisionWriteDisposition
+Penghou.Fuwen.PlanRevisionWriteDisposition.AlreadyExists = 1 -> Penghou.Fuwen.PlanRevisionWriteDisposition
+Penghou.Fuwen.PlanRevisionWriteDisposition.Created = 0 -> Penghou.Fuwen.PlanRevisionWriteDisposition
+Penghou.Fuwen.PlanChange
+Penghou.Fuwen.PlanChange.Kind.get -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChange.Kind.init -> void
+Penghou.Fuwen.PlanChange.PlanChange(string? StructuralPath, Penghou.Fuwen.PlanChangeKind Kind) -> void
+Penghou.Fuwen.PlanChange.StructuralPath.get -> string?
+Penghou.Fuwen.PlanChange.StructuralPath.init -> void
+Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.AcceptanceCriteriaChanged = 6 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.Added = 1 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.Changed = 3 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.DependencyChanged = 4 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.ObjectiveChanged = 5 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.Removed = 2 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.Unchanged = 0 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanChangeKind.ValidationRequirementChanged = 7 -> Penghou.Fuwen.PlanChangeKind
+Penghou.Fuwen.PlanRevisionComparer
+Penghou.Fuwen.PlanRevisionComparison
+Penghou.Fuwen.PlanRevisionComparison.Changes.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PlanChange!>!
+Penghou.Fuwen.PlanRevisionComparison.ExecutionFingerprintEqual.get -> bool
+Penghou.Fuwen.PlanRevisionComparison.PlanRevisionComparison(bool executionFingerprintEqual, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.PlanChange!>! changes) -> void
+static Penghou.Fuwen.PlanRevisionComparer.Compare(Penghou.Fuwen.PlanRevisionDocument! beforeRevision, Penghou.Fuwen.WorkflowDefinitionDocument! beforeDefinition, Penghou.Fuwen.PlanRevisionDocument! afterRevision, Penghou.Fuwen.WorkflowDefinitionDocument! afterDefinition) -> Penghou.Fuwen.PlanRevisionComparison!
+Penghou.Fuwen.ExecutionInvocation
+const Penghou.Fuwen.ExecutionInvocation.MaximumPathUtf8Bytes = 1024 -> int
+const Penghou.Fuwen.ExecutionInvocation.MaximumStepRevisionUtf8Bytes = 512 -> int
+const Penghou.Fuwen.ExecutionInvocation.OperationKeyVersion = "fuwen-operation/v1" -> string!
+Penghou.Fuwen.ExecutionInvocation.EffectiveRequestFingerprint.get -> string!
+Penghou.Fuwen.ExecutionInvocation.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.ExecutionInvocation.OperationKey.get -> string!
+Penghou.Fuwen.ExecutionInvocation.RuntimePath.get -> string!
+Penghou.Fuwen.ExecutionInvocation.StepRevision.get -> string!
+Penghou.Fuwen.ExecutionInvocation.StructuralPath.get -> string!
+Penghou.Fuwen.RuntimeArgument
+const Penghou.Fuwen.RuntimeArgument.MaximumNameUtf8Bytes = 256 -> int
+Penghou.Fuwen.RuntimeArgument.RuntimeArgument(string! name, Penghou.Fuwen.RuntimeValue! value) -> void
+Penghou.Fuwen.RuntimeArgument.Name.get -> string!
+Penghou.Fuwen.RuntimeArgument.Value.get -> Penghou.Fuwen.RuntimeValue!
+Penghou.Fuwen.ExecutionRequest
+const Penghou.Fuwen.ExecutionRequest.MaximumArguments = 256 -> int
+Penghou.Fuwen.ExecutionRequest.Arguments.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RuntimeArgument!>!
+Penghou.Fuwen.ExecutionRequest.Invocation.get -> Penghou.Fuwen.ExecutionInvocation!
+Penghou.Fuwen.ActivityExecutionRequest
+Penghou.Fuwen.ActivityExecutionRequest.Activity.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.ContextExecutionRequest
+Penghou.Fuwen.ContextExecutionRequest.Provider.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceContextInput
+const Penghou.Fuwen.InferenceContextInput.MaximumNameUtf8Bytes = 256 -> int
+Penghou.Fuwen.InferenceContextInput.ContextSnapshot.get -> Penghou.Fuwen.ContextSnapshotReference!
+Penghou.Fuwen.InferenceContextInput.Name.get -> string!
+Penghou.Fuwen.InferenceContextInput.SnapshotReference.get -> Penghou.Fuwen.ContextSnapshotReference!
+Penghou.Fuwen.InferenceContextInput.Value.get -> Penghou.Fuwen.RuntimeValue!
+Penghou.Fuwen.InferenceExecutionRequest
+const Penghou.Fuwen.InferenceExecutionRequest.MaximumContextInputs = 256 -> int
+Penghou.Fuwen.InferenceExecutionRequest.Context.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceContextInput!>!
+Penghou.Fuwen.InferenceExecutionRequest.ContextInputs.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceContextInput!>!
+Penghou.Fuwen.InferenceExecutionRequest.Profile.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceExecutionRequest.PromptTemplate.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.InferenceExecutionRequest.Prompt.get -> Penghou.Fuwen.PromptDefinition?
+Penghou.Fuwen.InferenceExecutionRequest.RenderedPrompt.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.RenderedPromptMessage!>?
+Penghou.Fuwen.RenderedPromptMessage
+Penghou.Fuwen.RenderedPromptMessage.RenderedPromptMessage(Penghou.Fuwen.PromptMessageRole Role, string! Text) -> void
+Penghou.Fuwen.RenderedPromptMessage.Role.get -> Penghou.Fuwen.PromptMessageRole
+Penghou.Fuwen.RenderedPromptMessage.Role.init -> void
+Penghou.Fuwen.RenderedPromptMessage.Text.get -> string!
+Penghou.Fuwen.RenderedPromptMessage.Text.init -> void
+Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionRetryDisposition
+Penghou.Fuwen.ExecutionRetryDisposition.InfrastructureOnly = 1 -> Penghou.Fuwen.ExecutionRetryDisposition
+Penghou.Fuwen.ExecutionRetryDisposition.Never = 0 -> Penghou.Fuwen.ExecutionRetryDisposition
+Penghou.Fuwen.ExecutionFailure
+const Penghou.Fuwen.ExecutionFailure.MaximumMessageUtf8Bytes = 4096 -> int
+const Penghou.Fuwen.ExecutionFailure.MaximumProviderCodeUtf8Bytes = 256 -> int
+Penghou.Fuwen.ExecutionFailure.Kind.get -> Penghou.Fuwen.ExecutionFailureKind
+Penghou.Fuwen.ExecutionFailure.MayHaveCommittedEffect.get -> bool
+Penghou.Fuwen.ExecutionFailure.Message.get -> string!
+Penghou.Fuwen.ExecutionFailure.ProviderCode.get -> string?
+Penghou.Fuwen.ExecutionFailure.RetryDisposition.get -> Penghou.Fuwen.ExecutionRetryDisposition
+Penghou.Fuwen.ExecutionObservationKind
+Penghou.Fuwen.ExecutionObservationKind.Failed = 2 -> Penghou.Fuwen.ExecutionObservationKind
+Penghou.Fuwen.ExecutionObservationKind.Requested = 0 -> Penghou.Fuwen.ExecutionObservationKind
+Penghou.Fuwen.ExecutionObservationKind.Succeeded = 1 -> Penghou.Fuwen.ExecutionObservationKind
+Penghou.Fuwen.ExecutionObservation
+Penghou.Fuwen.ExecutionObservation.ExecutionObservation(Penghou.Fuwen.ExecutionInvocation! invocation, Penghou.Fuwen.ExecutionObservationKind kind) -> void
+Penghou.Fuwen.ExecutionObservation.Invocation.get -> Penghou.Fuwen.ExecutionInvocation!
+Penghou.Fuwen.ExecutionObservation.Kind.get -> Penghou.Fuwen.ExecutionObservationKind
+Penghou.Fuwen.ExecutionResult
+Penghou.Fuwen.ExecutionResult.Failure.get -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.ExecutionResult.IsSuccess.get -> bool
+Penghou.Fuwen.ExecutionResult.Output.get -> Penghou.Fuwen.RuntimeValue?
+Penghou.Fuwen.ExecutionResult.Publications.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArtifactPublicationReceipt!>!
+Penghou.Fuwen.ActivityExecutionResult
+Penghou.Fuwen.ActivityExecutionResult.ActivityExecutionResult(Penghou.Fuwen.ExecutionFailure! failure) -> void
+Penghou.Fuwen.ActivityExecutionResult.ActivityExecutionResult(Penghou.Fuwen.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArtifactPublicationReceipt!>? publications = null) -> void
+static Penghou.Fuwen.ActivityExecutionResult.Failed(Penghou.Fuwen.ExecutionFailure! failure) -> Penghou.Fuwen.ActivityExecutionResult!
+static Penghou.Fuwen.ActivityExecutionResult.Succeeded(Penghou.Fuwen.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArtifactPublicationReceipt!>? publications = null) -> Penghou.Fuwen.ActivityExecutionResult!
+Penghou.Fuwen.ContextExecutionResult
+Penghou.Fuwen.ContextExecutionResult.ContextExecutionResult(Penghou.Fuwen.ExecutionFailure! failure) -> void
+Penghou.Fuwen.ContextExecutionResult.ContextSnapshot.get -> Penghou.Fuwen.ContextSnapshotReference?
+static Penghou.Fuwen.ContextExecutionResult.Failed(Penghou.Fuwen.ExecutionFailure! failure) -> Penghou.Fuwen.ContextExecutionResult!
+Penghou.Fuwen.InferenceExecutionResult
+Penghou.Fuwen.IActivityExecutor
+Penghou.Fuwen.IActivityExecutor.ExecuteAsync(Penghou.Fuwen.ActivityExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.ActivityExecutionResult!>
+Penghou.Fuwen.IContextProvider
+Penghou.Fuwen.IContextProvider.ExecuteAsync(Penghou.Fuwen.ContextExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.ContextExecutionResult!>
+Penghou.Fuwen.IInferenceExecutor
+Penghou.Fuwen.IInferenceExecutor.ExecuteAsync(Penghou.Fuwen.InferenceExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceExecutionResult!>
+Penghou.Fuwen.IInferenceExecutorPreflight
+Penghou.Fuwen.IInferenceExecutorPreflight.Preflight(Penghou.Fuwen.InferenceExecutionRequirement! requirement) -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.InferenceExecutionRequirement
+Penghou.Fuwen.InferenceExecutionRequirement.InferenceExecutionRequirement(Penghou.Fuwen.DescriptorReference! profile, Penghou.Fuwen.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? tools = null, bool hasContextInputs = false) -> void
+Penghou.Fuwen.InferenceExecutionRequirement.HasContextInputs.get -> bool
+Penghou.Fuwen.InferenceExecutionRequirement.Profile.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceExecutionRequirement.PromptTemplate.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.InferenceExecutionRequirement.PromptDigest.get -> string?
+Penghou.Fuwen.InferenceExecutionRequirement.Tools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.InferenceContextDeliveryEvidence
+Penghou.Fuwen.InferenceContextDeliveryEvidence.InferenceContextDeliveryEvidence(string! name, Penghou.Fuwen.ContextSnapshotReference! contextSnapshot) -> void
+Penghou.Fuwen.InferenceContextDeliveryEvidence.ContextSnapshot.get -> Penghou.Fuwen.ContextSnapshotReference!
+Penghou.Fuwen.InferenceContextDeliveryEvidence.Name.get -> string!
+Penghou.Fuwen.InferenceExecutionEvidence
+const Penghou.Fuwen.InferenceExecutionEvidence.MaximumAttempts = 32 -> int
+const Penghou.Fuwen.InferenceExecutionEvidence.MaximumDiagnosticUtf8Bytes = 1024 -> int
+const Penghou.Fuwen.InferenceExecutionEvidence.MaximumIdentityUtf8Bytes = 256 -> int
+Penghou.Fuwen.InferenceExecutionEvidence.InferenceExecutionEvidence(Penghou.Fuwen.DescriptorReference! profile, Penghou.Fuwen.DescriptorReference? promptTemplate, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceAttemptEvidence!>! attempts, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, bool wasRepaired = false, int repairAttempts = 0, string? repairStrategy = null, string? policyRevision = null, string? routingPolicyRevision = null, long? durationMilliseconds = null, Penghou.Fuwen.InferenceModality modality = Penghou.Fuwen.InferenceModality.StructuredText, Penghou.Fuwen.InferenceCostEvidence? cost = null, string? promptDigest = null, string? renderedPromptDigest = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>? admittedTools = null, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceContextDeliveryEvidence!>? contextInputs = null, Penghou.Fuwen.ContentDigest? contextPayloadDigest = null, int? contextPayloadUtf8Bytes = null, string? contextDeliveryPolicyRevision = null) -> void
+Penghou.Fuwen.InferenceExecutionEvidence.AdmittedTools.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>?
+Penghou.Fuwen.InferenceExecutionEvidence.Attempts.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceAttemptEvidence!>!
+Penghou.Fuwen.InferenceExecutionEvidence.CompletionTokens.get -> int?
+Penghou.Fuwen.InferenceExecutionEvidence.ContextDeliveryPolicyRevision.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.ContextInputs.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceContextDeliveryEvidence!>!
+Penghou.Fuwen.InferenceExecutionEvidence.ContextPayloadDigest.get -> Penghou.Fuwen.ContentDigest?
+Penghou.Fuwen.InferenceExecutionEvidence.ContextPayloadUtf8Bytes.get -> int?
+Penghou.Fuwen.InferenceExecutionEvidence.Cost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceExecutionEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceExecutionEvidence.Modality.get -> Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceExecutionEvidence.PolicyRevision.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.PromptTemplate.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.InferenceExecutionEvidence.PromptDigest.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.RenderedPromptDigest.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.PromptTokens.get -> int?
+Penghou.Fuwen.InferenceExecutionEvidence.Profile.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceExecutionEvidence.RepairAttempts.get -> int
+Penghou.Fuwen.InferenceExecutionEvidence.RepairStrategy.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.RoutingPolicyRevision.get -> string?
+Penghou.Fuwen.InferenceExecutionEvidence.TotalTokens.get -> int?
+Penghou.Fuwen.InferenceExecutionEvidence.WasRepaired.get -> bool
+Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceModality.Audio = 3 -> Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceModality.Image = 1 -> Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceModality.StructuredText = 0 -> Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceModality.Video = 2 -> Penghou.Fuwen.InferenceModality
+Penghou.Fuwen.InferenceCostEvidence
+Penghou.Fuwen.InferenceCostEvidence.InferenceCostEvidence(string! currencyCode, long amountMicrounits, bool isEstimated, string? pricingRevision = null) -> void
+Penghou.Fuwen.InferenceCostEvidence.AmountMicrounits.get -> long
+Penghou.Fuwen.InferenceCostEvidence.CurrencyCode.get -> string!
+Penghou.Fuwen.InferenceCostEvidence.IsEstimated.get -> bool
+Penghou.Fuwen.InferenceCostEvidence.PricingRevision.get -> string?
+Penghou.Fuwen.InferenceAttemptEvidence
+Penghou.Fuwen.InferenceAttemptEvidence.InferenceAttemptEvidence(int attempt, string! provider, string! model, string? endpointId, bool succeeded, string? failureCode = null, string? failureMessage = null, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, long? durationMilliseconds = null, Penghou.Fuwen.InferenceCostEvidence? cost = null) -> void
+Penghou.Fuwen.InferenceAttemptEvidence.Attempt.get -> int
+Penghou.Fuwen.InferenceAttemptEvidence.EndpointId.get -> string?
+Penghou.Fuwen.InferenceAttemptEvidence.FailureCode.get -> string?
+Penghou.Fuwen.InferenceAttemptEvidence.FailureMessage.get -> string?
+Penghou.Fuwen.InferenceAttemptEvidence.CompletionTokens.get -> int?
+Penghou.Fuwen.InferenceAttemptEvidence.Cost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceAttemptEvidence.DurationMilliseconds.get -> long?
+Penghou.Fuwen.InferenceAttemptEvidence.Model.get -> string!
+Penghou.Fuwen.InferenceAttemptEvidence.Provider.get -> string!
+Penghou.Fuwen.InferenceAttemptEvidence.PromptTokens.get -> int?
+Penghou.Fuwen.InferenceAttemptEvidence.Succeeded.get -> bool
+Penghou.Fuwen.InferenceAttemptEvidence.TotalTokens.get -> int?
+Penghou.Fuwen.InferenceExecutionResult.InferenceExecutionResult(Penghou.Fuwen.ExecutionFailure! failure, Penghou.Fuwen.InferenceExecutionEvidence? evidence = null) -> void
+Penghou.Fuwen.InferenceExecutionResult.InferenceExecutionResult(Penghou.Fuwen.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArtifactPublicationReceipt!>? publications = null, Penghou.Fuwen.InferenceExecutionEvidence? evidence = null) -> void
+Penghou.Fuwen.InferenceExecutionResult.Evidence.get -> Penghou.Fuwen.InferenceExecutionEvidence?
+static Penghou.Fuwen.InferenceExecutionResult.Failed(Penghou.Fuwen.ExecutionFailure! failure, Penghou.Fuwen.InferenceExecutionEvidence? evidence = null) -> Penghou.Fuwen.InferenceExecutionResult!
+static Penghou.Fuwen.InferenceExecutionResult.Succeeded(Penghou.Fuwen.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ArtifactPublicationReceipt!>? publications = null, Penghou.Fuwen.InferenceExecutionEvidence? evidence = null) -> Penghou.Fuwen.InferenceExecutionResult!
+Penghou.Fuwen.IExecutionObserver
+Penghou.Fuwen.IExecutionObserver.ObserveAsync(Penghou.Fuwen.ExecutionObservation! observation, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.IInferenceProtectedPayloadStore
+Penghou.Fuwen.IInferenceProtectedPayloadStore.GetAsync(Penghou.Fuwen.InferenceProtectedPayloadReadRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.ReadOnlyMemory<byte>?>
+Penghou.Fuwen.IInferenceProtectedPayloadStore.PutAsync(Penghou.Fuwen.InferenceProtectedPayloadWriteRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.ProtectedPayloadReference!>
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest.InferenceProtectedPayloadReadRequest(string! interactionId, string! scope, Penghou.Fuwen.DescriptorReference! tool, Penghou.Fuwen.ProtectedPayloadReference! payload) -> void
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest.InteractionId.get -> string!
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest.Payload.get -> Penghou.Fuwen.ProtectedPayloadReference!
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest.Scope.get -> string!
+Penghou.Fuwen.InferenceProtectedPayloadReadRequest.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.InferenceProtectedPayloadWriteRequest(string! interactionId, string! scope, Penghou.Fuwen.DescriptorReference! tool, string! operationKey, System.ReadOnlyMemory<byte> content) -> void
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.Content.get -> System.ReadOnlyMemory<byte>
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.InteractionId.get -> string!
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.OperationKey.get -> string!
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.Scope.get -> string!
+Penghou.Fuwen.InferenceProtectedPayloadWriteRequest.Tool.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.IInferenceTurnBudgetAuthority
+Penghou.Fuwen.IInferenceTurnBudgetAuthority.QuoteMaximumAsync(Penghou.Fuwen.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.InferenceTurnBudgetQuote!>
+Penghou.Fuwen.InferenceTurnBudgetQuote
+Penghou.Fuwen.InferenceTurnBudgetQuote.BindingRevision.get -> string!
+Penghou.Fuwen.InferenceTurnBudgetQuote.InferenceTurnBudgetQuote(string! bindingRevision, long? maximumPromptTokens, long? maximumCompletionTokens, long? maximumTotalTokens, Penghou.Fuwen.InferenceCostEvidence? maximumCost = null) -> void
+Penghou.Fuwen.InferenceTurnBudgetQuote.MaximumCompletionTokens.get -> long?
+Penghou.Fuwen.InferenceTurnBudgetQuote.MaximumCost.get -> Penghou.Fuwen.InferenceCostEvidence?
+Penghou.Fuwen.InferenceTurnBudgetQuote.MaximumPromptTokens.get -> long?
+Penghou.Fuwen.InferenceTurnBudgetQuote.MaximumTotalTokens.get -> long?
+Penghou.Fuwen.InferenceTurnFailureException
+Penghou.Fuwen.InferenceTurnFailureException.Failure.get -> Penghou.Fuwen.ExecutionFailure!
+Penghou.Fuwen.InferenceTurnFailureException.InferenceTurnFailureException(Penghou.Fuwen.ExecutionFailure! failure) -> void
+Penghou.Fuwen.InferenceTurnRequest.BudgetEnforcement.get -> Penghou.Fuwen.InferenceBudgetEnforcement
+Penghou.Fuwen.InferenceTurnRequest.InferenceTurnRequest(Penghou.Fuwen.InferenceBudgetEnforcement budgetEnforcement, string! interactionId, int turnOrdinal, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceConversationMessage!>! conversation, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.InferenceToolRequirement!>! visibleTools, Penghou.Fuwen.InferenceLimitSet? remainingLimits = null, int? maximumNewToolCalls = null, int? maxCompletionTokens = null, int? timeoutSeconds = null) -> void
+const Penghou.Fuwen.FuwenContracts.SelectionIrVersion = "fuwen-ir/v5-selection" -> string!
+Penghou.Fuwen.FanOutNode.Selection.get -> Penghou.Fuwen.FanOutSelection?
+Penghou.Fuwen.FanOutNode.Selection.init -> void
+Penghou.Fuwen.FanOutSelection
+Penghou.Fuwen.FanOutSelection.Epoch.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.FanOutSelection.Epoch.init -> void
+Penghou.Fuwen.FanOutSelection.ReplacesEpoch.get -> Penghou.Fuwen.Binding!
+Penghou.Fuwen.FanOutSelection.ReplacesEpoch.init -> void
+Penghou.Fuwen.FanOutSelection.MaximumEpochs.get -> int
+Penghou.Fuwen.FanOutSelection.MaximumEpochs.init -> void
+Penghou.Fuwen.FanOutSelection.FanOutSelection(Penghou.Fuwen.Binding! Epoch, Penghou.Fuwen.Binding! ReplacesEpoch, int MaximumEpochs) -> void
+const Penghou.Fuwen.FuwenContracts.RunScopedDynamicsIrVersion = "fuwen-ir/v6-run-scoped-dynamics" -> string!
+Penghou.Fuwen.WorkflowPlan.ExpandedGroupScopes.get -> bool
+Penghou.Fuwen.WorkflowPlan.ExpandedGroupScopes.init -> void
+Penghou.Fuwen.WorkflowPlan.UsesExpandedGroupScopes.get -> bool

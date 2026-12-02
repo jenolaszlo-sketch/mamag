@@ -1,0 +1,58 @@
+{
+  "languageVersion": "fuwen-language/v1",
+  "sourceExtension": ".fuwen",
+  "lexical": {
+    "identifier": "[A-Za-z_$][A-Za-z0-9_$-]*",
+    "number": "-?(0|[1-9][0-9]*)(\\.[0-9]+)?([eE][+-]?[0-9]+)?",
+    "string": "JSON string literal, or triple-quoted raw multi-line literal",
+    "tripleQuotedString": "'\"\"\"' raw-text '\"\"\"' (may span lines; no escape processing; cannot contain '\"\"\"')",
+    "comments": [
+      "// to end of line",
+      "/* ... */"
+    ],
+    "coordinates": "zero-based UTF-8 byte offsets plus zero-based UTF-16 columns"
+  },
+  "productions": {
+    "source": "declaration*",
+    "declaration": "schema | enum | capability | prompt | toolset | workflow",
+    "toolset": "'toolset' identifier '{' ('use' descriptor ';'?)* '}'",
+    "prompt": "'prompt' identifier '(' (identifier ':' type (','|';'))* ')' ('{' promptMessage+ '}' | 'uses' 'registered' descriptor ';'?)",
+    "promptMessage": "('system' | 'user') string",
+    "inferenceNode": "'infer' identifier (':' type)? '=' 'infer'? descriptor (('using'|',') descriptor arguments? | 'prompt' identifier ('(' (identifier (':'|'=') binding (','|';'))* ')')?) ('tools' ('none' | identifier | '[' descriptor (','|';')* ']'))? (('with'|'context') identifier (',' identifier)*)? ('limits' (('maxTokens' number)|('timeout' number)){1,2} ('aggregate' 'advisory'? aggregateLimit+)?)? (('->'|':') type)? ('on' 'failure' '[' identifier (',' identifier)* ']' 'fallback' staticBinding)? ';'?",
+    "aggregateLimit": "('turns'|'modelCalls'|'toolCalls'|'promptTokens'|'completionTokens'|'totalTokens'|'durationMs'|'toolArgumentBytes'|'toolResultBytes'|'retainedConversationBytes'|'retainedEvidenceBytes') number | 'cost' string number",
+    "schema": "schema identifier descriptor? '{' field* '}'",
+    "enum": "enum identifier descriptor? '{' enumMember* '}'",
+    "capability": "capability string (':' string)? ';'?",
+    "workflow": "workflow identifier ('@' string)? ('version'|'revision')? '(' (identifier ':' type)? ')' (('->'|'returns'|'output') ':'? type)? ('routing' ':' string)? '{' node* '}'",
+    "field": "identifier ':' type (','|';')",
+    "enumMember": "identifier ('=' string)? (','|';')",
+    "node": "contextNode | activityNode | inferenceNode | conditional | fanout | repeat | checkpoint | wait | return",
+    "fanout": "'fanout' identifier 'over' binding 'as' identifier ':' type 'key' binding 'max' number ('concurrency' number)? '{' fanoutBody* '}' 'yield' binding ('->'|':') type",
+    "fanoutBody": "contextNode | activityNode | inferenceNode | conditional",
+    "repeat": "'repeat' identifier 'max' number 'state' identifier ':' type '=' binding '{' repeatBody* '}' 'continue' binding 'break' condition (('->'|':') type)? ';'?",
+    "repeatBody": "contextNode | activityNode | inferenceNode | conditional | checkpoint | wait",
+    "checkpoint": "'checkpoint' identifier 'value' binding ('->'|':') type ';'?",
+    "wait": "'wait' identifier 'signal' identifier 'type' type ('timeout' number)? ';'?",
+    "contextNode": "context identifier ('=' context)? descriptor arguments ('->'|':')? type? ';'?",
+    "activityNode": "activity identifier ('=' activity)? descriptor arguments ('->'|':')? type? ';'?",
+    "conditional": "if identifier? condition '{' node* '}' 'else' '{' node* '}' ('merge' identifier ('.' identifier)* ',' identifier ('.' identifier)* ('->'|':') type ';'?)?",
+    "return": "return binding ';'?",
+    "descriptor": "string | identifier ('@' (string|identifier))? ('#' (string|identifier))?",
+    "type": "string | bool | boolean | int | integer | number | duration | json | identifier | list '<' type '>' ('[' number ']')? | artifact '<' descriptor '>'",
+    "arguments": "'(' (identifier (':'|'=') binding (','|';'))* ')'",
+    "condition": "'not' binding | binding (('=='|'!='|'<'|'<='|'>'|'>='|'and'|'or') binding) | binding 'exists'",
+    "binding": "JSON literal | identifier ('.' identifier)* | '[' (binding ',')* ']' | '{' (string ':' binding ',')* '}'",
+    "staticBinding": "JSON literal | '[' (staticBinding ',')* ']' | '{' (string ':' staticBinding ',')* '}'"
+  },
+  "semanticRules": [
+    "Descriptor pins are exact kind, name, version, and sha256 descriptor/v1 digest identities.",
+    "Conditional branches are control-only unless an explicit merge names one value from each branch with an exact shared result type; branch-local return values cannot escape the branch.",
+    "A fan-out body contains only context, activity, inference, and conditional nodes; it sees the workflow input, current item, and earlier body outputs, but no outer node. Keys are item projections validated before child work; results aggregate in source order.",
+    "A repeat body contains only context, activity, inference, conditional, checkpoint, and wait nodes; it sees loop state, iteration, and earlier body outputs. Continue and break are explicit and the iteration count is bounded.",
+    "A workflow has one complete return and no cross-region output references.",
+    "The trusted catalogue, not source text, is authoritative for schemas and callable contracts.",
+    "All parser dimensions are bounded by CompilationBudget; diagnostic codes are stable API values.",
+    "Workflow-owned prompt declarations are part of the current IR; prompt placeholders use '{{ name }}' and must reference declared typed parameters; bindings share the inference node's region scope. Toolset declarations expand to exact tool descriptor lists on inference nodes, resolve through the trusted catalogue, and admit only effect-free, read-only, and idempotent retry-safe write tools. Inference limits declare per-node bounds: 'limits maxTokens N timeout S' accepts either or both; maxTokens participates in execution fingerprints and timeouts bound wall-clock time per attempt without retry. An aggregate section ('aggregate advisory? turns N modelCalls N toolCalls N promptTokens N completionTokens N totalTokens N durationMs N cost \"USD\" MICRUNITS toolArgumentBytes N toolResultBytes N retainedConversationBytes N retainedEvidenceBytes N') is part of the current inference protocol; dimensions are positive, unique, bounded, and source limits only narrow host ceilings. Strict is the default; advisory explicitly permits after-call prompt, total-token, and cost monitoring, while host ceilings remain strict.",
+    "Inference fallbacks select only supported definitive failure codes and a static value with the exact inference output type. Possibly committed, cancellation, fencing, timeout, and unknown-budget failures cannot be handled. Fallback-bearing plans use fuwen-ir/v2-inference-fallback; earlier runtimes reject that IR version. The original failed operation remains durable and a separate fallback step records the authored disposition. Fallbacks in fan-out or repeat bodies are rejected until item-scoped failed-operation evidence is durable."
+  ]
+}

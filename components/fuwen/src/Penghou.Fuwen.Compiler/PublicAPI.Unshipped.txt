@@ -1,0 +1,376 @@
+#nullable enable
+Penghou.Fuwen.Compiler.ITrustedCatalogueDiscovery
+Penghou.Fuwen.Compiler.ITrustedCatalogueDiscovery.TryGetDescriptor(Penghou.Fuwen.DescriptorKind kind, string! name, string! version, out Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? descriptor) -> bool
+Penghou.Fuwen.Compiler.ITrustedCatalogueDiscovery.TryGetDescriptor(Penghou.Fuwen.DescriptorReference! descriptor, out Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? result) -> bool
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.TryGetDescriptor(Penghou.Fuwen.DescriptorKind kind, string! name, string! version, out Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? descriptor) -> bool
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.TryGetDescriptor(Penghou.Fuwen.DescriptorReference! descriptor, out Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? result) -> bool
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ConditionalBranchValueUnsupported = "FWN-CONTROL-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.FanOutBodyUnsupported = "FWN-CONTROL-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.LexUnterminatedComment = "FWN-LEX-004" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.LexInvalidUnicode = "FWN-LEX-005" -> string!
+Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenTokenKind.Identifier = 0 -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenTokenKind.String = 1 -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenTokenKind.Number = 2 -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenTokenKind.Symbol = 3 -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenTokenKind.EndOfFile = 4 -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenToken
+Penghou.Fuwen.Compiler.FuwenToken.FuwenToken(Penghou.Fuwen.Compiler.FuwenTokenKind Kind, string! Text, Penghou.Fuwen.SourceSpan! Span) -> void
+Penghou.Fuwen.Compiler.FuwenToken.Kind.get -> Penghou.Fuwen.Compiler.FuwenTokenKind
+Penghou.Fuwen.Compiler.FuwenToken.Text.get -> string!
+Penghou.Fuwen.Compiler.FuwenToken.Span.get -> Penghou.Fuwen.SourceSpan!
+Penghou.Fuwen.Compiler.FuwenLexResult
+Penghou.Fuwen.Compiler.FuwenLexResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.FuwenLexResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.FuwenLexResult.Tokens.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.FuwenToken!>!
+Penghou.Fuwen.Compiler.FuwenLexResult.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+static Penghou.Fuwen.Compiler.FuwenLexer.Lex(string! source, string! documentId = "source.fuwen", Penghou.Fuwen.Compiler.CompilationBudget? budget = null) -> Penghou.Fuwen.Compiler.FuwenLexResult!
+Penghou.Fuwen.Compiler.FuwenFormatter
+static Penghou.Fuwen.Compiler.FuwenFormatter.Format(string! source, Penghou.Fuwen.Compiler.CompilationBudget? budget = null) -> string!
+Penghou.Fuwen.Compiler.WorkflowFormatter
+static Penghou.Fuwen.Compiler.WorkflowFormatter.Format(string! source, Penghou.Fuwen.Compiler.CompilationBudget? budget = null) -> string!
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.Compilation.get -> Penghou.Fuwen.Compiler.CompilationResult!
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.FormattedSource.get -> string!
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.GroupedDefinition.get -> Penghou.Fuwen.GroupedWorkflowDefinitionDocument?
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.Plan.get -> Penghou.Fuwen.WorkflowPlan?
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.SourceMap.get -> Penghou.Fuwen.WorkflowSourceMap?
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.FuwenSourceCompilationResult.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+Penghou.Fuwen.Compiler.FuwenSourceCompiler
+Penghou.Fuwen.Compiler.FuwenSourceCompiler.FuwenSourceCompiler(Penghou.Fuwen.Compiler.ITrustedCatalogue! catalogue, Penghou.Fuwen.Compiler.CompilationBudget? hostBudget = null, Penghou.Fuwen.Compiler.CapabilityGrantPolicy? capabilityPolicy = null) -> void
+Penghou.Fuwen.Compiler.FuwenSourceCompiler.Compile(string! source, string! documentId = "source.fuwen", string! logicalName = "source.fuwen", Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> Penghou.Fuwen.Compiler.FuwenSourceCompilationResult!
+Penghou.Fuwen.Compiler.FuwenSourceCompiler.CompileAsync(string! source, string! documentId = "source.fuwen", string! logicalName = "source.fuwen", Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.FuwenSourceCompilationResult!>
+const Penghou.Fuwen.Compiler.CompilationBudget.DefaultMaximumDiagnostics = 100 -> int
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueArtifactDescriptorMismatch = "FWN-RUNTIME-011" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueCanonicalJsonInvalid = "FWN-RUNTIME-004" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueDepthExceeded = "FWN-RUNTIME-009" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueEnumLiteralInvalid = "FWN-RUNTIME-012" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueKindMismatch = "FWN-RUNTIME-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueListLimitExceeded = "FWN-RUNTIME-008" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueMalformed = "FWN-RUNTIME-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueMissing = "FWN-RUNTIME-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueNodeLimitExceeded = "FWN-RUNTIME-010" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueNumberInvalid = "FWN-RUNTIME-013" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueRequiredFieldMissing = "FWN-RUNTIME-006" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueSchemaNotFound = "FWN-RUNTIME-005" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.RuntimeValueUnknownField = "FWN-RUNTIME-007" -> string!
+Penghou.Fuwen.Compiler.CompilationBudget
+Penghou.Fuwen.Compiler.CompilationBudget.CompilationBudget(long maxSourceBytes = 1048576, long maxTokens = 100000, long maxAstNodes = 100000, int maxNestingDepth = 128, int maxWorkflowNodes = 1000, int maxSchemas = 1000, int maxSchemaDepth = 64, int maxSchemaFields = 10000, int maxExpressions = 100000, long maxStringBytes = 1048576, int maxDiagnostics = 100, int maxCatalogueLookups = 10000, long maxCatalogueLookupMilliseconds = 5000, long maxCompilationMilliseconds = 30000) -> void
+Penghou.Fuwen.Compiler.RuntimeValueValidationResult
+Penghou.Fuwen.Compiler.RuntimeValueValidationResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.RuntimeValueValidationResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.RuntimeValueValidator
+static Penghou.Fuwen.Compiler.CompilationBudget.Default.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+static Penghou.Fuwen.Compiler.CompilationBudget.HostDefaults.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.CompilationBudget.MaxAstNodes.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxCatalogueLookupMilliseconds.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxCatalogueLookups.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxCompilationMilliseconds.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxDiagnostics.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxExpressions.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxNestingDepth.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxSchemaDepth.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxSchemaFields.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxSchemas.get -> int
+Penghou.Fuwen.Compiler.CompilationBudget.MaxSourceBytes.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxStringBytes.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxTokens.get -> long
+Penghou.Fuwen.Compiler.CompilationBudget.MaxWorkflowNodes.get -> int
+static Penghou.Fuwen.Compiler.CompilationBudget.ApplyCaller(Penghou.Fuwen.Compiler.CompilationBudget! host, Penghou.Fuwen.Compiler.CompilationBudget! caller) -> Penghou.Fuwen.Compiler.CompilationBudget!
+static Penghou.Fuwen.Compiler.CompilationBudget.CreateEffective(Penghou.Fuwen.Compiler.CompilationBudget! host, Penghou.Fuwen.Compiler.CompilationBudget! caller) -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.CompilationBudget.IsAtMost(Penghou.Fuwen.Compiler.CompilationBudget! ceiling) -> bool
+Penghou.Fuwen.Compiler.CompilationBudget.Narrow(Penghou.Fuwen.Compiler.CompilationBudget! caller) -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.AstNodes = 2 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.CatalogueLookupMilliseconds = 12 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.CatalogueLookups = 11 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.CompilationMilliseconds = 13 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.Diagnostics = 10 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.Expressions = 8 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.NestingDepth = 3 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.SchemaDepth = 6 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.SchemaFields = 7 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.Schemas = 5 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.SourceBytes = 0 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.StringBytes = 9 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.Tokens = 1 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetDimension.WorkflowNodes = 4 -> Penghou.Fuwen.Compiler.CompilationBudgetDimension
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation.Budget.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation.ExceededDimensions.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.CompilationBudgetDimension>!
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation.IsWithinBudget.get -> bool
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluation.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+static Penghou.Fuwen.Compiler.CompilationBudgetEvaluator.Evaluate(Penghou.Fuwen.Compiler.CompilationBudget! budget, Penghou.Fuwen.Compiler.CompilationUsageSummary! usage) -> Penghou.Fuwen.Compiler.CompilationBudgetEvaluation!
+Penghou.Fuwen.Compiler.CompilationBudgetEvaluator
+Penghou.Fuwen.Compiler.CompilationBudgetTracker
+Penghou.Fuwen.Compiler.CompilationBudgetTracker.CompilationBudgetTracker(Penghou.Fuwen.Compiler.CompilationBudget! budget) -> void
+Penghou.Fuwen.Compiler.CompilationBudgetTracker.Evaluate() -> Penghou.Fuwen.Compiler.CompilationBudgetEvaluation!
+Penghou.Fuwen.Compiler.CompilationBudgetTracker.IsExceeded(Penghou.Fuwen.Compiler.CompilationBudgetDimension dimension) -> bool
+Penghou.Fuwen.Compiler.CompilationBudgetTracker.Snapshot() -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+Penghou.Fuwen.Compiler.CompilationBudgetTracker.TryConsume(Penghou.Fuwen.Compiler.CompilationBudgetDimension dimension, long amount = 1) -> bool
+Penghou.Fuwen.Compiler.CompilationResult
+Penghou.Fuwen.Compiler.CompilationResult.CompilationResult(Penghou.Fuwen.WorkflowPlan? plan, System.Collections.Generic.IEnumerable<Penghou.Fuwen.Compiler.CompilerDiagnostic!>! diagnostics, Penghou.Fuwen.Compiler.CompilationUsageSummary! usage, Penghou.Fuwen.Compiler.CompilationBudget! budget) -> void
+Penghou.Fuwen.Compiler.CompilationResult.Budget.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.CompilationResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.CompilationResult.Definition.get -> Penghou.Fuwen.WorkflowDefinitionDocument?
+Penghou.Fuwen.Compiler.CompilationResult.Plan.get -> Penghou.Fuwen.WorkflowPlan?
+Penghou.Fuwen.Compiler.CompilationResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.CompilationResult.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+Penghou.Fuwen.Compiler.CompilationUsageSummary
+Penghou.Fuwen.Compiler.CompilationUsageSummary.CompilationUsageSummary(long sourceBytes = 0, long tokens = 0, long astNodes = 0, int nestingDepth = 0, int workflowNodes = 0, int schemas = 0, int schemaDepth = 0, int schemaFields = 0, int expressions = 0, long stringBytes = 0, int diagnostics = 0, int catalogueLookups = 0, long catalogueLookupMilliseconds = 0, long compilationMilliseconds = 0) -> void
+Penghou.Fuwen.Compiler.CompilationUsageSummary.AstNodes.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.CatalogueLookupMilliseconds.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.CatalogueLookups.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.CompilationMilliseconds.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.Diagnostics.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.Expressions.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.NestingDepth.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.SchemaDepth.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.SchemaFields.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.Schemas.get -> int
+Penghou.Fuwen.Compiler.CompilationUsageSummary.SourceBytes.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.StringBytes.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.Tokens.get -> long
+Penghou.Fuwen.Compiler.CompilationUsageSummary.WorkflowNodes.get -> int
+Penghou.Fuwen.Compiler.CompilerDiagnostic
+Penghou.Fuwen.Compiler.CompilerDiagnostic.CompilerDiagnostic(string! code, Penghou.Fuwen.Compiler.DiagnosticSeverity severity, Penghou.Fuwen.Compiler.DiagnosticPhase phase, string! message, string? path = null, Penghou.Fuwen.SourceSpan? span = null, string? expected = null, string? actual = null) -> void
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Actual.get -> string?
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Code.get -> string!
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Expected.get -> string?
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Message.get -> string!
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Path.get -> string?
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Phase.get -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Severity.get -> Penghou.Fuwen.Compiler.DiagnosticSeverity
+Penghou.Fuwen.Compiler.CompilerDiagnostic.Span.get -> Penghou.Fuwen.SourceSpan?
+Penghou.Fuwen.Compiler.CompilerDiagnosticCodes
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.DiagnosticsTruncated = "FWN-BUDGET-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.InvalidBudget = "FWN-BUDGET-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetSourceBytesExceeded = "FWN-BUDGET-101" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetTokensExceeded = "FWN-BUDGET-102" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetAstNodesExceeded = "FWN-BUDGET-103" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetNestingDepthExceeded = "FWN-BUDGET-104" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetWorkflowNodesExceeded = "FWN-BUDGET-105" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetSchemasExceeded = "FWN-BUDGET-106" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetSchemaDepthExceeded = "FWN-BUDGET-107" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetSchemaFieldsExceeded = "FWN-BUDGET-108" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetExpressionsExceeded = "FWN-BUDGET-109" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetStringBytesExceeded = "FWN-BUDGET-110" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetCatalogueLookupsExceeded = "FWN-BUDGET-111" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded = "FWN-BUDGET-112" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetCompilationMillisecondsExceeded = "FWN-BUDGET-113" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BudgetDiagnosticsExceeded = "FWN-BUDGET-114" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CanonicalDefinitionTooLarge = "FWN-BUDGET-115" -> string!
+Penghou.Fuwen.Compiler.DiagnosticBuilder
+Penghou.Fuwen.Compiler.DiagnosticBuilder.DiagnosticBuilder(int maximumCount = 100) -> void
+Penghou.Fuwen.Compiler.DiagnosticBuilder.Add(Penghou.Fuwen.Compiler.CompilerDiagnostic! diagnostic) -> bool
+Penghou.Fuwen.Compiler.DiagnosticBuilder.Count.get -> int
+Penghou.Fuwen.Compiler.DiagnosticBuilder.DroppedCount.get -> int
+Penghou.Fuwen.Compiler.DiagnosticBuilder.ToImmutable() -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.DiagnosticCollection
+const Penghou.Fuwen.Compiler.DiagnosticCollection.MaximumInputDiagnostics = 100000 -> int
+Penghou.Fuwen.Compiler.DiagnosticCollection.DiagnosticCollection(System.Collections.Generic.IEnumerable<Penghou.Fuwen.Compiler.CompilerDiagnostic!>! diagnostics, int maximumCount = 100) -> void
+Penghou.Fuwen.Compiler.DiagnosticCollection.Count.get -> int
+Penghou.Fuwen.Compiler.DiagnosticCollection.DroppedCount.get -> int
+Penghou.Fuwen.Compiler.DiagnosticCollection.IsTruncated.get -> bool
+Penghou.Fuwen.Compiler.DiagnosticCollection.this[int index].get -> Penghou.Fuwen.Compiler.CompilerDiagnostic!
+Penghou.Fuwen.Compiler.DiagnosticCollection.GetEnumerator() -> System.Collections.Generic.IEnumerator<Penghou.Fuwen.Compiler.CompilerDiagnostic!>!
+Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Admission = 6 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Binding = 3 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Budget = 7 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.General = 0 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Lexing = 1 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Parsing = 2 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Typing = 4 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticPhase.Validation = 5 -> Penghou.Fuwen.Compiler.DiagnosticPhase
+Penghou.Fuwen.Compiler.DiagnosticSeverity
+Penghou.Fuwen.Compiler.DiagnosticSeverity.Error = 2 -> Penghou.Fuwen.Compiler.DiagnosticSeverity
+Penghou.Fuwen.Compiler.DiagnosticSeverity.Info = 0 -> Penghou.Fuwen.Compiler.DiagnosticSeverity
+Penghou.Fuwen.Compiler.DiagnosticSeverity.Warning = 1 -> Penghou.Fuwen.Compiler.DiagnosticSeverity
+Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult
+Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult.Results.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.DescriptorResolutionResult!>!
+Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+Penghou.Fuwen.Compiler.DescriptorResolutionResult
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Descriptor.get -> Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor?
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.DescriptorResolutionResult(Penghou.Fuwen.DescriptorReference! requested, Penghou.Fuwen.Compiler.DescriptorResolutionStatus status, Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? descriptor = null, System.Collections.Generic.IEnumerable<Penghou.Fuwen.Compiler.CompilerDiagnostic!>? diagnostics = null, Penghou.Fuwen.Compiler.CompilationUsageSummary? usage = null, int maximumDiagnostics = 100) -> void
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.IsResolved.get -> bool
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Requested.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Resolved.get -> Penghou.Fuwen.DescriptorReference?
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Status.get -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.DescriptorResolutionResult.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus.BudgetExceeded = 4 -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus.DigestMismatch = 2 -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus.InvalidRequest = 3 -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus.NotFound = 1 -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.DescriptorResolutionStatus.Resolved = 0 -> Penghou.Fuwen.Compiler.DescriptorResolutionStatus
+Penghou.Fuwen.Compiler.ITrustedCatalogue
+Penghou.Fuwen.Compiler.ITrustedCatalogue.ResolveAsync(Penghou.Fuwen.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.DescriptorResolutionResult!>
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.Descriptors.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor!>!
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.InMemoryTrustedCatalogue(System.Collections.Generic.IEnumerable<Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor!>! descriptors) -> void
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.ResolveAsync(Penghou.Fuwen.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.DescriptorResolutionResult!>
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.TryGet(Penghou.Fuwen.DescriptorReference! descriptor, out Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor? result) -> bool
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor.Descriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor.RequiredCapabilities.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.CapabilityRequirement!>!
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor.CallableContract.get -> Penghou.Fuwen.Compiler.CallableContract?
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor.SchemaDefinition.get -> Penghou.Fuwen.ResolvedSchemaDefinition?
+Penghou.Fuwen.Compiler.TrustedCatalogueDescriptor.TrustedCatalogueDescriptor(Penghou.Fuwen.DescriptorReference! descriptor, Penghou.Fuwen.ResolvedSchemaDefinition? schemaDefinition = null, System.Collections.Generic.IEnumerable<Penghou.Fuwen.CapabilityRequirement!>? requiredCapabilities = null, Penghou.Fuwen.Compiler.CallableContract? callableContract = null) -> void
+Penghou.Fuwen.Compiler.TrustedCatalogueResolver
+Penghou.Fuwen.Compiler.TrustedCatalogueResolver.ResolveAsync(Penghou.Fuwen.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.DescriptorResolutionResult!>
+Penghou.Fuwen.Compiler.TrustedCatalogueResolver.ResolveManyAsync(System.Collections.Generic.IEnumerable<Penghou.Fuwen.DescriptorReference!>! descriptors, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.DescriptorResolutionBatchResult!>
+Penghou.Fuwen.Compiler.TrustedCatalogueResolver.TrustedCatalogueResolver(Penghou.Fuwen.Compiler.ITrustedCatalogue! catalogue, Penghou.Fuwen.Compiler.CompilationBudget? budget = null) -> void
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.SemanticValidationFailed = "FWN-VALIDATION-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BindingReferenceInvalid = "FWN-BINDING-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BindingTypeMismatch = "FWN-TYPING-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.BindingProjectionInvalid = "FWN-TYPING-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CapabilityManifestMismatch = "FWN-ADMISSION-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CapabilityNotGranted = "FWN-ADMISSION-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueSchemaPayloadMissing = "FWN-CATALOGUE-004" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueSchemaMismatch = "FWN-CATALOGUE-005" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ContextSnapshotInvalid = "FWN-BINDING-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ContextSnapshotDuplicate = "FWN-BINDING-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ContextRequirementInvalid = "FWN-CONTEXT-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ContextRequirementSourceInvalid = "FWN-CONTEXT-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.ContextRequirementTypeMismatch = "FWN-CONTEXT-003" -> string!
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy.CapabilityGrantPolicy(System.Collections.Generic.IEnumerable<Penghou.Fuwen.CapabilityRequirement!>! grantedCapabilities) -> void
+static Penghou.Fuwen.Compiler.CapabilityGrantPolicy.AllowAll.get -> Penghou.Fuwen.Compiler.CapabilityGrantPolicy!
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy.IsGranted(Penghou.Fuwen.CapabilityRequirement! requirement) -> bool
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.WorkflowPlanBuilder(string! name, string! revision, Penghou.Fuwen.FuwenType! inputType, Penghou.Fuwen.FuwenType! outputType, string! routingPolicyRevision, string! languageVersion = "fuwen-language/v1") -> void
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.AddCatalogueBinding(Penghou.Fuwen.DescriptorReference! descriptor) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.AddNode(Penghou.Fuwen.WorkflowNode! node) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.AddFanOut(Penghou.Fuwen.FanOutNode! node) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.AddPrompt(Penghou.Fuwen.PromptDefinition! prompt) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.AddSchema(Penghou.Fuwen.ResolvedSchemaDefinition! schema) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.Build() -> Penghou.Fuwen.WorkflowPlan!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.RequireCapability(Penghou.Fuwen.CapabilityRequirement! capability) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowPlanBuilder.SetExecutionOrder(Penghou.Fuwen.WorkflowExecutionOrder! order) -> Penghou.Fuwen.Compiler.WorkflowPlanBuilder!
+Penghou.Fuwen.Compiler.WorkflowCompiler
+Penghou.Fuwen.Compiler.WorkflowCompiler.WorkflowCompiler(Penghou.Fuwen.Compiler.ITrustedCatalogue! catalogue, Penghou.Fuwen.Compiler.CompilationBudget? hostBudget = null, Penghou.Fuwen.Compiler.CapabilityGrantPolicy? capabilityPolicy = null) -> void
+Penghou.Fuwen.Compiler.WorkflowCompiler.Compile(Penghou.Fuwen.WorkflowPlan! plan, Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> Penghou.Fuwen.Compiler.CompilationResult!
+Penghou.Fuwen.Compiler.WorkflowCompiler.CompileAsync(Penghou.Fuwen.WorkflowPlan! plan, Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.CompilationResult!>
+Penghou.Fuwen.Compiler.CallableParameter
+Penghou.Fuwen.Compiler.CallableParameter.CallableParameter(string! Name, Penghou.Fuwen.FuwenType! Type) -> void
+Penghou.Fuwen.Compiler.CallableParameter.Name.get -> string!
+Penghou.Fuwen.Compiler.CallableParameter.Name.init -> void
+Penghou.Fuwen.Compiler.CallableParameter.Type.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.Compiler.CallableParameter.Type.init -> void
+Penghou.Fuwen.Compiler.CallableSignature
+Penghou.Fuwen.Compiler.CallableSignature.CallableSignature(System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.CallableParameter!>! Parameters, Penghou.Fuwen.FuwenType! OutputType) -> void
+Penghou.Fuwen.Compiler.CallableSignature.Parameters.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.CallableParameter!>!
+Penghou.Fuwen.Compiler.CallableSignature.Parameters.init -> void
+Penghou.Fuwen.Compiler.CallableSignature.OutputType.get -> Penghou.Fuwen.FuwenType!
+Penghou.Fuwen.Compiler.CallableSignature.OutputType.init -> void
+Penghou.Fuwen.Compiler.CallableContract
+Penghou.Fuwen.Compiler.CallableContract.CallableContract(Penghou.Fuwen.Compiler.CallableSignature! Signature, Penghou.Fuwen.Compiler.CallableEffect Effect, Penghou.Fuwen.Compiler.CallableIdempotency Idempotency, Penghou.Fuwen.Compiler.CallableRetrySafety RetrySafety) -> void
+Penghou.Fuwen.Compiler.CallableContract.Signature.get -> Penghou.Fuwen.Compiler.CallableSignature!
+Penghou.Fuwen.Compiler.CallableContract.Signature.init -> void
+Penghou.Fuwen.Compiler.CallableContract.Effect.get -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableContract.Effect.init -> void
+Penghou.Fuwen.Compiler.CallableContract.Idempotency.get -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableContract.Idempotency.init -> void
+Penghou.Fuwen.Compiler.CallableContract.RetrySafety.get -> Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.CallableContract.RetrySafety.init -> void
+Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffect.None = 0 -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffect.Read = 1 -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffect.Write = 2 -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffect.External = 3 -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffect.Destructive = 4 -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableIdempotency.Idempotent = 0 -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableIdempotency.IdempotentWithKey = 1 -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableIdempotency.NonIdempotent = 2 -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableIdempotency.Unknown = 3 -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.CallableRetrySafety.Safe = 0 -> Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.CallableRetrySafety.Unsafe = 1 -> Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.CallableRetrySafety.HostControlled = 2 -> Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.CallableRetrySafety.Unknown = 3 -> Penghou.Fuwen.Compiler.CallableRetrySafety
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableArgumentMissing = "FWN-SIGNATURE-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableArgumentUnknown = "FWN-SIGNATURE-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableArgumentTypeMismatch = "FWN-SIGNATURE-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableOutputTypeMismatch = "FWN-SIGNATURE-004" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableEffectRejected = "FWN-EFFECT-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CallableRetryRejected = "FWN-EFFECT-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueDescriptorDigestMismatch = "FWN-CATALOGUE-002" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueDescriptorNotFound = "FWN-CATALOGUE-001" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueResolutionInvalidResult = "FWN-CATALOGUE-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractMissing = "FWN-CATALOGUE-006" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractInvalid = "FWN-CATALOGUE-007" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractReferenceMissing = "FWN-CATALOGUE-008" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.AdmissionCatalogueSnapshotUnavailable = "FWN-ADMISSION-003" -> string!
+const Penghou.Fuwen.Compiler.CompilerDiagnosticCodes.AdmissionPolicyRevisionUnavailable = "FWN-ADMISSION-004" -> string!
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy.CapabilityGrantPolicy(string! policyRevision, System.Collections.Generic.IEnumerable<Penghou.Fuwen.CapabilityRequirement!>! grantedCapabilities) -> void
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy.GrantSetFingerprint.get -> string!
+Penghou.Fuwen.Compiler.CapabilityGrantPolicy.PolicyRevision.get -> string?
+Penghou.Fuwen.Compiler.ITrustedCatalogueSnapshot
+Penghou.Fuwen.Compiler.ITrustedCatalogueSnapshot.SnapshotRevision.get -> string!
+Penghou.Fuwen.Compiler.InMemoryTrustedCatalogue.SnapshotRevision.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.CapabilityGrantFingerprint.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.CapabilityPolicyRevision.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.CatalogueSnapshotRevision.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.EffectiveBudget.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.ReceiptFingerprint.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt.ResolvedDescriptorSetFingerprint.get -> string!
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult.Compilation.get -> Penghou.Fuwen.Compiler.CompilationResult!
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult.Receipt.get -> Penghou.Fuwen.Compiler.WorkflowAdmissionReceipt?
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.WorkflowAdmissionResult.TrustedToolSignatures.get -> System.Collections.Generic.IReadOnlyDictionary<Penghou.Fuwen.DescriptorReference!, Penghou.Fuwen.Compiler.CallableSignature!>!
+Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult
+Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult.Admission.get -> Penghou.Fuwen.Compiler.WorkflowAdmissionResult!
+Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult.Definition.get -> Penghou.Fuwen.GroupedWorkflowDefinitionDocument!
+Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult.Succeeded.get -> bool
+Penghou.Fuwen.Compiler.WorkflowAdmissionService
+Penghou.Fuwen.Compiler.WorkflowAdmissionService.AdmitAsync(Penghou.Fuwen.WorkflowPlan! plan, Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.WorkflowAdmissionResult!>
+Penghou.Fuwen.Compiler.WorkflowAdmissionService.AdmitGroupedAsync(Penghou.Fuwen.GroupedWorkflowDefinitionDocument! definition, Penghou.Fuwen.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult!>
+Penghou.Fuwen.Compiler.WorkflowAdmissionService.WorkflowAdmissionService(Penghou.Fuwen.Compiler.WorkflowCompiler! compiler) -> void
+Penghou.Fuwen.Compiler.CallableEffectSummary
+Penghou.Fuwen.Compiler.CallableEffectSummary.CallableEffectSummary(Penghou.Fuwen.DescriptorReference! descriptor, Penghou.Fuwen.Compiler.CallableEffect effect, Penghou.Fuwen.Compiler.CallableIdempotency idempotency, Penghou.Fuwen.Compiler.CallableRetrySafety retrySafety, System.Collections.Generic.IEnumerable<string!>! nodePaths) -> void
+Penghou.Fuwen.Compiler.CallableEffectSummary.Descriptor.get -> Penghou.Fuwen.DescriptorReference!
+Penghou.Fuwen.Compiler.CallableEffectSummary.Effect.get -> Penghou.Fuwen.Compiler.CallableEffect
+Penghou.Fuwen.Compiler.CallableEffectSummary.Idempotency.get -> Penghou.Fuwen.Compiler.CallableIdempotency
+Penghou.Fuwen.Compiler.CallableEffectSummary.InvocationCount.get -> int
+Penghou.Fuwen.Compiler.CallableEffectSummary.NodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.Compiler.CallableEffectSummary.RetrySafety.get -> Penghou.Fuwen.Compiler.CallableRetrySafety
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance.Code.get -> string!
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance.Diagnostic.get -> Penghou.Fuwen.Compiler.CompilerDiagnostic!
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance.DiagnosticIndex.get -> int
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance.Guidance.get -> string!
+Penghou.Fuwen.Compiler.DiagnosticRepairGuidance.Path.get -> string?
+Penghou.Fuwen.Compiler.WorkflowExplanation
+static Penghou.Fuwen.Compiler.RuntimeValueValidator.Validate(Penghou.Fuwen.RuntimeValue? value, Penghou.Fuwen.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas, string! path = "value", int maximumDiagnostics = 100) -> Penghou.Fuwen.Compiler.RuntimeValueValidationResult!
+Penghou.Fuwen.Compiler.ModelFacingToolContractBuilder
+static Penghou.Fuwen.Compiler.ModelFacingToolContractBuilder.Build(Penghou.Fuwen.DescriptorReference! tool, Penghou.Fuwen.Compiler.CallableContract! callable, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas) -> Penghou.Fuwen.InferenceModelToolContract!
+static Penghou.Fuwen.Compiler.ModelFacingToolContractBuilder.Build(Penghou.Fuwen.DescriptorReference! tool, Penghou.Fuwen.Compiler.CallableSignature! signature, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.ResolvedSchemaDefinition!>! schemas) -> Penghou.Fuwen.InferenceModelToolContract!
+const Penghou.Fuwen.Compiler.ModelFacingToolContractBuilder.ValidatorIdentity = "fuwen.runtime-value-validator/v1" -> string!
+static Penghou.Fuwen.Compiler.WorkflowExplanation.Create(Penghou.Fuwen.Compiler.CompilationResult! compilation) -> Penghou.Fuwen.Compiler.WorkflowExplanation!
+static Penghou.Fuwen.Compiler.WorkflowExplanation.Create(Penghou.Fuwen.Compiler.WorkflowAdmissionResult! admission) -> Penghou.Fuwen.Compiler.WorkflowExplanation!
+Penghou.Fuwen.Compiler.WorkflowExplanation.AdmissionEvaluated.get -> bool
+Penghou.Fuwen.Compiler.WorkflowExplanation.AdmissionSucceeded.get -> bool
+Penghou.Fuwen.Compiler.WorkflowExplanation.Compilation.get -> Penghou.Fuwen.Compiler.CompilationResult!
+Penghou.Fuwen.Compiler.WorkflowExplanation.CompilationSucceeded.get -> bool
+Penghou.Fuwen.Compiler.WorkflowExplanation.CallableEffectSummaries.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.CallableEffectSummary!>!
+Penghou.Fuwen.Compiler.WorkflowExplanation.RepairGuidance.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Compiler.DiagnosticRepairGuidance!>!
+Penghou.Fuwen.Compiler.WorkflowExplanation.Diagnostics.get -> Penghou.Fuwen.Compiler.DiagnosticCollection!
+Penghou.Fuwen.Compiler.WorkflowExplanation.EffectiveBudget.get -> Penghou.Fuwen.Compiler.CompilationBudget!
+Penghou.Fuwen.Compiler.WorkflowExplanation.ExecutionFingerprint.get -> string?
+Penghou.Fuwen.Compiler.WorkflowExplanation.Plan.get -> Penghou.Fuwen.WorkflowPlan?
+Penghou.Fuwen.Compiler.WorkflowExplanation.RequiredCapabilities.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.CapabilityRequirement!>!
+Penghou.Fuwen.Compiler.WorkflowExplanation.ResolvedDescriptorPins.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.DescriptorReference!>!
+Penghou.Fuwen.Compiler.WorkflowExplanation.Usage.get -> Penghou.Fuwen.Compiler.CompilationUsageSummary!

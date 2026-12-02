@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Penghou.Fuwen.Zhinu</PackageId>
+    <Title>Penghou Fuwen Zhinu Adapter</Title>
+    <Description>Admission-bound durable execution adapter for immutable Penghou Fuwen plans on Penghou Zhinu.</Description>
+    <PackageTags>workflow;durable;zhinu;fuwen;admission</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PublicApiAnalyzerEnabled>true</PublicApiAnalyzerEnabled>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.10" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.13" />
+    <PackageReference Include="Penghou.Zhinu" Version="[0.2.0-preview.10]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Penghou.Fuwen\Penghou.Fuwen.csproj" />
+    <ProjectReference Include="..\Penghou.Fuwen.Compiler\Penghou.Fuwen.Compiler.csproj" />
+  </ItemGroup>
+
+</Project>
+

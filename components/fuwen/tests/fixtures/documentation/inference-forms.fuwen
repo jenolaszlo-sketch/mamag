@@ -1,0 +1,18 @@
+toolset research_tools {
+  use "sample.search@1#ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff";
+}
+
+prompt concise_greeting(name: string) {
+  system "Answer briefly."
+  user "Greet {{ name }}."
+}
+
+prompt registered_greeting(name: string) uses registered "sample.prompt@1#eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee";
+
+workflow documented_inference(input: string) -> string {
+  context facts = context "sample.context@1#cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" (request: input;) -> string;
+  infer owned = infer "sample.profile@1#dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd" prompt concise_greeting(name: input;) tools research_tools with facts limits maxTokens 256 timeout 30 aggregate turns 4 modelCalls 4 toolCalls 2 totalTokens 4096 durationMs 120000 -> string;
+  infer aliased = infer "sample.profile@1#dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd" prompt registered_greeting(name: input;) tools ["sample.search@1#ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"] limits aggregate turns 4 -> string;
+  infer direct = infer "sample.profile@1#dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd" using "sample.prompt@1#eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee" (request: input;) tools none limits aggregate turns 4 -> string on failure [SchemaMismatch, TurnLimitExceeded] fallback "manual review";
+  return direct;
+}

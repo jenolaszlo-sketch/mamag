@@ -1,0 +1,138 @@
+#nullable enable
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowFactory.CreateGroupedAsync(string! name, string! version, Penghou.Fuwen.Compiler.GroupedWorkflowAdmissionResult! admission, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration!>
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.GroupedDefinition.get -> Penghou.Fuwen.GroupedWorkflowDefinitionDocument?
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.SqliteInferenceBudgetLedger(string! databasePath) -> void
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.ReserveAsync(Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision>
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.SettleAsync(string! interactionId, string! operationId, Penghou.Fuwen.InferenceTurnUsage! actual, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.StoreIdentity.get -> string!
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.RetainUncertainAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.ReleaseProvenUnusedAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.SqliteInferenceBudgetLedger.FinalizeAsync(string! interactionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.FuwenZhinuAdapterException
+Penghou.Fuwen.Zhinu.FuwenZhinuAdapterException.FuwenZhinuAdapterException(string! message) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionException
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionException.Failure.get -> Penghou.Fuwen.ExecutionFailure?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionException.FuwenZhinuExecutionException(Penghou.Fuwen.ExecutionFailure! failure) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionException.FuwenZhinuExecutionException(string! message) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuAdmissionException
+Penghou.Fuwen.Zhinu.FuwenZhinuAdmissionException.FuwenZhinuAdmissionException(string! message) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.EvidenceSink.get -> Penghou.Fuwen.IInferenceEvidenceSink?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Penghou.Fuwen.IActivityExecutor! activityExecutor, Penghou.Fuwen.IContextProvider! contextProvider, Penghou.Fuwen.IInferenceExecutor! inferenceExecutor, Penghou.Fuwen.IExecutionObserver? observer, Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options! options, Penghou.Fuwen.IInferenceTurnExecutor? turnExecutor = null, Penghou.Fuwen.IInferenceReadToolExecutor? readToolExecutor = null, Penghou.Fuwen.InferenceLimitSet? inferenceHostCeilings = null, Penghou.Fuwen.IInferenceEvidenceSink? evidenceSink = null) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Penghou.Fuwen.IActivityExecutor! activityExecutor, Penghou.Fuwen.IContextProvider! contextProvider, Penghou.Fuwen.IInferenceExecutor! inferenceExecutor, Penghou.Fuwen.IExecutionObserver? observer, Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options! options, Penghou.Fuwen.IInferenceTurnExecutor? turnExecutor, Penghou.Fuwen.IInferenceReadToolExecutor? readToolExecutor, Penghou.Fuwen.InferenceLimitSet? inferenceHostCeilings, Penghou.Fuwen.IInferenceEvidenceSink? evidenceSink, Penghou.Fuwen.IInferenceProtectedPayloadStore? protectedPayloadStore) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.ProtectedPayloadStore.get -> Penghou.Fuwen.IInferenceProtectedPayloadStore?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.InferenceHostCeilings.get -> Penghou.Fuwen.InferenceLimitSet?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.ReadToolExecutor.get -> Penghou.Fuwen.IInferenceReadToolExecutor?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.TurnExecutor.get -> Penghou.Fuwen.IInferenceTurnExecutor?
+Penghou.Fuwen.Zhinu.FuwenZhinuProviderRuntimeIdentity
+Penghou.Fuwen.Zhinu.FuwenZhinuProviderRuntimeIdentity.CatalogueSnapshotRevision.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuProviderRuntimeIdentity.FuwenZhinuProviderRuntimeIdentity(string! catalogueSnapshotRevision, string! resolvedDescriptorSetFingerprint) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuProviderRuntimeIdentity.ResolvedDescriptorSetFingerprint.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.ActivityExecutor.get -> Penghou.Fuwen.IActivityExecutor!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.ContextProvider.get -> Penghou.Fuwen.IContextProvider!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Penghou.Fuwen.IActivityExecutor! activityExecutor, Penghou.Fuwen.IContextProvider! contextProvider, Penghou.Fuwen.IInferenceExecutor! inferenceExecutor) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Penghou.Fuwen.IActivityExecutor! activityExecutor, Penghou.Fuwen.IContextProvider! contextProvider, Penghou.Fuwen.IInferenceExecutor! inferenceExecutor, Penghou.Fuwen.IExecutionObserver? observer) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.InferenceExecutor.get -> Penghou.Fuwen.IInferenceExecutor!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Observer.get -> Penghou.Fuwen.IExecutionObserver?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.PriorExecutionFingerprints.get -> System.Collections.Generic.IReadOnlySet<string!>!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.PriorExecutionFingerprints.init -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.ExecutionOptions.get -> Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options
+const Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options.MaximumAllowedInfrastructureAttempts = 8 -> int
+const Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options.MaximumAllowedFanOutConcurrency = 256 -> int
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options.Options(int maximumInfrastructureAttempts = 1, int maximumFanOutConcurrency = 32) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options.MaximumInfrastructureAttempts.get -> int
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.Options.MaximumFanOutConcurrency.get -> int
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowFactory
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowFactory.CreateAsync(string! name, string! version, Penghou.Fuwen.Compiler.WorkflowAdmissionResult! admission, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration!>
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowFactory.FuwenZhinuWorkflowFactory(Penghou.Fuwen.IWorkflowDefinitionStore! definitionStore, Penghou.Fuwen.Zhinu.IFuwenZhinuProviderRuntimeIdentity! providerRuntimeIdentity) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowFactory.FuwenZhinuWorkflowFactory(Penghou.Fuwen.IWorkflowDefinitionStore! definitionStore, Penghou.Fuwen.Zhinu.IFuwenZhinuProviderRuntimeIdentity! providerRuntimeIdentity, Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts! executionPorts) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.Definition.get -> Penghou.Fuwen.WorkflowDefinitionDocument!
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.ExecutionPorts.get -> Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts?
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.Name.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.Register(Penghou.Zhinu.WorkflowRegistry! registry) -> Penghou.Zhinu.WorkflowRegistry!
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.Version.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuWorkflowRegistration.ZhinuRegistration.get -> Penghou.Zhinu.WorkflowRegistration<System.Text.Json.JsonElement, System.Text.Json.JsonElement>!
+Penghou.Fuwen.Zhinu.IFuwenZhinuProviderRuntimeIdentity
+Penghou.Fuwen.Zhinu.IFuwenZhinuProviderRuntimeIdentity.CatalogueSnapshotRevision.get -> string!
+Penghou.Fuwen.Zhinu.IFuwenZhinuProviderRuntimeIdentity.ResolvedDescriptorSetFingerprint.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.BudgetLedger.get -> Penghou.Fuwen.Zhinu.IInferenceBudgetLedger?
+Penghou.Fuwen.Zhinu.FuwenZhinuExecutionPorts.BudgetLedger.init -> void
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.StoreIdentity.get -> string!
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.FinalizeAsync(string! interactionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.ReleaseProvenUnusedAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.ReserveAsync(Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision>
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.RetainUncertainAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.IInferenceBudgetLedger.SettleAsync(string! interactionId, string! operationId, Penghou.Fuwen.InferenceTurnUsage! actual, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision.Reserved = 0 -> Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision.Existing = 1 -> Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision.ExceedsCeiling = 2 -> Penghou.Fuwen.Zhinu.InferenceBudgetReservationDecision
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.InferenceBudgetReservationRequest(string! interactionId, string! operationId, string! requestDigest, Penghou.Fuwen.InferenceLimitSet! effectiveLimits, Penghou.Fuwen.InferenceTurnBudgetQuote! quote) -> void
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.InteractionId.get -> string!
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.OperationId.get -> string!
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.RequestDigest.get -> string!
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.EffectiveLimits.get -> Penghou.Fuwen.InferenceLimitSet!
+Penghou.Fuwen.Zhinu.InferenceBudgetReservationRequest.Quote.get -> Penghou.Fuwen.InferenceTurnBudgetQuote!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin
+Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin.Declared = 0 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin
+Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin.Synthetic = 1 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Activity = 0 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Context = 1 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Inference = 2 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Checkpoint = 3 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Wait = 4 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Return = 5 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.Condition = 6 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.ConditionalMerge = 7 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.InferenceFallback = 8 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.FanOutAggregate = 9 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.FanOutItem = 10 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.LoopControl = 11 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.InferenceProtocol = 12 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind.Loop = 0 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind.FanOutItem = 1 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope.FuwenZhinuStepScope(Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind kind, string! name, int? iteration = null, string? itemToken = null) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope.Kind.get -> Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope.Name.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope.Iteration.get -> int?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScope.ItemToken.get -> string?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.FuwenZhinuStepDescriptor(string? declaredNodePath, System.Collections.Generic.IReadOnlyList<string!>! coveredDeclaredNodePaths, Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin origin, Penghou.Fuwen.Zhinu.FuwenZhinuStepKind kind, string? exactStepKey, System.Collections.Generic.IReadOnlyList<string!>! loopNames, string? bodyStepName, string? fanOutNodePath) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.DeclaredNodePath.get -> string?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.CoveredDeclaredNodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.Origin.get -> Penghou.Fuwen.Zhinu.FuwenZhinuStepOrigin
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.Kind.get -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.ExactStepKey.get -> string?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.LoopNames.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.BodyStepName.get -> string?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.FanOutNodePath.get -> string?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMatch
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMatch.FuwenZhinuStepMatch(Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor! descriptor, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Zhinu.FuwenZhinuStepScope!>! scope) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMatch.Descriptor.get -> Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMatch.Scope.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Zhinu.FuwenZhinuStepScope!>!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap.FuwenZhinuStepMap(string! schemaVersion, string! planRevision, string! executionFingerprint, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor!>! steps) -> void
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap.SchemaVersion.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap.PlanRevision.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap.ExecutionFingerprint.get -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMap.Steps.get -> System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor!>!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper
+const Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper.CurrentSchemaVersion = "fuwen-zhinu-step-map-v1" -> string!
+static Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper.Map(Penghou.Fuwen.WorkflowPlan! plan) -> Penghou.Fuwen.Zhinu.FuwenZhinuStepMap!
+static Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper.TryMatchStepKey(Penghou.Fuwen.Zhinu.FuwenZhinuStepMap! map, string! stepKey, out Penghou.Fuwen.Zhinu.FuwenZhinuStepMatch! match) -> bool
+static Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper.ResolveStepKey(Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor! descriptor, System.Collections.Generic.IReadOnlyList<Penghou.Fuwen.Zhinu.FuwenZhinuStepScope!>! scope) -> string!
+
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.FanOutSelection = 13 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepKind.FanOutItemCompletion = 14 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepKind
+const Penghou.Fuwen.Zhinu.FuwenZhinuStepMapper.SelectionSchemaVersion = "fuwen-zhinu-step-map-v2-selection" -> string!
+Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind.SelectionEpoch = 2 -> Penghou.Fuwen.Zhinu.FuwenZhinuStepScopeKind
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.MaximumSelectionEpochs.get -> int?
+Penghou.Fuwen.Zhinu.FuwenZhinuStepDescriptor.MaximumSelectionEpochs.init -> void
