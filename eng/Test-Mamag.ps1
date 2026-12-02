@@ -74,10 +74,10 @@ try {
     if ($Component -eq 'Zhinu') {
         Invoke-DotNet restore $buildSolution
     } else {
-        Invoke-DotNet restore $buildSolution --configfile components/fuwen/NuGet.config --force -p:MamagUsePublishedZhinu=false
+        Invoke-DotNet restore $buildSolution --configfile components/fuwen/NuGet.config --force "-p:MamagUsePublishedZhinu=false"
         Verify-FuwenSourceGraph
     }
-    Invoke-DotNet build $buildSolution -c Release --no-restore -p:MamagUsePublishedZhinu=false
+    Invoke-DotNet build $buildSolution -c Release --no-restore "-p:MamagUsePublishedZhinu=false"
     foreach ($suite in $suites.Keys) {
         $solution = $suites[$suite]
         Invoke-DotNet format $solution --verify-no-changes --no-restore
@@ -85,7 +85,7 @@ try {
         if ($suite -eq 'fuwen') {
             foreach ($variable in $FuwenTestEnvironment) { $environmentOptions += '--environment', $variable }
         }
-        Invoke-DotNet test $solution -c Release --no-build --no-restore --logger trx --logger 'console;verbosity=normal' --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory (Join-Path $results $suite) @environmentOptions -p:MamagUsePublishedZhinu=false
+        Invoke-DotNet test $solution -c Release --no-build --no-restore --logger trx --logger 'console;verbosity=normal' --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory (Join-Path $results $suite) @environmentOptions "-p:MamagUsePublishedZhinu=false"
     }
 }
 finally {
