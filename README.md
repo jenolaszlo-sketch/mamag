@@ -16,7 +16,7 @@ With the .NET 10 SDK, the .NET 8 and .NET 10 runtimes, and PowerShell 7 installe
 pwsh -File eng/Test-Mamag.ps1
 ```
 
-This command verifies the signed public Zhinu dependency, restores and builds the combined solution, and runs formatting checks and both component test suites. The combined restore uses the Fuwen NuGet configuration to keep the dependency on the published Zhinu packages. Component projects still use their own build properties and package versions.
+This command restores and builds the combined solution, then runs formatting checks and both component test suites. Fuwen source builds use the canonical Zhinu runtime and SQLite projects. Full qualification separately validates signed public dependencies, builds the Fuwen package set in isolated outputs, and verifies that independent consumers load the expected archive bytes.
 
 Use `-Component Zhinu` or `-Component Fuwen` for focused source validation. For the full qualification, install Python alongside the SDKs and run the following command. Install the .NET 8 and .NET 10 SDKs for the package-consumer stage so both platform apphost packs are available.
 

@@ -93,7 +93,11 @@ jobs:
             ${{ runner.temp }}/mamag/build/**/Sequence*.xml
             ${{ runner.temp }}/mamag/build/*-assets.json
             ${{ runner.temp }}/mamag/build/dotnet-info.txt
-            ${{ runner.temp }}/mamag/build/source/zhinu-public-baseline.json
+            ${{ runner.temp }}/mamag/build/zhinu-public-baseline.json
+            ${{ runner.temp }}/mamag/build/source/source-assets/*.json
+            ${{ runner.temp }}/mamag/build/package-assets/*.json
+            ${{ runner.temp }}/mamag/build/source-assembly-proof.json
+            ${{ runner.temp }}/mamag/build/assembly-loads/*.jsonl
             ${{ runner.temp }}/mamag/build/public-zhinu-rejection.json
             ${{ runner.temp }}/mamag/build/zhinu-qualification/**/qualification.json
             ${{ runner.temp }}/mamag/build/zhinu-qualification/**/logs/*.log
@@ -153,4 +157,6 @@ jobs:
             ${{ runner.temp }}/mamag/consumer/legacy-fuwen/**/qualification.json
             ${{ runner.temp }}/mamag/consumer/legacy-fuwen/**/logs/*.log
             ${{ runner.temp }}/mamag/consumer/zhinu-public-baseline.json
+            ${{ runner.temp }}/mamag/consumer/consumer-assembly-proof.json
+            ${{ runner.temp }}/mamag/consumer/assembly-loads/*.jsonl
           if-no-files-found: ignore

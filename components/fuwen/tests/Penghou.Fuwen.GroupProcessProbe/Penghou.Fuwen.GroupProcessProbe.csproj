@@ -6,6 +6,9 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../src/Penghou.Fuwen.Zhinu/Penghou.Fuwen.Zhinu.csproj" />
-    <PackageReference Include="Penghou.Zhinu.Sqlite" Version="[0.2.0-preview.10]" />
+    <ProjectReference Include="../../../../src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj"
+                      Condition="'$(MamagUsePublishedZhinu)' != 'true'" />
+    <PackageReference Include="Penghou.Zhinu.Sqlite" Version="[0.2.0-preview.10]"
+                      Condition="'$(MamagUsePublishedZhinu)' == 'true'" />
   </ItemGroup>
 </Project>

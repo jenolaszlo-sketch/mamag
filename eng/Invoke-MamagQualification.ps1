@@ -45,6 +45,56 @@ function Get-ZhinuRestoreGraph {
     return $graph
 }
 
+function New-AssemblyTestEnvironment([string] $StageDirectory) {
+    $hookOutput = Join-Path $StageDirectory 'assembly-hook'
+    $evidenceDirectory = Join-Path $StageDirectory 'assembly-loads'
+    New-Item -ItemType Directory -Path $evidenceDirectory | Out-Null
+    Invoke-DotNet build eng/qualification/AssemblyEvidence.csproj -c Release --artifacts-path $hookOutput | Out-Host
+    $hook = @(Get-ChildItem -LiteralPath "$hookOutput/bin" -Filter 'AssemblyEvidence.dll' -Recurse -File)
+    if ($hook.Count -ne 1) { throw 'Expected a single assembly evidence hook.' }
+    $hookPath = $hook[0].FullName
+    if ($env:DOTNET_STARTUP_HOOKS) {
+        $hookPath = "$env:DOTNET_STARTUP_HOOKS$([IO.Path]::PathSeparator)$hookPath"
+    }
+    return "DOTNET_STARTUP_HOOKS=$hookPath", "MAMAG_ASSEMBLY_EVIDENCE_DIRECTORY=$evidenceDirectory"
+}
+
+function Build-FuwenPackageLane {
+    $public = Join-Path $build 'public-zhinu'
+    $receiptPath = Join-Path $build 'zhinu-public-baseline.json'
+    & "$fuwen/eng/Verify-PublicZhinuBaseline.ps1" -OutputDirectory $public -ReceiptPath $receiptPath
+    $baseline = Get-Content -Raw -LiteralPath $receiptPath | ConvertFrom-Json
+    $buildOutputs = Join-Path $build 'fuwen-package-build'
+    $packageCache = Join-Path $build 'fuwen-package-cache'
+    $solution = 'components/fuwen/Penghou.Fuwen.slnx'
+    $properties = @("-p:ArtifactsPath=$buildOutputs", "-p:RestorePackagesPath=$packageCache", '-p:MamagUsePublishedZhinu=true')
+    Invoke-DotNet restore $solution --configfile components/fuwen/NuGet.config @properties
+    $assetResults = Join-Path $build 'package-assets'
+    New-Item -ItemType Directory -Path $assetResults | Out-Null
+    foreach ($project in 'Penghou.Fuwen.Zhinu', 'Penghou.Fuwen.GroupProcessProbe', 'Penghou.Fuwen.Zhinu.Tests') {
+        $assetPath = "$buildOutputs/obj/$project/project.assets.json"
+        $assets = Get-Content -Raw -LiteralPath $assetPath | ConvertFrom-Json
+        $libraries = @($assets.libraries.PSObject.Properties | Where-Object Name -Like 'Penghou.Zhinu*')
+        if ("Penghou.Zhinu/$($baseline.Version)" -notin $libraries.Name) {
+            throw "$project did not resolve the public Zhinu baseline."
+        }
+        foreach ($library in $libraries) {
+            $id, $version = $library.Name -split '/', 2
+            $package = $baseline.Packages | Where-Object Id -EQ $id
+            if ($library.Value.type -ne 'package' -or $version -ne $baseline.Version -or -not $package) {
+                throw "$project resolved unexpected Zhinu dependency $($library.Name)."
+            }
+            $archive = Join-Path $packageCache "$($library.Value.path)/$($package.Nupkg.ToLowerInvariant())"
+            if ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash -ine $package.NupkgSha256) {
+                throw "$project resolved an archive that differs from the signed public baseline for $($library.Name)."
+            }
+        }
+        Copy-Item -LiteralPath $assetPath -Destination "$assetResults/$project.json"
+    }
+    Invoke-DotNet build $solution -c Release --no-restore @properties
+    Invoke-DotNet pack $solution -c Release --no-build --no-restore -o $fuwenArchives @properties "-p:PackageVersion=$FuwenPackageVersion"
+}
+
 $build = Join-Path $results 'build'
 $consumer = Join-Path $results 'consumer'
 $zhinuArchives = Join-Path $build 'zhinu-packages'
@@ -62,7 +112,9 @@ try {
         $standalone = Get-ZhinuRestoreGraph
         $standalone | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath "$build/zhinu-standalone-assets.json" -Encoding utf8
 
-        & "$PSScriptRoot/Test-Mamag.ps1" -ResultsDirectory "$build/source"
+        $loadEnvironment = New-AssemblyTestEnvironment $build
+        & "$PSScriptRoot/Test-Mamag.ps1" -ResultsDirectory "$build/source" -FuwenTestEnvironment $loadEnvironment
+        & "$PSScriptRoot/Verify-AssemblyEvidence.ps1" -Mode Source -EvidenceDirectory "$build/assembly-loads" -OutputPath "$build/source-assembly-proof.json"
         $aggregate = Get-ZhinuRestoreGraph
         $aggregate | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath "$build/zhinu-aggregate-assets.json" -Encoding utf8
         foreach ($project in $standalone.Keys) {
@@ -85,7 +137,7 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Independent canonical JSON check failed.' }
         & "$fuwen/eng/Test-PublicZhinuBaselineRejection.ps1" |
             Set-Content -LiteralPath "$build/public-zhinu-rejection.json" -Encoding utf8
-        Invoke-DotNet pack components/fuwen/Penghou.Fuwen.slnx -c Release --no-build --no-restore -o $fuwenArchives "-p:PackageVersion=$FuwenPackageVersion"
+        Build-FuwenPackageLane
     }
 
     if ($Stage -ne 'Build') {
@@ -111,6 +163,8 @@ try {
         & "$fuwen/eng/Verify-PublicZhinuBaseline.ps1" -OutputDirectory $public -ReceiptPath $receiptPath
         $baseline = Get-Content -Raw -LiteralPath $receiptPath | ConvertFrom-Json
 
+        $loadEnvironment = New-AssemblyTestEnvironment $consumer
+        $testOptions = foreach ($variable in $loadEnvironment) { '--environment'; $variable }
         $testResults = Join-Path $consumer 'test-results'
         $projects = @('Penghou.Fuwen.MarangConsumer.Tests', 'Penghou.Fuwen.ReviewConsumer.Tests')
         foreach ($framework in @('net8.0', 'net10.0')) {
@@ -119,10 +173,11 @@ try {
                 $version = "-p:FuwenPackageVersion=$FuwenPackageVersion"
                 Invoke-DotNet restore $projectPath --configfile $config --packages "$consumer/cache-$framework" "-p:TargetFramework=$framework" $version
                 Invoke-DotNet build $projectPath -c Release -f $framework --no-restore $version
-                Invoke-DotNet test $projectPath -c Release -f $framework --no-build --no-restore $version --logger 'trx;LogFilePrefix=consumer' --results-directory $testResults
+                Invoke-DotNet test $projectPath -c Release -f $framework --no-build --no-restore $version --logger 'trx;LogFilePrefix=consumer' --results-directory $testResults @testOptions
             }
         }
 
+        & "$PSScriptRoot/Verify-AssemblyEvidence.ps1" -Mode Consumer -EvidenceDirectory "$consumer/assembly-loads" -OutputPath "$consumer/consumer-assembly-proof.json" -PackageDirectories $feed, $public
         & "$fuwen/eng/Verify-PublicCandidateConsumers.ps1" -ArtifactsDirectory $feed -PackageVersion $FuwenPackageVersion -ResultsDirectory $testResults -OutputPath "$consumer/consumer-qualification.json"
         & "$fuwen/eng/Verify-LegacyFuwenConsumer.ps1" -ArtifactsDirectory $feed -PackageVersion $FuwenPackageVersion -ZhinuArtifactsDirectory $public -ZhinuPackageVersion $baseline.Version -OutputDirectory "$consumer/legacy-fuwen"
         foreach ($project in $projects) {

@@ -13,7 +13,10 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="FluentAssertions" Version="7.2.2" />
     <PackageReference Include="coverlet.msbuild" Version="6.0.4" PrivateAssets="all" />
-    <PackageReference Include="Penghou.Zhinu.Sqlite" Version="[0.2.0-preview.10]" />
+    <ProjectReference Include="../../../../src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj"
+                      Condition="'$(MamagUsePublishedZhinu)' != 'true'" />
+    <PackageReference Include="Penghou.Zhinu.Sqlite" Version="[0.2.0-preview.10]"
+                      Condition="'$(MamagUsePublishedZhinu)' == 'true'" />
   </ItemGroup>
 
   <ItemGroup>
