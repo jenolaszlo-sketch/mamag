@@ -359,13 +359,26 @@ public class TrustedCatalogueResolver
 {
     private readonly ITrustedCatalogue catalogue;
     private readonly CompilationBudget budget;
+    private readonly Func<long> getTimestamp;
+    private readonly Func<TimeSpan, Task> delay;
 
     public TrustedCatalogueResolver(
         ITrustedCatalogue catalogue,
         CompilationBudget? budget = null)
+        : this(catalogue, budget, Stopwatch.GetTimestamp, Task.Delay)
+    {
+    }
+
+    internal TrustedCatalogueResolver(
+        ITrustedCatalogue catalogue,
+        CompilationBudget? budget,
+        Func<long> getTimestamp,
+        Func<TimeSpan, Task> delay)
     {
         this.catalogue = catalogue ?? throw new ArgumentNullException(nameof(catalogue));
         this.budget = budget ?? CompilationBudget.Default;
+        this.getTimestamp = getTimestamp;
+        this.delay = delay;
     }
 
     public ValueTask<DescriptorResolutionResult> ResolveAsync(
@@ -392,7 +405,7 @@ public class TrustedCatalogueResolver
         var results = new List<DescriptorResolutionResult>(requests.Length);
         var tracker = new CompilationBudgetTracker(budget);
         var timeoutStopwatchTicks = StopwatchMillisecondsToTicksCeiling(budget.MaxCatalogueLookupMilliseconds);
-        var deadlineTicks = CreateDeadline(Stopwatch.GetTimestamp(), budget.MaxCatalogueLookupMilliseconds);
+        var deadlineTicks = CreateDeadline(getTimestamp(), budget.MaxCatalogueLookupMilliseconds);
         long elapsedTotalStopwatchTicks = 0;
         var timeBudgetExceeded = false;
         var metadataBudgetExceeded = false;
@@ -492,7 +505,7 @@ public class TrustedCatalogueResolver
         var outcome = await ResolveCatalogueAsync(
             descriptor,
             cancellationToken,
-            CreateDeadline(Stopwatch.GetTimestamp(), budget.MaxCatalogueLookupMilliseconds),
+            CreateDeadline(getTimestamp(), budget.MaxCatalogueLookupMilliseconds),
             StopwatchMillisecondsToTicksCeiling(budget.MaxCatalogueLookupMilliseconds)).ConfigureAwait(false);
         if (outcome.TimedOut)
         {
@@ -551,7 +564,7 @@ public class TrustedCatalogueResolver
         long timeoutStopwatchTicks)
     {
         cancellationToken.ThrowIfCancellationRequested();
-        var startedTicks = Stopwatch.GetTimestamp();
+        var startedTicks = getTimestamp();
         if (startedTicks >= deadlineTicks)
             return new LookupOutcome(null, true, timeoutStopwatchTicks);
 
@@ -563,7 +576,7 @@ public class TrustedCatalogueResolver
         var timeoutTask = DelayForStopwatchTicks(deadlineTicks - startedTicks);
         var cancellationTask = Task.Delay(Timeout.InfiniteTimeSpan, cancellationToken);
         var completed = await Task.WhenAny(providerTask, timeoutTask, cancellationTask).ConfigureAwait(false);
-        var elapsedTicks = Math.Max(0, Stopwatch.GetTimestamp() - startedTicks);
+        var elapsedTicks = Math.Max(0, getTimestamp() - startedTicks);
 
         if (cancellationToken.IsCancellationRequested)
         {
@@ -572,7 +585,7 @@ public class TrustedCatalogueResolver
             throw new OperationCanceledException(cancellationToken);
         }
 
-        if (completed != providerTask || Stopwatch.GetTimestamp() >= deadlineTicks)
+        if (completed != providerTask || getTimestamp() >= deadlineTicks)
         {
             SignalCancellation(lookupCancellation);
             ObserveProviderCompletion(providerTask, lookupCancellation);
@@ -603,8 +616,8 @@ public class TrustedCatalogueResolver
         // provider task completes. Preserve that cancellation even when the
         // provider returned a successful result.
         cancellationToken.ThrowIfCancellationRequested();
-        elapsedTicks = Math.Max(elapsedTicks, Math.Max(0, Stopwatch.GetTimestamp() - startedTicks));
-        if (Stopwatch.GetTimestamp() >= deadlineTicks)
+        elapsedTicks = Math.Max(elapsedTicks, Math.Max(0, getTimestamp() - startedTicks));
+        if (getTimestamp() >= deadlineTicks)
             return new LookupOutcome(null, true, elapsedTicks);
 
         if (result is null || !result.Requested.Equals(descriptor))
@@ -677,12 +690,12 @@ public class TrustedCatalogueResolver
             TaskScheduler.Default);
     }
 
-    private static Task DelayForStopwatchTicks(long ticks)
+    private Task DelayForStopwatchTicks(long ticks)
     {
         var milliseconds = StopwatchTicksToMillisecondsCeiling(ticks);
         if (milliseconds <= 0)
             return Task.CompletedTask;
-        return Task.Delay(TimeSpan.FromMilliseconds(Math.Min(milliseconds, int.MaxValue - 1L)));
+        return delay(TimeSpan.FromMilliseconds(Math.Min(milliseconds, int.MaxValue - 1L)));
     }
 
     private static long CreateDeadline(long startedTicks, long maximumMilliseconds)

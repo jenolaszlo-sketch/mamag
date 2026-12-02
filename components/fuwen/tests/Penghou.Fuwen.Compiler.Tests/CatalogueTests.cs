@@ -436,21 +436,73 @@ public sealed class CatalogueTests
     {
         var descriptor = Descriptor(DescriptorKind.Activity, "sample.blocking", "1", 'a');
         var catalogue = new BlockingCatalogue();
+        var clock = new CatalogueClock();
+        var resolver = new TrustedCatalogueResolver(
+            catalogue, new CompilationBudget(maxCatalogueLookupMilliseconds: 25), clock.GetTimestamp, clock.Delay);
+        var token = TestContext.Current.CancellationToken;
+        var stopwatch = Stopwatch.StartNew();
+
+        try
+        {
+            var pending = resolver.ResolveAsync(descriptor, token).AsTask();
+            await catalogue.Started.Task.WaitAsync(TimeSpan.FromSeconds(2), token);
+            pending.IsCompleted.Should().BeFalse();
+            clock.Expire();
+            var result = await pending.WaitAsync(TimeSpan.FromSeconds(2), token);
+
+            stopwatch.Stop();
+            AssertCatalogueTimeout(result);
+            stopwatch.Elapsed.Should().BeLessThan(TimeSpan.FromSeconds(2));
+            await catalogue.Cancelled.Task.WaitAsync(TimeSpan.FromSeconds(2), token);
+        }
+        finally
+        {
+            catalogue.Release();
+        }
+    }
+
+    [Fact]
+    public async Task Resolver_ReturnsBudgetExceededWithinTheWallClockBound()
+    {
+        var descriptor = Descriptor(DescriptorKind.Activity, "sample.blocking", "1", 'a');
+        var catalogue = new BlockingCatalogue();
+        var resolver = new TrustedCatalogueResolver(
+            catalogue, new CompilationBudget(maxCatalogueLookupMilliseconds: 25));
+        var token = TestContext.Current.CancellationToken;
+        var stopwatch = Stopwatch.StartNew();
+
+        try
+        {
+            var result = await resolver.ResolveAsync(descriptor, token);
+            stopwatch.Stop();
+            AssertCatalogueTimeout(result);
+            stopwatch.Elapsed.Should().BeLessThan(TimeSpan.FromSeconds(2));
+            if (catalogue.Started.Task.IsCompleted)
+                await catalogue.Cancelled.Task.WaitAsync(TimeSpan.FromSeconds(2), token);
+        }
+        finally
+        {
+            catalogue.Release();
+        }
+    }
+
+    [Fact]
+    public async Task Resolver_ExpiresBeforeStartingCatalogue()
+    {
+        var descriptor = Descriptor(DescriptorKind.Activity, "sample.blocking", "1", 'a');
+        var catalogue = new BlockingCatalogue();
+        var reads = 0;
         var resolver = new TrustedCatalogueResolver(
             catalogue,
-            new CompilationBudget(maxCatalogueLookupMilliseconds: 25));
-        var stopwatch = Stopwatch.StartNew();
+            new CompilationBudget(maxCatalogueLookupMilliseconds: 25),
+            () => ++reads == 1 ? 0 : CatalogueClock.ExpiryTimestamp,
+            _ => throw new InvalidOperationException("An expired lookup must not schedule a timer."));
 
         var result = await resolver.ResolveAsync(descriptor, TestContext.Current.CancellationToken);
 
-        stopwatch.Stop();
-        result.Status.Should().Be(DescriptorResolutionStatus.BudgetExceeded);
-        result.Diagnostics.Select(static diagnostic => diagnostic.Code)
-            .Should().Equal(CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded);
-        result.Usage.CatalogueLookupMilliseconds.Should().BeGreaterThanOrEqualTo(25);
-        stopwatch.Elapsed.Should().BeLessThan(TimeSpan.FromSeconds(2));
-        await catalogue.Cancelled.Task.WaitAsync(TimeSpan.FromSeconds(2), TestContext.Current.CancellationToken);
-        catalogue.Release();
+        AssertCatalogueTimeout(result);
+        catalogue.Started.Task.IsCompleted.Should().BeFalse();
+        catalogue.Cancelled.Task.IsCompleted.Should().BeFalse();
     }
 
     [Fact]
@@ -459,18 +511,37 @@ public sealed class CatalogueTests
         var first = Descriptor(DescriptorKind.Activity, "a.blocking", "1", 'a');
         var second = Descriptor(DescriptorKind.Activity, "b.blocking", "1", 'a');
         var catalogue = new BlockingCatalogue();
+        var clock = new CatalogueClock();
         var resolver = new TrustedCatalogueResolver(
-            catalogue,
-            new CompilationBudget(maxCatalogueLookupMilliseconds: 25));
+            catalogue, new CompilationBudget(maxCatalogueLookupMilliseconds: 25), clock.GetTimestamp, clock.Delay);
+        var token = TestContext.Current.CancellationToken;
 
-        var result = await resolver.ResolveManyAsync([second, first], TestContext.Current.CancellationToken);
+        try
+        {
+            var pending = resolver.ResolveManyAsync([second, first], token).AsTask();
+            await catalogue.Started.Task.WaitAsync(TimeSpan.FromSeconds(2), token);
+            pending.IsCompleted.Should().BeFalse();
+            clock.Expire();
+            var result = await pending.WaitAsync(TimeSpan.FromSeconds(2), token);
 
-        result.Results.Should().HaveCount(2);
-        result.Results.SelectMany(static item => item.Diagnostics)
-            .Select(static diagnostic => diagnostic.Code)
-            .Should().OnlyContain(code => code == CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded);
-        await catalogue.Cancelled.Task.WaitAsync(TimeSpan.FromSeconds(2), TestContext.Current.CancellationToken);
-        catalogue.Release();
+            result.Results.Should().HaveCount(2);
+            result.Results.SelectMany(static item => item.Diagnostics)
+                .Select(static diagnostic => diagnostic.Code)
+                .Should().OnlyContain(code => code == CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded);
+            await catalogue.Cancelled.Task.WaitAsync(TimeSpan.FromSeconds(2), token);
+        }
+        finally
+        {
+            catalogue.Release();
+        }
+    }
+
+    private static void AssertCatalogueTimeout(DescriptorResolutionResult result)
+    {
+        result.Status.Should().Be(DescriptorResolutionStatus.BudgetExceeded);
+        result.Diagnostics.Select(static diagnostic => diagnostic.Code)
+            .Should().Equal(CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded);
+        result.Usage.CatalogueLookupMilliseconds.Should().BeGreaterThanOrEqualTo(25);
     }
 
     private static DescriptorReference Descriptor(
@@ -520,6 +591,28 @@ public sealed class CatalogueTests
             ValueTask.FromException<DescriptorResolutionResult>(exception);
     }
 
+    private sealed class CatalogueClock
+    {
+        private readonly TaskCompletionSource timeout = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        private long timestamp;
+
+        public static long ExpiryTimestamp => (25 * Stopwatch.Frequency + 999) / 1_000;
+
+        public long GetTimestamp() => Interlocked.Read(ref timestamp);
+
+        public Task Delay(TimeSpan duration)
+        {
+            duration.Should().Be(TimeSpan.FromMilliseconds(25));
+            return timeout.Task;
+        }
+
+        public void Expire()
+        {
+            Interlocked.Exchange(ref timestamp, ExpiryTimestamp);
+            timeout.SetResult();
+        }
+    }
+
     private sealed class BlockingCatalogue : ITrustedCatalogue
     {
         private readonly TaskCompletionSource<DescriptorResolutionResult> pending =
@@ -535,8 +628,8 @@ public sealed class CatalogueTests
             DescriptorReference descriptor,
             CancellationToken cancellationToken = default)
         {
-            Started.TrySetResult(true);
             cancellationToken.Register(static state => ((TaskCompletionSource<bool>)state!).TrySetResult(true), Cancelled);
+            Started.TrySetResult(true);
             return new ValueTask<DescriptorResolutionResult>(pending.Task);
         }
 
