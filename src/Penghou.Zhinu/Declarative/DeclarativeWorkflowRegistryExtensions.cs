@@ -22,7 +22,16 @@ public static class DeclarativeWorkflowRegistryExtensions
                 "The activity catalogue supports compilation but does not provide runtime activity execution.");
         }
 
-        foreach (var step in definition.Steps)
+        // Validate and execute the same owned collections even for caller-built artifacts.
+        var snapshot = definition with
+        {
+            Steps = Array.AsReadOnly(definition.Steps.Select(step => step with
+            {
+                DependsOn = Array.AsReadOnly(step.DependsOn.ToArray())
+            }).ToArray())
+        };
+
+        foreach (var step in snapshot.Steps)
         {
             var registeredDescriptor = catalogue.GetDescriptor(step.Activity);
             if (!DescriptorMatches(registeredDescriptor, step.Descriptor))
@@ -33,11 +42,11 @@ public static class DeclarativeWorkflowRegistryExtensions
             }
         }
 
-        CompiledWorkflowDefinitionValidator.Validate(definition, catalogue);
+        CompiledWorkflowDefinitionValidator.Validate(snapshot, catalogue);
 
-        var computedFingerprint = WorkflowFingerprint.Compute(definition);
+        var computedFingerprint = WorkflowFingerprint.Compute(snapshot);
         if (!string.Equals(
-            definition.Fingerprint,
+            snapshot.Fingerprint,
             computedFingerprint,
             StringComparison.Ordinal))
         {
@@ -47,9 +56,9 @@ public static class DeclarativeWorkflowRegistryExtensions
         }
 
         return registry.Register(
-            definition.Name,
-            definition.Version,
-            new DeclarativeWorkflow(definition, executorResolver));
+            snapshot.Name,
+            snapshot.Version,
+            new DeclarativeWorkflow(snapshot, executorResolver));
     }
 
     private static bool DescriptorMatches(ActivityDescriptor registered, ActivityDescriptor compiled)

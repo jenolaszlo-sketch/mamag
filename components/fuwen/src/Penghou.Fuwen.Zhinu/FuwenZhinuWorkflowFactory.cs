@@ -219,7 +219,8 @@ public sealed class FuwenZhinuWorkflowRegistration
         WorkflowDefinitionDocument definition,
         FuwenZhinuExecutionPorts? executionPorts,
         IReadOnlyDictionary<DescriptorReference, CallableSignature> trustedToolSignatures,
-        GroupedWorkflowDefinitionDocument? groupedDefinition = null)
+        GroupedWorkflowDefinitionDocument? groupedDefinition,
+        ActivityGroupManifest? groupManifest)
     {
         TrustedToolSignatures = trustedToolSignatures ?? throw new ArgumentNullException(nameof(trustedToolSignatures));
         Name = RequireText(name, nameof(name));
@@ -231,9 +232,9 @@ public sealed class FuwenZhinuWorkflowRegistration
         Func<IWorkflow<JsonElement, JsonElement>> factory = () => new FuwenZhinuSequentialWorkflow(
             Definition.ReadPlan(), Definition.ExecutionFingerprint, ExecutionPorts, TrustedToolSignatures,
             GroupedDefinition?.Groups, GroupedDefinition?.Fingerprint);
-        ZhinuRegistration = GroupedDefinition is null
+        ZhinuRegistration = groupManifest is null
             ? new WorkflowRegistration<JsonElement, JsonElement>(workflowDefinition, factory)
-            : new WorkflowRegistration<JsonElement, JsonElement>(workflowDefinition, factory, FuwenGroupExecution.Translate(GroupedDefinition.Groups));
+            : new WorkflowRegistration<JsonElement, JsonElement>(workflowDefinition, factory, groupManifest);
     }
 
     /// <summary>The host-defined durable Zhinu workflow name.</summary>
@@ -350,6 +351,7 @@ public sealed class FuwenZhinuWorkflowFactory
             throw new FuwenZhinuAdmissionException("Ungrouped repeats require unique native loop names across structured regions.");
         if (groupedDefinition is null && admittedPlan.UsesExpandedGroupScopes)
             throw new FuwenZhinuAdmissionException("Expanded group scopes require their admitted hierarchy companion.");
+        ActivityGroupManifest? groupManifest = null;
         if (groupedDefinition is not null)
         {
             if (definitionStore is not IGroupedWorkflowDefinitionStore)
@@ -414,7 +416,7 @@ public sealed class FuwenZhinuWorkflowFactory
                         FuwenZhinuStepKeys.RepeatBodyStepName(child.StructuralPath, repeat.StructuralPath, true));
                     }
                     catch (ArgumentException) { throw new FuwenZhinuAdmissionException("Grouped repeat runtime paths exceed the identity budget."); }
-            _ = FuwenGroupExecution.Translate(groupedDefinition.Groups);
+            groupManifest = FuwenGroupExecution.Translate(groupedDefinition.Groups);
         }
         if (executionPorts?.TurnExecutor is not null)
         {
@@ -465,7 +467,7 @@ public sealed class FuwenZhinuWorkflowFactory
             groupedDefinition = restored;
         }
         return new FuwenZhinuWorkflowRegistration(name, version, stored, executionPorts,
-            admission.TrustedToolSignatures, groupedDefinition);
+            admission.TrustedToolSignatures, groupedDefinition, groupManifest);
     }
 
     private static bool HasGuaranteedFanOutOperation(IEnumerable<WorkflowNode> nodes) => nodes.Any(node =>

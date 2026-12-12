@@ -55,15 +55,14 @@ public sealed class FuwenZhinuWorkflowFactoryTests
         var identity = catalogueMismatch
             ? new FuwenZhinuProviderRuntimeIdentity("catalogue/other", receipt.ResolvedDescriptorSetFingerprint)
             : new FuwenZhinuProviderRuntimeIdentity(receipt.CatalogueSnapshotRevision, "descriptors/other");
-        var factory = new FuwenZhinuWorkflowFactory(new InMemoryWorkflowDefinitionStore(), identity);
+        var store = new InMemoryWorkflowDefinitionStore();
+        var factory = new FuwenZhinuWorkflowFactory(store, identity);
+        var ct = TestContext.Current.CancellationToken;
 
-        var action = async () => await factory.CreateAsync(
-            "fuwen.echo",
-            "1",
-            admission,
-            TestContext.Current.CancellationToken);
+        var action = async () => await factory.CreateAsync("fuwen.echo", "1", admission, ct);
 
         await action.Should().ThrowAsync<FuwenZhinuAdmissionException>();
+        (await store.ReadAsync(receipt.ExecutionFingerprint, ct)).Should().BeNull();
     }
 
     [Fact]
@@ -73,17 +72,30 @@ public sealed class FuwenZhinuWorkflowFactoryTests
         admission.Compilation.Succeeded.Should().BeTrue();
         admission.Succeeded.Should().BeFalse();
         admission.Receipt.Should().BeNull();
+        var store = new InMemoryWorkflowDefinitionStore();
         var factory = new FuwenZhinuWorkflowFactory(
-            new InMemoryWorkflowDefinitionStore(),
-            new FuwenZhinuProviderRuntimeIdentity("catalogue/unused", "descriptors/unused"));
+            store, new FuwenZhinuProviderRuntimeIdentity("catalogue/unused", "descriptors/unused"));
+        var ct = TestContext.Current.CancellationToken;
 
-        var action = async () => await factory.CreateAsync(
-            "fuwen.echo",
-            "1",
-            admission,
-            TestContext.Current.CancellationToken);
+        var action = async () => await factory.CreateAsync("fuwen.echo", "1", admission, ct);
 
         await action.Should().ThrowAsync<FuwenZhinuAdmissionException>();
+        var fingerprint = admission.Compilation.Definition!.ExecutionFingerprint;
+        (await store.ReadAsync(fingerprint, ct)).Should().BeNull();
+    }
+
+    [Fact]
+    public async Task CreateAsync_CancelledAdmissionDoesNotWriteDefinition()
+    {
+        var admission = await AdmitAsync();
+        var store = new InMemoryWorkflowDefinitionStore();
+        var factory = new FuwenZhinuWorkflowFactory(store, IdentityFor(admission));
+        var action = async () => await factory.CreateAsync(
+            "fuwen.echo", "1", admission, new CancellationToken(canceled: true));
+
+        await action.Should().ThrowAsync<OperationCanceledException>();
+        (await store.ReadAsync(admission.Receipt!.ExecutionFingerprint, TestContext.Current.CancellationToken))
+            .Should().BeNull();
     }
 
     [Fact]

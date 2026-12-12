@@ -57,7 +57,15 @@ public sealed class WorkflowRegistration<TInput, TOutput>
         if (input is null && default(TInput) is not null)
             throw new WorkflowSerializationException(
                 $"Workflow input could not be deserialized as {typeof(TInput)}.");
-        var output = await workflowFactory().RunAsync(
+        var workflow = workflowFactory();
+        if (definitionFingerprint.IsValueCreated && definitionFingerprint.Value is { } expectedFingerprint &&
+            !string.Equals(expectedFingerprint, (workflow as IWorkflowFingerprint)?.Fingerprint, StringComparison.Ordinal))
+        {
+            throw new WorkflowSerializationException(
+                $"Activated workflow '{Definition.Name}' version '{Definition.Version}' does not match the registration fingerprint.");
+        }
+
+        var output = await workflow.RunAsync(
             context,
             input!,
             cancellationToken).ConfigureAwait(false);
