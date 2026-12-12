@@ -19,6 +19,7 @@ env:
 
 jobs:
   build:
+    if: github.ref != 'refs/heads/codex/mamag-dependency-servicing-evidence-01'
     strategy:
       fail-fast: false
       matrix:
@@ -106,6 +107,7 @@ jobs:
           if-no-files-found: ignore
 
   consumer-proof:
+    if: github.ref != 'refs/heads/codex/mamag-dependency-servicing-evidence-01'
     strategy:
       fail-fast: false
       matrix:
@@ -160,3 +162,105 @@ jobs:
             ${{ runner.temp }}/mamag/consumer/consumer-assembly-proof.json
             ${{ runner.temp }}/mamag/consumer/assembly-loads/*.jsonl
           if-no-files-found: ignore
+
+  before-servicing-restore-evidence:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/mamag-dependency-servicing-evidence-01'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        baseline:
+          - 89fc69e35c7d9f8c5335ebba0ad268da7773260b
+          - f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ matrix.baseline }}
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Capture the failed audited restore and resolved graph
+        run: |
+          $expected = '${{ matrix.baseline }}'
+          $head = git rev-parse HEAD
+          if ($LASTEXITCODE -or $head -cne $expected -or (git status --porcelain)) { throw 'Baseline checkout differs.' }
+          $out = Join-Path $env:RUNNER_TEMP 'dependency-before'
+          New-Item -ItemType Directory -Path $out | Out-Null
+          $head | Set-Content -LiteralPath "$out/commit.txt"
+          $PSNativeCommandUseErrorActionPreference = $false
+          dotnet restore Penghou.Zhinu.slnx --force 2>&1 | Tee-Object -FilePath "$out/restore.log"
+          $exit = $LASTEXITCODE
+          $exit | Set-Content -LiteralPath "$out/restore-exit.txt"
+          [xml] $solution = Get-Content -Raw -LiteralPath 'Penghou.Zhinu.slnx'
+          foreach ($project in $solution.SelectNodes('//Project')) {
+              $relative = $project.GetAttribute('Path')
+              $directory = Split-Path -Parent $relative
+              $name = [IO.Path]::GetFileNameWithoutExtension($relative)
+              $assets = "$directory/obj/project.assets.json"
+              if (Test-Path -LiteralPath $assets) { Copy-Item -LiteralPath $assets -Destination "$out/$name-assets.json" }
+          }
+          foreach ($advisory in 'GHSA-jhxf-6qff-p2jg', 'GHSA-mr7c-36pq-2g89') {
+              if ($exit -eq 0 -or !(Select-String -Quiet -LiteralPath "$out/restore.log" -Pattern "NU1903.+System\.Text\.Json.+10\.0\.9.+$advisory")) {
+                  throw "The independently audited before-state result differs for $advisory."
+              }
+          }
+
+      - name: Retain the audited before-state evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: dependency-before-${{ matrix.os }}-${{ matrix.baseline }}
+          path: ${{ runner.temp }}/dependency-before
+          if-no-files-found: error
+
+  serviced-dependency-runtime-evidence:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/mamag-dependency-servicing-evidence-01'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: evidence
+          persist-credentials: false
+
+      - uses: actions/checkout@v6
+        with:
+          ref: a56250021ca1d38f2cf48ea6d9bda4e39318abff
+          path: source
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Observe JSON assembly use in affected runtime profiles
+        run: |
+          $tools = './evidence/docs/evidence/mamag-dependency-servicing-01/tools'
+          & "$tools/Observe-DependencyLoads.ps1" -SourceRoot (Join-Path $PWD 'source') `
+            -ExpectedCommit 'a56250021ca1d38f2cf48ea6d9bda4e39318abff' -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'dependency-runtime')
+
+      - name: Retain dependency identity and actual assembly loads
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: serviced-dependency-runtime-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/dependency-runtime/source-commit.txt
+            ${{ runner.temp }}/dependency-runtime/**/*.json
+            ${{ runner.temp }}/dependency-runtime/**/*.trx
+            ${{ runner.temp }}/dependency-runtime/**/*.tsv
+            ${{ runner.temp }}/dependency-runtime/**/*.log
+          if-no-files-found: error
