@@ -19,6 +19,7 @@ env:
 
 jobs:
   build:
+    if: github.ref != 'refs/heads/codex/mamag-compiled-registration-evidence-01'
     strategy:
       fail-fast: false
       matrix:
@@ -106,6 +107,7 @@ jobs:
           if-no-files-found: ignore
 
   consumer-proof:
+    if: github.ref != 'refs/heads/codex/mamag-compiled-registration-evidence-01'
     strategy:
       fail-fast: false
       matrix:
@@ -160,3 +162,78 @@ jobs:
             ${{ runner.temp }}/mamag/consumer/consumer-assembly-proof.json
             ${{ runner.temp }}/mamag/consumer/assembly-loads/*.jsonl
           if-no-files-found: ignore
+
+  compiled-registration-diagnostics:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/mamag-compiled-registration-evidence-01'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        framework: [net8.0, net10.0]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Verify the exact implementation checkout
+        run: |
+          $expected = 'f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e'
+          $commit = git rev-parse HEAD
+          if ($LASTEXITCODE -or $commit -cne $expected -or (git status --porcelain)) {
+            throw 'Unexpected implementation checkout'
+          }
+          $out = Join-Path $env:RUNNER_TEMP 'compiled-registration'
+          $temp = Join-Path $out 'temporary'
+          New-Item -ItemType Directory -Path $temp | Out-Null
+          foreach ($name in 'TEMP', 'TMP', 'TMPDIR') { "$name=$temp" >> $env:GITHUB_ENV }
+          $commit | Set-Content -LiteralPath (Join-Path $out 'commit.txt')
+          dotnet --info | Set-Content -LiteralPath (Join-Path $out 'dotnet-info.txt')
+
+      - name: Qualify affected Zhinu SQLite project
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'compiled-registration/zhinu'
+          dotnet test tests/Penghou.Zhinu.Sqlite.Tests/Penghou.Zhinu.Sqlite.Tests.csproj `
+            -c Release -f '${{ matrix.framework }}' --logger 'trx;LogFileName=zhinu-sqlite.trx' --results-directory $out
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Qualify affected Fuwen Zhinu bridge project
+        if: ${{ !cancelled() }}
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'compiled-registration/fuwen'
+          dotnet test components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/Penghou.Fuwen.Zhinu.Tests.csproj `
+            -c Release -f '${{ matrix.framework }}' --logger 'trx;LogFileName=fuwen-zhinu.trx' --results-directory $out
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Retain affected assembly bytes and restore data
+        if: ${{ !cancelled() }}
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'compiled-registration'
+          $framework = '${{ matrix.framework }}'
+          foreach ($project in 'src/Penghou.Zhinu', 'src/Penghou.Zhinu.Sqlite', 'components/fuwen/src/Penghou.Fuwen.Zhinu') {
+            $name = Split-Path -Leaf $project
+            $binary = "$project/bin/Release/$framework/$name.dll"
+            $restore = "$project/obj/project.assets.json"
+            if (Test-Path -LiteralPath $binary) { Copy-Item -LiteralPath $binary -Destination $out }
+            if (Test-Path -LiteralPath $restore) { Copy-Item -LiteralPath $restore -Destination "$out/$name-assets.json" }
+          }
+
+      - name: Upload compiled registration diagnostics
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: compiled-registration-${{ matrix.os }}-${{ matrix.framework }}
+          path: |
+            ${{ runner.temp }}/compiled-registration/**/*.trx
+            ${{ runner.temp }}/compiled-registration/*.txt
+            ${{ runner.temp }}/compiled-registration/*.dll
+            ${{ runner.temp }}/compiled-registration/*-assets.json
+          if-no-files-found: error
