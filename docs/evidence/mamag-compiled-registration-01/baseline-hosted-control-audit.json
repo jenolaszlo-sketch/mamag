@@ -1,0 +1,106 @@
+{
+  "run_id": 49018014958,
+  "url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49018014958",
+  "commit": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "outcome": "failure",
+  "observations": [
+    {
+      "platform": "ubuntu",
+      "job_id": 150772675398,
+      "audit_code": "NU1903",
+      "standalone_restore_failed": true,
+      "findings": [
+        {
+          "project": "Penghou.Zhinu.Agents.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Sample.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Sample.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        }
+      ],
+      "log_sha256": "93ec8713afa6223e9dcccb46882f4e1de28c1a66eec72fda48aa599713b2409c"
+    },
+    {
+      "platform": "windows",
+      "job_id": 150772675742,
+      "audit_code": "NU1903",
+      "standalone_restore_failed": true,
+      "findings": [
+        {
+          "project": "Penghou.Zhinu.Agents.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        },
+        {
+          "project": "Penghou.Zhinu.Sample.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-jhxf-6qff-p2jg"
+        },
+        {
+          "project": "Penghou.Zhinu.Sample.csproj",
+          "version": "10.0.9",
+          "advisory": "GHSA-mr7c-36pq-2g89"
+        }
+      ],
+      "log_sha256": "7615ef05582583bcf7a48efdf0404736e4ba64eab046c876ae8ddedc80f3432d"
+    }
+  ]
+}

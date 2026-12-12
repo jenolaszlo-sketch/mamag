@@ -1,0 +1,45 @@
+{
+  "orchestration_commit": "7a69af741d59fdf2b8821a0927d1d950e23a6a87",
+  "source_commit": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+  "run_id": 49018716153,
+  "url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49018716153",
+  "outcome": "success",
+  "cells": [
+    {
+      "platform": "ubuntu-latest",
+      "framework": "net8.0",
+      "job_id": 150774928111,
+      "outcome": "success",
+      "artifact_id": 16636290486,
+      "artifact_sha256": "sha256:ac64e0bb6d0be4a1ad1dcf687415f234f746dda53a67c7bce2222189a9e2aed1",
+      "exact_checkout": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e"
+    },
+    {
+      "platform": "ubuntu-latest",
+      "framework": "net10.0",
+      "job_id": 150774928088,
+      "outcome": "success",
+      "artifact_id": 16635577219,
+      "artifact_sha256": "sha256:12ae5aee482f2e82c943e199bba1f63a0883a86052a25cc3fa56ea06ed7104ee",
+      "exact_checkout": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e"
+    },
+    {
+      "platform": "windows-latest",
+      "framework": "net8.0",
+      "job_id": 150774927881,
+      "outcome": "success",
+      "artifact_id": 16635493793,
+      "artifact_sha256": "sha256:6acaac4ffde9c3e72397e6a6c95537bccb05517a122a420d318ec79eb2fa37a3",
+      "exact_checkout": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e"
+    },
+    {
+      "platform": "windows-latest",
+      "framework": "net10.0",
+      "job_id": 150774928179,
+      "outcome": "success",
+      "artifact_id": 16636201053,
+      "artifact_sha256": "sha256:dc6b3170ca8a9dc1baa55b27720e38f5e57e25af359053990aea7bebfa8ac04c",
+      "exact_checkout": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e"
+    }
+  ]
+}

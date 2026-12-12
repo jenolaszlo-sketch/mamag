@@ -1,0 +1,131 @@
+{
+  "checked": "2026-12-12T20:52:14.0042090+01:00",
+  "repository": {
+    "default_branch": "main",
+    "full_name": "jenolaszlo-sketch/mamag",
+    "id": 1335946076
+  },
+  "remote_refs": {
+    "main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+    "predecessor": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+    "candidate": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e"
+  },
+  "candidate": {
+    "parents": [
+      {
+        "html_url": "https://github.com/jenolaszlo-sketch/mamag/commit/89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+        "sha": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+        "url": "https://api.github.com/repos/jenolaszlo-sketch/mamag/git/commits/89fc69e35c7d9f8c5335ebba0ad268da7773260b"
+      }
+    ],
+    "sha": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+    "tree": {
+      "sha": "55daaef5c2ee716f24432872305a980ae76edc7d",
+      "url": "https://api.github.com/repos/jenolaszlo-sketch/mamag/git/trees/55daaef5c2ee716f24432872305a980ae76edc7d"
+    }
+  },
+  "original_merge": {
+    "parents": [
+      {
+        "html_url": "https://github.com/jenolaszlo-sketch/mamag/commit/e1ca1e7b17f19566fcf4b71efee8970e264d54ee",
+        "sha": "e1ca1e7b17f19566fcf4b71efee8970e264d54ee",
+        "url": "https://api.github.com/repos/jenolaszlo-sketch/mamag/git/commits/e1ca1e7b17f19566fcf4b71efee8970e264d54ee"
+      },
+      {
+        "html_url": "https://github.com/jenolaszlo-sketch/mamag/commit/c665466cdf190f023dec0efed55ddbcf669ca9c2",
+        "sha": "c665466cdf190f023dec0efed55ddbcf669ca9c2",
+        "url": "https://api.github.com/repos/jenolaszlo-sketch/mamag/git/commits/c665466cdf190f023dec0efed55ddbcf669ca9c2"
+      }
+    ],
+    "sha": "0635fca534eed1a2103d89118d55af25487b657d",
+    "tree": {
+      "sha": "3f7d58e3cbedfca4134a502c617d5cae53e99864",
+      "url": "https://api.github.com/repos/jenolaszlo-sketch/mamag/git/trees/3f7d58e3cbedfca4134a502c617d5cae53e99864"
+    }
+  },
+  "original_merge_ancestry": {
+    "behind_by": 0,
+    "merge_base_commit": "0635fca534eed1a2103d89118d55af25487b657d",
+    "status": "ahead"
+  },
+  "original_tags": [
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.10",
+      "object": "c7c314febcb2a23faa882d08c81b7af130519034",
+      "commit": "4ac6f238cb3734f0597356fa09e8c23554563902",
+      "tree": "f8432be07ddffd38f032515384863bc1471a5115"
+    },
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.2",
+      "object": "ffc2ad70f62b83e735a8681aefad8038e953f6ca",
+      "commit": "4ff08e93dabe3dbea501e99f864c98aebd703cba",
+      "tree": "aa0e3f9d47d7adb729f4c2033403528a95d10fb3"
+    },
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.4",
+      "object": "0a523826c2d7281164ee0b1826fcb1bbee2d6689",
+      "commit": "0a523826c2d7281164ee0b1826fcb1bbee2d6689",
+      "tree": "036ca2bbc0d239481cd58cbf1bc1402e6cfff4ae"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.10",
+      "object": "4c63a8b7c4ffaaae732f7ae8f24021c9b79a1a98",
+      "commit": "4c63a8b7c4ffaaae732f7ae8f24021c9b79a1a98",
+      "tree": "435d78ec03470746605ccef74ce06a8ef9ea821e"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.11",
+      "object": "8fe51d8566fb99d27a9b82152893a0caff5b1fd3",
+      "commit": "8fe51d8566fb99d27a9b82152893a0caff5b1fd3",
+      "tree": "36b1183eaee483ef833c183906047c246a655801"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.12",
+      "object": "672b07bc10393f53af7c901756dfce2daa28d841",
+      "commit": "20ddd7a2b3ad56d9d4402a918456a4b4ef68638c",
+      "tree": "19ab77718241177e45f5256353ad9292f46e82a4"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.13",
+      "object": "51a9f17a535ced8f8be7de499680a4eabceabc1e",
+      "commit": "603b2e78d3f3ff33e2152641ab0ca016a120552e",
+      "tree": "b827e83ef9f78b3976f43d7ed0b0285ef298e539"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.20",
+      "object": "8cd6827dfe5223b16a2eeeb38ef49a7b5c06557b",
+      "commit": "0907fd125f953fc31ff3dfd4d34c3bbd8201a3f1",
+      "tree": "eea1688cf7a5e2b94df760277e551aad747660bf"
+    }
+  ],
+  "workflow_states": [
+    {
+      "id": 335565479,
+      "path": ".github/workflows/ci.yml",
+      "state": "active"
+    },
+    {
+      "id": 335565480,
+      "path": ".github/workflows/publish.yml",
+      "state": "disabled_manually"
+    },
+    {
+      "id": 432943190,
+      "path": ".github/workflows/release-publish.yml",
+      "state": "disabled_manually"
+    }
+  ],
+  "ci_has_read_only_permissions": true,
+  "local_branch": "codex/mamag-compiled-registration-01",
+  "local_head": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+  "local_main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "local_status": []
+}

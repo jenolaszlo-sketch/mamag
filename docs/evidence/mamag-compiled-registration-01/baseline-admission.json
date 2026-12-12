@@ -1,0 +1,18 @@
+{
+  "checked": "2026-12-12T20:34:22.8746166+01:00",
+  "candidatesFound": [],
+  "predecessorManifest": "bb23d810de294533438b2d452fdebe4b47cf4e2f610a0bda6ed1b4e9f3b6b39c",
+  "predecessorFilesVerified": 639,
+  "toolkitRevision": "qual-r1-452fb89592be",
+  "localMain": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "tree": "43b87359f91c4ed30c036030ec9a7efc50610038",
+  "predecessorHostedRun": 46926736888,
+  "sourceTestsPerPlatform": 3809,
+  "isolatedConsumersPerPlatform": 32,
+  "originalTags": 8,
+  "publisherStates": [
+    "335565480 disabled_manually",
+    "432943190 disabled_manually"
+  ],
+  "retainedPredecessorWorkspaceCount": 4
+}

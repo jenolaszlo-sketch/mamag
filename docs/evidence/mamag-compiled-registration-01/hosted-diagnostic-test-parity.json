@@ -1,0 +1,370 @@
+{
+  "ubuntu-latest": {
+    "source": {
+      "status": "passed",
+      "baseline_cells": {
+        "penghou.fuwen.zhinu.tests.dll/net10.0": 226,
+        "penghou.fuwen.zhinu.tests.dll/net8.0": 226,
+        "penghou.zhinu.sqlite.tests.dll/net10.0": 749,
+        "penghou.zhinu.sqlite.tests.dll/net8.0": 749
+      },
+      "candidate_cells": {
+        "penghou.fuwen.zhinu.tests.dll/net10.0": 227,
+        "penghou.fuwen.zhinu.tests.dll/net8.0": 227,
+        "penghou.zhinu.sqlite.tests.dll/net10.0": 757,
+        "penghou.zhinu.sqlite.tests.dll/net8.0": 757
+      },
+      "missing_or_changed_outcome": [],
+      "additional_cases": [
+        [
+          "penghou.fuwen.zhinu.tests.dll",
+          "net10.0",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests",
+          "CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests.CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.fuwen.zhinu.tests.dll",
+          "net8.0",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests",
+          "CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests.CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Concurrent_duplicate_registration_has_one_winner",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Concurrent_duplicate_registration_has_one_winner",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Concurrent_duplicate_registration_has_one_winner",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Concurrent_duplicate_registration_has_one_winner",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: True)",
+          "Passed",
+          1
+        ]
+      ],
+      "nonpassing_cases": [],
+      "additional_case_inventory_matches": true
+    }
+  },
+  "windows-latest": {
+    "source": {
+      "status": "passed",
+      "baseline_cells": {
+        "penghou.fuwen.zhinu.tests.dll/net10.0": 226,
+        "penghou.fuwen.zhinu.tests.dll/net8.0": 226,
+        "penghou.zhinu.sqlite.tests.dll/net10.0": 749,
+        "penghou.zhinu.sqlite.tests.dll/net8.0": 749
+      },
+      "candidate_cells": {
+        "penghou.fuwen.zhinu.tests.dll/net10.0": 227,
+        "penghou.fuwen.zhinu.tests.dll/net8.0": 227,
+        "penghou.zhinu.sqlite.tests.dll/net10.0": 757,
+        "penghou.zhinu.sqlite.tests.dll/net8.0": 757
+      },
+      "missing_or_changed_outcome": [],
+      "additional_cases": [
+        [
+          "penghou.fuwen.zhinu.tests.dll",
+          "net10.0",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests",
+          "CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests.CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.fuwen.zhinu.tests.dll",
+          "net8.0",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests",
+          "CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Penghou.Fuwen.Zhinu.Tests.FuwenZhinuWorkflowFactoryTests.CreateAsync_CancelledAdmissionDoesNotWriteDefinition",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Concurrent_duplicate_registration_has_one_winner",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Concurrent_duplicate_registration_has_one_winner",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net10.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Activated_factory_must_return_the_workflow_whose_fingerprint_was_pinned(changedFingerprint: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Cancelled_activation_leaves_an_unfingerprinted_code_first_run_resumable",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Concurrent_duplicate_registration_has_one_winner",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Concurrent_duplicate_registration_has_one_winner",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Registration_owns_steps_and_dependencies_after_start",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Registration_owns_steps_and_dependencies_after_start(mutateSteps: True)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: False)",
+          "Passed",
+          1
+        ],
+        [
+          "penghou.zhinu.sqlite.tests.dll",
+          "net8.0",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests",
+          "Rejected_compiled_content_cannot_start_a_run",
+          "Penghou.Zhinu.Sqlite.Tests.CompiledRegistrationBoundaryTests.Rejected_compiled_content_cannot_start_a_run(tamperCanonicalContent: True)",
+          "Passed",
+          1
+        ]
+      ],
+      "nonpassing_cases": [],
+      "additional_case_inventory_matches": true
+    }
+  }
+}

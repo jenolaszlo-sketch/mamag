@@ -1,0 +1,20 @@
+{
+  "baseline_commit": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "baseline_run": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49018014958",
+  "candidate_commit": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+  "candidate_run": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49017786188",
+  "comparison": [
+    {
+      "platform": "windows",
+      "exact_audit_finding_set_matches": true,
+      "project_count": 4,
+      "finding_count": 8
+    },
+    {
+      "platform": "ubuntu",
+      "exact_audit_finding_set_matches": true,
+      "project_count": 4,
+      "finding_count": 8
+    }
+  ]
+}

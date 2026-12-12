@@ -1,0 +1,64 @@
+{
+  "registry_id": "MAMAG-COMPILED-REGISTRATION-01-WINDOWS",
+  "state": "Registered",
+  "workspace_created": false,
+  "samples": [
+    {
+      "policy": "Monitor",
+      "allowed": false,
+      "reasons": [
+        "C: projected reserve",
+        "D: projected reserve",
+        "Physical RAM headroom",
+        "Commit headroom",
+        "One heavy or recovery workload at a time",
+        "Heavy workload 4 GiB physical admission"
+      ],
+      "observed": {
+        "time": "2026-12-12T19:37:56.8233778+00:00",
+        "c": 33384472576,
+        "d": 84871294976,
+        "physical": 2145054720,
+        "commit": 7968186368
+      }
+    },
+    {
+      "policy": "Monitor",
+      "allowed": false,
+      "reasons": [
+        "C: projected reserve",
+        "D: projected reserve",
+        "Physical RAM headroom",
+        "Commit headroom",
+        "One heavy or recovery workload at a time",
+        "Heavy workload 4 GiB physical admission"
+      ],
+      "observed": {
+        "time": "2026-12-12T19:52:46.4087695+00:00",
+        "c": 33154097152,
+        "d": 84863250432,
+        "physical": 871964672,
+        "commit": 7779627008
+      }
+    },
+    {
+      "policy": "Monitor",
+      "allowed": false,
+      "reasons": [
+        "C: projected reserve",
+        "D: projected reserve",
+        "Physical RAM headroom",
+        "Commit headroom",
+        "One heavy or recovery workload at a time",
+        "Heavy workload 4 GiB physical admission"
+      ],
+      "observed": {
+        "time": "2026-12-12T19:57:55.8650274+00:00",
+        "c": 32608710656,
+        "d": 84863229952,
+        "physical": 1008230400,
+        "commit": 6864351232
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 9
+  },
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Zhinu.Sqlite",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 16
+  },
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Fuwen.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 18
+  },
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 8
+  },
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Zhinu.Sqlite",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 15
+  },
+  {
+    "platform": "ubuntu-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Fuwen.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 17
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 9
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Zhinu.Sqlite",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 16
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net8.0",
+    "project": "Penghou.Fuwen.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 18
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 8
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Zhinu.Sqlite",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 15
+  },
+  {
+    "platform": "windows-latest",
+    "framework": "net10.0",
+    "project": "Penghou.Fuwen.Zhinu",
+    "passed": true,
+    "target_dependency_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "package_hashes_and_reference_types": {
+      "missing_or_changed": [],
+      "added_or_changed": []
+    },
+    "target_dependency_count": 17
+  }
+]

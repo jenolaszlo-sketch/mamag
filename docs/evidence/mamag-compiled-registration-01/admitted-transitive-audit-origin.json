@@ -1,0 +1,98 @@
+[
+  {
+    "platform": "ubuntu-latest",
+    "project": "samples/Penghou.Zhinu.Sample",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Extensions.Configuration.Json/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.Console/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.EventSource/10.0.9": "10.0.9"
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "project": "src/Penghou.Zhinu.Agents",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Agents.AI/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Abstractions/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Workflows/1.17.0": "10.0.9",
+      "Microsoft.Extensions.AI/10.7.0": "10.0.9",
+      "Microsoft.Extensions.AI.Abstractions/10.7.0": "10.0.9"
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "project": "tests/Penghou.Zhinu.Agents.Tests",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Agents.AI/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Abstractions/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Workflows/1.17.0": "10.0.9",
+      "Microsoft.Extensions.AI/10.7.0": "10.0.9",
+      "Microsoft.Extensions.AI.Abstractions/10.7.0": "10.0.9"
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "project": "tests/Penghou.Zhinu.Hosting.Tests",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Extensions.Configuration.Json/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.Console/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.EventSource/10.0.9": "10.0.9"
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "project": "samples\\Penghou.Zhinu.Sample",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Extensions.Configuration.Json/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.Console/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.EventSource/10.0.9": "10.0.9"
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "project": "src\\Penghou.Zhinu.Agents",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Agents.AI/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Abstractions/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Workflows/1.17.0": "10.0.9",
+      "Microsoft.Extensions.AI/10.7.0": "10.0.9",
+      "Microsoft.Extensions.AI.Abstractions/10.7.0": "10.0.9"
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "project": "tests\\Penghou.Zhinu.Agents.Tests",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Agents.AI/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Abstractions/1.17.0": "10.0.9",
+      "Microsoft.Agents.AI.Workflows/1.17.0": "10.0.9",
+      "Microsoft.Extensions.AI/10.7.0": "10.0.9",
+      "Microsoft.Extensions.AI.Abstractions/10.7.0": "10.0.9"
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "project": "tests\\Penghou.Zhinu.Hosting.Tests",
+    "framework": "net8.0",
+    "resolved": "System.Text.Json/10.0.9",
+    "immediate_requesters": {
+      "Microsoft.Extensions.Configuration.Json/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.Console/10.0.9": "10.0.9",
+      "Microsoft.Extensions.Logging.EventSource/10.0.9": "10.0.9"
+    }
+  }
+]
