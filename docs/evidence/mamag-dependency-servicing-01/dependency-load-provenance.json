@@ -1,0 +1,710 @@
+[
+  {
+    "platform": "ubuntu-latest",
+    "profile": "agents-tests",
+    "anchor": "Penghou.Zhinu.Agents.Tests",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "profile": "agents-tests",
+    "anchor": "Penghou.Zhinu.Agents.Tests",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "023505668d941d292d6cbdb1eacb6bea92948f2b29046dfcc6ee39a7239265bb",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "324fbf2ce48cd4bf6da672a4efac0672effea21631419b7c518fb0b4b4866939",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6880e6868b031cf4d935022d63a0474ef09a9df57768f374cca8cbd0ef17924d",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "profile": "hosting-tests",
+    "anchor": "Penghou.Zhinu.Hosting.Tests",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "profile": "hosting-tests",
+    "anchor": "Penghou.Zhinu.Hosting.Tests",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "023505668d941d292d6cbdb1eacb6bea92948f2b29046dfcc6ee39a7239265bb",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "324fbf2ce48cd4bf6da672a4efac0672effea21631419b7c518fb0b4b4866939",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6880e6868b031cf4d935022d63a0474ef09a9df57768f374cca8cbd0ef17924d",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "profile": "hosting-sample",
+    "anchor": "Penghou.Zhinu.Sample",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "ubuntu-latest",
+    "profile": "hosting-sample",
+    "anchor": "Penghou.Zhinu.Sample",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "023505668d941d292d6cbdb1eacb6bea92948f2b29046dfcc6ee39a7239265bb",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "324fbf2ce48cd4bf6da672a4efac0672effea21631419b7c518fb0b4b4866939",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6880e6868b031cf4d935022d63a0474ef09a9df57768f374cca8cbd0ef17924d",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "agents-tests",
+    "anchor": "Penghou.Zhinu.Agents.Tests",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "agents-tests",
+    "anchor": "Penghou.Zhinu.Agents.Tests",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "hosting-tests",
+    "anchor": "Penghou.Zhinu.Hosting.Tests",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "hosting-tests",
+    "anchor": "Penghou.Zhinu.Hosting.Tests",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "hosting-sample",
+    "anchor": "Penghou.Zhinu.Sample",
+    "framework": "net8.0",
+    "archives": {
+      "System.Text.Json": {
+        "id": "System.Text.Json",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "nugetContentSha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+        "officialArchiveSha256": "017dfc648fb2acd4d3d0e9e650a43725fdbedf2cd3cef9ce07da4246a9eee5ed",
+        "librarySha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4"
+      },
+      "System.Text.Encodings.Web": {
+        "id": "System.Text.Encodings.Web",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "nugetContentSha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ==",
+        "officialArchiveSha256": "fe42ab593dd56a97ccca21b9d9cf7d372387ffcab1eb790222d83ca95f62a553",
+        "librarySha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7"
+      },
+      "System.IO.Pipelines": {
+        "id": "System.IO.Pipelines",
+        "version": "10.0.16",
+        "source": "https://api.nuget.org/v3/index.json",
+        "archiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "nugetContentSha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw==",
+        "officialArchiveSha256": "8dde2b09afda3d8f30f1dd5057109e9137f2cf575639d9c968ee3391a78237b3",
+        "librarySha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30"
+      }
+    },
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "ebc13c97bc8eb0d96b4d4d276dccd4cfeacdfe823bd2643de39e384022ed3dd4",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "02c141de51736f3400b3f855bac37527d131f4daabcb900533a2d20a8ed48bc7",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "6722f4cdd3333ee1b865504dfe4024f4946c4d704523e1c1a3e239803db75b30",
+            "runtime": "8.0.34",
+            "origin": "restored 10.0.16 package bytes",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "platform": "windows-latest",
+    "profile": "hosting-sample",
+    "anchor": "Penghou.Zhinu.Sample",
+    "framework": "net10.0",
+    "archives": {},
+    "observations": {
+      "System.Text.Json": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "e80afb8c02be74bed4bf51616fd1e796e516823d77cc58261f8727c06624d675",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Json.dll"
+          }
+        ]
+      },
+      "System.Text.Encodings.Web": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.Text.Encodings.Web, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "8a945cb3779ddaabb06c7da26c01ca438d6d66d1ac33dc27b73e35b04501ce55",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.Text.Encodings.Web.dll"
+          }
+        ]
+      },
+      "System.IO.Pipelines": {
+        "status": "observed",
+        "loads": [
+          {
+            "identity": "System.IO.Pipelines, Version=10.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+            "sha256": "a8b24149b2471f235cdbfa6625a5f2de06a2abc514201576a72c720a2e93db70",
+            "runtime": "10.0.16",
+            "origin": "serviced .NET 10 shared framework",
+            "runtime_filename": "System.IO.Pipelines.dll"
+          }
+        ]
+      }
+    }
+  }
+]

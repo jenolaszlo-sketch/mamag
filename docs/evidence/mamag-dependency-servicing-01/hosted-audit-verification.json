@@ -1,0 +1,36 @@
+{
+  "run_id": 49027730726,
+  "commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+  "conclusion": "success",
+  "normal_audit_and_compatibility_diagnostics_clear": true,
+  "jobs": [
+    {
+      "job": "build (ubuntu-latest)",
+      "id": 150804146229,
+      "result": "success",
+      "package_diagnostics": [],
+      "full_log_sha256": "1303185c215b779235af78af95bfaefb5d3e47dc628495cde5de8611f9ea57d8"
+    },
+    {
+      "job": "build (windows-latest)",
+      "id": 150804146528,
+      "result": "success",
+      "package_diagnostics": [],
+      "full_log_sha256": "77b4b29ea43e0060793774d4f50df181e9d20fe98692fba24afbd2b8ade75748"
+    },
+    {
+      "job": "consumer-proof (windows-latest)",
+      "id": 150809119108,
+      "result": "success",
+      "package_diagnostics": [],
+      "full_log_sha256": "5821f96acf82d5afceb812ad50a2b3829ee5c00deda835f4f958c87142d30a95"
+    },
+    {
+      "job": "consumer-proof (ubuntu-latest)",
+      "id": 150809119109,
+      "result": "success",
+      "package_diagnostics": [],
+      "full_log_sha256": "2db6973ebc5bd3bc68a70b5bef1bb696ec2d9b9ce4859e28d55d4793fe8675be"
+    }
+  ]
+}

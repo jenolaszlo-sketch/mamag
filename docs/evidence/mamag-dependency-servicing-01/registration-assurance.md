@@ -1,0 +1,16 @@
+# Registration assurance on the serviced successor
+
+The successor `a56250021ca1d38f2cf48ea6d9bda4e39318abff` is one commit after the admitted registration candidate `f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e`. The servicing change contains three framework-specific package declarations. The production registration logic, tests, ownership boundaries, compiler IR, provider ports, authorization rules, persistent schema and replay checks are byte-for-byte identical to the accepted registration candidate. [Accepted design and traceability](https://github.com/jenolaszlo-sketch/mamag/blob/f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e/docs/compiled-registration-boundary.md) · [Servicing commit](https://github.com/jenolaszlo-sketch/mamag/commit/a56250021ca1d38f2cf48ea6d9bda4e39318abff)
+
+| Invariant | Evidence to reconcile in the exact successor receipts |
+| --- | --- |
+| R1, executable identity | `CompiledRegistrationBoundaryTests` covers both mutable collection shapes and actual instance fingerprint drift. Fuwen factory verification binds the admission receipt to the exact immutable stored definition. |
+| R2, admission integrity | Invalid canonical content, incompatible catalogue, missing receipt and cancelled admission are rejected before durable registration or provider work. The native negative tests inspect no run and no provider calls. Fuwen negatives inspect an empty definition store. |
+| R3, replay | Immutable original definitions resume in independent engines, with SQLite and group process suites covering fresh processes and operator recovery. Mismatches cannot run historical work. Legacy compatibility is assessed from package receipts. |
+| R4, provider identity | Native catalogue contracts and Fuwen catalogue revision and descriptor-set identities retain the original checks. Focused negatives retain their side-effect assertions. |
+| R5, hierarchy | Executable fingerprints and hierarchy manifests retain independent pinning. Existing branch replacement, groups and selection epoch workflows exercise durable mapping, parentage and provider invocation. |
+| R6, code-first independence | Ordinary workflows use the native registry and optional pin semantics. The cancellation boundary test exercises an unpinned pending run and successful resume. Source graphs show no reverse Zhinu-to-Fuwen edge. |
+| R7, public compatibility | Strict source and signed-public comparisons, published package metadata, scope of the Agents .NET 8 floor, restore and load receipts, and precompiled and isolated consumer compatibility. |
+| R8, durable authority | Provider invocation remains gated by existing authority, approvals and leases. Full authorization, fencing, cancellation, compensation and recovery suites exercise their original enforcement paths. |
+
+Package servicing is limited to the Agents and full Hosting dependency roots. The Fuwen source lane builds against the native source projects and the Fuwen package lane builds against the signed historical Zhinu closure. The independent graph comparison distinguishes those lanes. The on-disk contract, ordinal fingerprint comparisons, factory check and group manifest verification are the accepted ALT-2 implementation. No architectural decision was reopened.

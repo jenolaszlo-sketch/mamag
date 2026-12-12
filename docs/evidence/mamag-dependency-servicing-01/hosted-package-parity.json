@@ -1,0 +1,1270 @@
+{
+  "ubuntu-latest": {
+    "Penghou.Zhinu": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "e4df3440cf5e8f9bd42def8fe7ae75ef34c343759bc603f946dae13cf2918b19",
+      "symbol_sha256": "6ff2d00d3bb3d812a8f382705a5d568bb07dd45bcd871c6646c0b55342746844",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.dll",
+        "lib/net10.0/Penghou.Zhinu.xml",
+        "lib/net8.0/Penghou.Zhinu.dll",
+        "lib/net8.0/Penghou.Zhinu.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Workflow.Abstractions",
+              "version": "[0.1.0-preview.2]",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Workflow.Abstractions",
+              "version": "[0.1.0-preview.2]",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Agents": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "29c73ab9c5a7fbfad61b2145450552194a53c1e8e0b387ff8cc089de5f96a337",
+      "symbol_sha256": "80b32158e0b244913e29138f163c0686017b2b1caf4d4b2525ec38557a346c3e",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Agents.dll",
+        "lib/net10.0/Penghou.Zhinu.Agents.xml",
+        "lib/net8.0/Penghou.Zhinu.Agents.dll",
+        "lib/net8.0/Penghou.Zhinu.Agents.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Agents.AI.Workflows",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Agents.AI.Workflows",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "System.Text.Json",
+              "version": "10.0.16",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [
+        {
+          "framework": "net8.0",
+          "added_dependency": {
+            "id": "System.Text.Json",
+            "version": "10.0.16",
+            "exclude": "Build,Analyzers"
+          }
+        }
+      ],
+      "differences": []
+    },
+    "Penghou.Zhinu.Hosting": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "8276dc2984afc238ee6cc49f98d3c86081978bcfcd6f40aa14709a9aa6012a91",
+      "symbol_sha256": "f2525d50b77188a10f22a5726e73b69471d7687d7dceccfd5722b890a7031e7a",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Hosting.dll",
+        "lib/net10.0/Penghou.Zhinu.Hosting.xml",
+        "lib/net8.0/Penghou.Zhinu.Hosting.dll",
+        "lib/net8.0/Penghou.Zhinu.Hosting.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Hosting.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Hosting.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Hosting.AspNetCore": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "e3b80185d61a53d15f3b7719a48222de6cda543eebdd98b188018ae08c0d48eb",
+      "symbol_sha256": "59a8137be0a09a0e522cf8ad0ddc59551caa0738265a9a380d88d44c977fc7c2",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Hosting.AspNetCore.dll",
+        "lib/net10.0/Penghou.Zhinu.Hosting.AspNetCore.xml",
+        "lib/net8.0/Penghou.Zhinu.Hosting.AspNetCore.dll",
+        "lib/net8.0/Penghou.Zhinu.Hosting.AspNetCore.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [
+        [
+          "net10.0",
+          [
+            "Microsoft.AspNetCore.App"
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            "Microsoft.AspNetCore.App"
+          ]
+        ]
+      ],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.OpenTelemetry": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "e2298ac3d6d3d8be4c461c2a5e135b2bb88f88c42f2e7d7b2c459d66aafd479b",
+      "symbol_sha256": "5b26d77ead237532fe8c1c70e0f7d4dca11856d72019837ec6bfe226733be0fb",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.OpenTelemetry.dll",
+        "lib/net10.0/Penghou.Zhinu.OpenTelemetry.xml",
+        "lib/net8.0/Penghou.Zhinu.OpenTelemetry.dll",
+        "lib/net8.0/Penghou.Zhinu.OpenTelemetry.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "OpenTelemetry.Extensions.Hosting",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "OpenTelemetry.Extensions.Hosting",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Sqlite": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "b8fa19dfd812311bca7b23883ce46c73b5026e35ca9d942ffc0c85a707408513",
+      "symbol_sha256": "e60b747f3a07f0371b985ba321f7c39ff505a1aab1c910ec919b634b70dc6807",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Sqlite.dll",
+        "lib/net10.0/Penghou.Zhinu.Sqlite.xml",
+        "lib/net8.0/Penghou.Zhinu.Sqlite.dll",
+        "lib/net8.0/Penghou.Zhinu.Sqlite.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.12",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.12",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Testing": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "d940bd3bac27acdf252f6636abfef022f017bc5811ff56cb400a34c9100b5896",
+      "symbol_sha256": "ace0b63d402517cc8d03b12d1529671ad30f72f9861c7aac5e98f7d879aa3087",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Testing.dll",
+        "lib/net10.0/Penghou.Zhinu.Testing.xml",
+        "lib/net8.0/Penghou.Zhinu.Testing.dll",
+        "lib/net8.0/Penghou.Zhinu.Testing.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "7b97763adca529ae48cb6fc9615d10ada6b768e857207e2126ab4c6dd04d05bd",
+      "symbol_sha256": "a9fe66de560a2905ad55197313aab4f5fa83137d2359f6431cc177345c81924f",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.dll",
+        "lib/net10.0/Penghou.Fuwen.xml",
+        "lib/net8.0/Penghou.Fuwen.dll",
+        "lib/net8.0/Penghou.Fuwen.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          []
+        ],
+        [
+          "net8.0",
+          []
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Baize": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "8bd0e257cf1c641dded8a0c2b749c2aec917a21759f1993cf12c73a964b6f7e0",
+      "symbol_sha256": "7005c7c4789b6dea13f6edc0b992d33ccb1f562058420013843254635d244a0a",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Baize.dll",
+        "lib/net10.0/Penghou.Fuwen.Baize.xml",
+        "lib/net8.0/Penghou.Fuwen.Baize.dll",
+        "lib/net8.0/Penghou.Fuwen.Baize.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Baize",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Baize.Tools",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Nuwa",
+              "version": "1.0.0",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Baize",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Baize.Tools",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Nuwa",
+              "version": "1.0.0",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Compiler": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "23fd0749e2a05ac6e30672848034242fed48462b6fb25f4cf4568146e57b4dfb",
+      "symbol_sha256": "ece83583f564d8e529e5a4471c7c80aa1c6f04c7b4ca0a44c64560568ce0a8bf",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Compiler.dll",
+        "lib/net10.0/Penghou.Fuwen.Compiler.xml",
+        "lib/net8.0/Penghou.Fuwen.Compiler.dll",
+        "lib/net8.0/Penghou.Fuwen.Compiler.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Zhinu": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "df4a775f5e8a7fea61b9894d00790919100e277f3663991dd3a2e081769b1dd8",
+      "symbol_sha256": "b0b5649ef220aca8fb2259063245d61d79ecccf197938e1458c08c6cf45cef67",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Zhinu.dll",
+        "lib/net10.0/Penghou.Fuwen.Zhinu.xml",
+        "lib/net8.0/Penghou.Fuwen.Zhinu.dll",
+        "lib/net8.0/Penghou.Fuwen.Zhinu.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "[0.2.0-preview.10]",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.13",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "[0.2.0-preview.10]",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.13",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    }
+  },
+  "windows-latest": {
+    "Penghou.Zhinu": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "50b0498d8d436e85f4fec495fa74c13f52e2e871c0ee294a5263a0bf92f618f2",
+      "symbol_sha256": "630d4491974613521b1053038525e96a2c09e328d4a9ec5a9ceee693845d9e53",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.dll",
+        "lib/net10.0/Penghou.Zhinu.xml",
+        "lib/net8.0/Penghou.Zhinu.dll",
+        "lib/net8.0/Penghou.Zhinu.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Workflow.Abstractions",
+              "version": "[0.1.0-preview.2]",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Workflow.Abstractions",
+              "version": "[0.1.0-preview.2]",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Agents": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "cd5aec77d68dd9f820f3bd287daf78bd61b93053f235837f75b2c9690571c223",
+      "symbol_sha256": "830db1296e044078ccda06d08bc8eee178528f6965988fd13fa27d3e273c8635",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Agents.dll",
+        "lib/net10.0/Penghou.Zhinu.Agents.xml",
+        "lib/net8.0/Penghou.Zhinu.Agents.dll",
+        "lib/net8.0/Penghou.Zhinu.Agents.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Agents.AI.Workflows",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Agents.AI.Workflows",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "System.Text.Json",
+              "version": "10.0.16",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [
+        {
+          "framework": "net8.0",
+          "added_dependency": {
+            "id": "System.Text.Json",
+            "version": "10.0.16",
+            "exclude": "Build,Analyzers"
+          }
+        }
+      ],
+      "differences": []
+    },
+    "Penghou.Zhinu.Hosting": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "df92d9ec6bb63810987d59c728da3683cdfcd2367d97f753241dcc969919e4d1",
+      "symbol_sha256": "69c1b24adfbe841644287597a9a792a89fb7b968b16c4ec8b7ad1dcc68afc367",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Hosting.dll",
+        "lib/net10.0/Penghou.Zhinu.Hosting.xml",
+        "lib/net8.0/Penghou.Zhinu.Hosting.dll",
+        "lib/net8.0/Penghou.Zhinu.Hosting.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Hosting.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Hosting.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Hosting.AspNetCore": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "600facea48c692887f98e3c614bb7ebdb5419d9e3f61edf33ca70de7300e01cb",
+      "symbol_sha256": "953336c48f255f4b3e009165792afb461658cc1deed4c396f033499e53b55753",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Hosting.AspNetCore.dll",
+        "lib/net10.0/Penghou.Zhinu.Hosting.AspNetCore.xml",
+        "lib/net8.0/Penghou.Zhinu.Hosting.AspNetCore.dll",
+        "lib/net8.0/Penghou.Zhinu.Hosting.AspNetCore.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [
+        [
+          "net10.0",
+          [
+            "Microsoft.AspNetCore.App"
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            "Microsoft.AspNetCore.App"
+          ]
+        ]
+      ],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.OpenTelemetry": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "edb5c844926553e5e065fd59164eb6fe3440cee7e3a0035eb124714c70926084",
+      "symbol_sha256": "9062ad5bcd70aa4dc21d79b984f8921c7f16215066a58d9e4344141d9a5744ed",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.OpenTelemetry.dll",
+        "lib/net10.0/Penghou.Zhinu.OpenTelemetry.xml",
+        "lib/net8.0/Penghou.Zhinu.OpenTelemetry.dll",
+        "lib/net8.0/Penghou.Zhinu.OpenTelemetry.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "OpenTelemetry.Extensions.Hosting",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "OpenTelemetry.Extensions.Hosting",
+              "version": "1.17.0",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Sqlite": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "deef8b12612f76e1811b01856b3d3b0f822071236ddce539d819363f145e60bb",
+      "symbol_sha256": "110a0391e63a1ff497936876c99fee763650d3ecb962d68283938b125ad3d58b",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Sqlite.dll",
+        "lib/net10.0/Penghou.Zhinu.Sqlite.xml",
+        "lib/net8.0/Penghou.Zhinu.Sqlite.dll",
+        "lib/net8.0/Penghou.Zhinu.Sqlite.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.12",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "version": "10.0.9",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.12",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Zhinu.Testing": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.2.0-preview.10",
+      "sha256": "5fac465a602ee99e9520298a1d344b44a17f375983d0b6a2c6cec853a948e727",
+      "symbol_sha256": "5f50ade3c3abd51d43859fe8a2bc1eb3d2e852c425c8f988ae926e25cb939166",
+      "layout": [
+        "lib/net10.0/Penghou.Zhinu.Testing.dll",
+        "lib/net10.0/Penghou.Zhinu.Testing.xml",
+        "lib/net8.0/Penghou.Zhinu.Testing.dll",
+        "lib/net8.0/Penghou.Zhinu.Testing.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Zhinu",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu.Sqlite",
+              "version": "0.2.0-preview.10",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "8a8b30b6898e37239f4fdb32da6b9c9814cbe841fc222260bc4a2e5fe178513a",
+      "symbol_sha256": "aec8a9f56301751fc7cffd7ea5667602b61ad852ee9ff68b56093a1153c00bcf",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.dll",
+        "lib/net10.0/Penghou.Fuwen.xml",
+        "lib/net8.0/Penghou.Fuwen.dll",
+        "lib/net8.0/Penghou.Fuwen.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          []
+        ],
+        [
+          "net8.0",
+          []
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Baize": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "d39126c7a7f7de5a3fe81821d2e8a8b4cbb84f94793645e18fbce7b9aefd8876",
+      "symbol_sha256": "32dd01a3c97d730d060542d6adb49091475bb35947e4fc91200644af7e767483",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Baize.dll",
+        "lib/net10.0/Penghou.Fuwen.Baize.xml",
+        "lib/net8.0/Penghou.Fuwen.Baize.dll",
+        "lib/net8.0/Penghou.Fuwen.Baize.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Baize",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Baize.Tools",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Nuwa",
+              "version": "1.0.0",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Baize",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Baize.Tools",
+              "version": "0.3.0-preview.5",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Nuwa",
+              "version": "1.0.0",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Compiler": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "d17fcfc7cf4638cb2b16c6eb6086a522ac9aaa7bf79f8279427f63b2787429c0",
+      "symbol_sha256": "9d2fcdd1eae4ec71d8f3ba26a4b1cd486f65d5833b63582b7ab42907090dcac8",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Compiler.dll",
+        "lib/net10.0/Penghou.Fuwen.Compiler.xml",
+        "lib/net8.0/Penghou.Fuwen.Compiler.dll",
+        "lib/net8.0/Penghou.Fuwen.Compiler.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    },
+    "Penghou.Fuwen.Zhinu": {
+      "source_commit": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+      "version": "0.0.0-ci.49027730726",
+      "sha256": "54f16cb3f2efdc5af0c784cefe6c8cb255fdba3f4e5ff283bd86e913a70e1345",
+      "symbol_sha256": "5edfcd26e541457e52f01d5581e671531d8a200b9528aabfa0f0869e7635db76",
+      "layout": [
+        "lib/net10.0/Penghou.Fuwen.Zhinu.dll",
+        "lib/net10.0/Penghou.Fuwen.Zhinu.xml",
+        "lib/net8.0/Penghou.Fuwen.Zhinu.dll",
+        "lib/net8.0/Penghou.Fuwen.Zhinu.xml"
+      ],
+      "dependencies": [
+        [
+          "net10.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "[0.2.0-preview.10]",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.13",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ],
+        [
+          "net8.0",
+          [
+            {
+              "id": "Microsoft.Data.Sqlite",
+              "version": "10.0.10",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Fuwen.Compiler",
+              "version": "0.0.0-ci.CANDIDATE",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "Penghou.Zhinu",
+              "version": "[0.2.0-preview.10]",
+              "exclude": "Build,Analyzers"
+            },
+            {
+              "id": "SQLitePCLRaw.bundle_e_sqlite3",
+              "version": "2.1.13",
+              "exclude": "Build,Analyzers"
+            }
+          ]
+        ]
+      ],
+      "framework_references": [],
+      "servicing_delta": [],
+      "differences": []
+    }
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "release_manifest": {
+    "schemaVersion": 1,
+    "profileId": "zhinu-release-qualification-v1",
+    "repository": "jenolaszlo-sketch/mamag",
+    "commitSha": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+    "workflowPath": ".github/workflows/ci.yml",
+    "runAttempt": 1,
+    "evidence": [
+      "build (ubuntu-latest)",
+      "build (windows-latest)"
+    ],
+    "runId": 49027730726,
+    "runUrl": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49027730726",
+    "conclusion": "success",
+    "qualifiedAtUtc": "2026-12-12T21:31:15.5665300+00:00",
+    "packageVersion": "0.2.0-preview.10",
+    "packages": [
+      {
+        "id": "Penghou.Zhinu",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "e4df3440cf5e8f9bd42def8fe7ae75ef34c343759bc603f946dae13cf2918b19",
+        "snupkg": "Penghou.Zhinu.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "6ff2d00d3bb3d812a8f382705a5d568bb07dd45bcd871c6646c0b55342746844"
+      },
+      {
+        "id": "Penghou.Zhinu.Agents",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.Agents.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "29c73ab9c5a7fbfad61b2145450552194a53c1e8e0b387ff8cc089de5f96a337",
+        "snupkg": "Penghou.Zhinu.Agents.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "80b32158e0b244913e29138f163c0686017b2b1caf4d4b2525ec38557a346c3e"
+      },
+      {
+        "id": "Penghou.Zhinu.Hosting",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.Hosting.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "8276dc2984afc238ee6cc49f98d3c86081978bcfcd6f40aa14709a9aa6012a91",
+        "snupkg": "Penghou.Zhinu.Hosting.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "f2525d50b77188a10f22a5726e73b69471d7687d7dceccfd5722b890a7031e7a"
+      },
+      {
+        "id": "Penghou.Zhinu.Hosting.AspNetCore",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.Hosting.AspNetCore.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "e3b80185d61a53d15f3b7719a48222de6cda543eebdd98b188018ae08c0d48eb",
+        "snupkg": "Penghou.Zhinu.Hosting.AspNetCore.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "59a8137be0a09a0e522cf8ad0ddc59551caa0738265a9a380d88d44c977fc7c2"
+      },
+      {
+        "id": "Penghou.Zhinu.OpenTelemetry",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.OpenTelemetry.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "e2298ac3d6d3d8be4c461c2a5e135b2bb88f88c42f2e7d7b2c459d66aafd479b",
+        "snupkg": "Penghou.Zhinu.OpenTelemetry.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "5b26d77ead237532fe8c1c70e0f7d4dca11856d72019837ec6bfe226733be0fb"
+      },
+      {
+        "id": "Penghou.Zhinu.Sqlite",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.Sqlite.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "b8fa19dfd812311bca7b23883ce46c73b5026e35ca9d942ffc0c85a707408513",
+        "snupkg": "Penghou.Zhinu.Sqlite.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "e60b747f3a07f0371b985ba321f7c39ff505a1aab1c910ec919b634b70dc6807"
+      },
+      {
+        "id": "Penghou.Zhinu.Testing",
+        "version": "0.2.0-preview.10",
+        "nupkg": "Penghou.Zhinu.Testing.0.2.0-preview.10.nupkg",
+        "nupkgSha256": "d940bd3bac27acdf252f6636abfef022f017bc5811ff56cb400a34c9100b5896",
+        "snupkg": "Penghou.Zhinu.Testing.0.2.0-preview.10.snupkg",
+        "snupkgSha256": "ace0b63d402517cc8d03b12d1529671ad30f72f9861c7aac5e98f7d879aa3087"
+      }
+    ],
+    "targetFrameworks": [
+      "net10.0",
+      "net8.0"
+    ],
+    "dependencyConstraints": {
+      "Microsoft.Extensions.Logging.Abstractions": "10.0.9",
+      "Penghou.Workflow.Abstractions": "[0.1.0-preview.2]"
+    }
+  },
+  "platforms": {
+    "ubuntu-latest": {
+      "standalone_asset_sha256": "c4ba313ecf0df0c847e341955afc72cefca7ec541fa13b6ad662c39824973aec",
+      "aggregate_asset_sha256": "c4ba313ecf0df0c847e341955afc72cefca7ec541fa13b6ad662c39824973aec",
+      "restore_project_count": 18,
+      "public_signature_status": "passed",
+      "bad_hash_rejection": {
+        "SchemaVersion": 1,
+        "Status": "passed",
+        "Control": "mutated-public-package-hash",
+        "Rejected": true,
+        "Reason": "SHA-256 mismatch",
+        "MutatedPackage": "Penghou.Zhinu",
+        "BaselineSource": "/home/runner/work/mamag/mamag/components/fuwen/docs/qualification/activity-groups/zhinu-public-baseline.json"
+      },
+      "zhinu_package_status": [
+        "passed",
+        "passed"
+      ],
+      "fuwen_consumer_status": "passed",
+      "fuwen_legacy_status": "passed_with_explicit_bridge_outcome",
+      "source_load_cells": [
+        "Penghou.Fuwen.GroupProcessProbe/net10.0",
+        "Penghou.Fuwen.GroupProcessProbe/net8.0",
+        "Penghou.Fuwen.Zhinu.Tests/net10.0",
+        "Penghou.Fuwen.Zhinu.Tests/net8.0"
+      ],
+      "consumer_load_cells": [
+        "Penghou.Fuwen.MarangConsumer.Tests/net10.0",
+        "Penghou.Fuwen.MarangConsumer.Tests/net8.0",
+        "Penghou.Fuwen.ReviewConsumer.Tests/net10.0",
+        "Penghou.Fuwen.ReviewConsumer.Tests/net8.0"
+      ],
+      "loaded_assembly_comparison": {
+        "net8.0": {
+          "source": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "2d49476eb8eb1da7e22769caaeaa34d38c2a9af2eb8378948208fce5d3923c94"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "d1687a39012b695e0c08528d19a8a1312930e9a7d3a550653fba9dac58aff954"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "isolated_consumer": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "135b71dcb5a2153323e33f7cc0b7ecef558b89832a6a1f175b33c717ad02e6d6"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "e2221c00085e602b6bb06ae2ed1ba0d5d8275685c35d9694a075d8cc8631ebb2"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "native_sqlite_sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        },
+        "net10.0": {
+          "source": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "8ff71b601048d205c8d01d49de8dafbdf3f5b8247976daacdf1d878362e7973d"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "9bfb769eeb59d8ce196da130059ebf22dfe48d76b9fa8fd79d5e7a7986cef781"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "isolated_consumer": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "bff173207a484a0d8f176442f45c1ba50d25347eddd2d93380c4656122e25cd2"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "cee6117b8a027880485d3b7fb27caee28d9d69259da951d2f5063076152f3e8f"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "native_sqlite_sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      },
+      "source_and_package_dependency_comparison": {
+        "Fuwen.Inspect": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Baize": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Baize.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Compiler": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Compiler.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.GroupProcessProbe": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        },
+        "Penghou.Fuwen": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Zhinu": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        },
+        "Penghou.Fuwen.Zhinu.Tests": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        }
+      }
+    },
+    "windows-latest": {
+      "standalone_asset_sha256": "c71d7335006e693f0dcea9eeeeb006f7391aa91b14fc69327cff0d84884ff454",
+      "aggregate_asset_sha256": "c71d7335006e693f0dcea9eeeeb006f7391aa91b14fc69327cff0d84884ff454",
+      "restore_project_count": 18,
+      "public_signature_status": "passed",
+      "bad_hash_rejection": {
+        "SchemaVersion": 1,
+        "Status": "passed",
+        "Control": "mutated-public-package-hash",
+        "Rejected": true,
+        "Reason": "SHA-256 mismatch",
+        "MutatedPackage": "Penghou.Zhinu",
+        "BaselineSource": "D:\\a\\mamag\\mamag\\components\\fuwen\\docs\\qualification\\activity-groups\\zhinu-public-baseline.json"
+      },
+      "zhinu_package_status": [
+        "passed",
+        "passed"
+      ],
+      "fuwen_consumer_status": "passed",
+      "fuwen_legacy_status": "passed_with_explicit_bridge_outcome",
+      "source_load_cells": [
+        "Penghou.Fuwen.GroupProcessProbe/net10.0",
+        "Penghou.Fuwen.GroupProcessProbe/net8.0",
+        "Penghou.Fuwen.Zhinu.Tests/net10.0",
+        "Penghou.Fuwen.Zhinu.Tests/net8.0"
+      ],
+      "consumer_load_cells": [
+        "Penghou.Fuwen.MarangConsumer.Tests/net10.0",
+        "Penghou.Fuwen.MarangConsumer.Tests/net8.0",
+        "Penghou.Fuwen.ReviewConsumer.Tests/net10.0",
+        "Penghou.Fuwen.ReviewConsumer.Tests/net8.0"
+      ],
+      "loaded_assembly_comparison": {
+        "net8.0": {
+          "source": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "2993613b7398594a345a8116de0b515a7f026b6ce58d62340045e8966a8fb507"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "3c1a4facbceb4eae9f82065ba7db90bc7a1521ac2f0bfd4e4e33953389b0e5f3"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "isolated_consumer": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "135b71dcb5a2153323e33f7cc0b7ecef558b89832a6a1f175b33c717ad02e6d6"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "e2221c00085e602b6bb06ae2ed1ba0d5d8275685c35d9694a075d8cc8631ebb2"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "native_sqlite_sha256": "b7385d722c83fb52142a00477a726723745916d22a555711ee89834c1111fb2e"
+        },
+        "net10.0": {
+          "source": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "d58070961012fcb19b462a16650b1bf7b224ac37dc56e782936c57a940a74de4"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "979c13f9b4573894ee603d5759e3791780b2696c67096025543eb6040237c19f"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "isolated_consumer": {
+            "Penghou.Zhinu": [
+              "Penghou.Zhinu, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "bff173207a484a0d8f176442f45c1ba50d25347eddd2d93380c4656122e25cd2"
+            ],
+            "Microsoft.Data.Sqlite": [
+              "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+              "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+            ],
+            "SQLitePCLRaw.core": [
+              "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+              "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+            ],
+            "Penghou.Zhinu.Sqlite": [
+              "Penghou.Zhinu.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+              "cee6117b8a027880485d3b7fb27caee28d9d69259da951d2f5063076152f3e8f"
+            ],
+            "SQLitePCLRaw.provider.e_sqlite3": [
+              "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+              "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+            ]
+          },
+          "native_sqlite_sha256": "b7385d722c83fb52142a00477a726723745916d22a555711ee89834c1111fb2e"
+        }
+      },
+      "source_and_package_dependency_comparison": {
+        "Fuwen.Inspect": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Baize": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Baize.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Compiler": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Compiler.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.GroupProcessProbe": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        },
+        "Penghou.Fuwen": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Tests": {
+          "net8.0": {
+            "source_zhinu": {}
+          },
+          "net10.0": {
+            "source_zhinu": {}
+          }
+        },
+        "Penghou.Fuwen.Zhinu": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        },
+        "Penghou.Fuwen.Zhinu.Tests": {
+          "net8.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          },
+          "net10.0": {
+            "source_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "project",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "project"
+            },
+            "published_zhinu": {
+              "Penghou.Zhinu/0.2.0-preview.10": "package",
+              "Penghou.Zhinu.Sqlite/0.2.0-preview.10": "package"
+            },
+            "external_package_versions_match": true
+          }
+        }
+      }
+    }
+  }
+}

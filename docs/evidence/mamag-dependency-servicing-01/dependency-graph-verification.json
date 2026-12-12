@@ -1,0 +1,2869 @@
+{
+  "platforms": {
+    "ubuntu-latest": {
+      "canonical_main_before": {
+        "commit": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+        "restore_exit": 1,
+        "project_graph_count": 18,
+        "findings": [
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          }
+        ]
+      },
+      "registration_before": {
+        "commit": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+        "restore_exit": 1,
+        "project_graph_count": 18,
+        "findings": [
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          }
+        ]
+      },
+      "historical_reference_projects": 18,
+      "serviced_projects": 18,
+      "standalone_equals_aggregate": true,
+      "affected_dependency_paths": {
+        "Penghou.Zhinu.Sample": {
+          "main": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Agents": {
+          "main": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Agents.Tests": {
+          "main": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Hosting.Tests": {
+          "main": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        }
+      },
+      "changes": [
+        {
+          "project": "Penghou.Zhinu.Sample",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Agents",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        }
+      ],
+      "fuwen_restore_lanes": {
+        "source-assets": [
+          {
+            "project": "Fuwen.Inspect",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Fuwen.Inspect",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          }
+        ],
+        "package-assets": [
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          }
+        ]
+      }
+    },
+    "windows-latest": {
+      "canonical_main_before": {
+        "commit": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+        "restore_exit": 1,
+        "project_graph_count": 18,
+        "findings": [
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          }
+        ]
+      },
+      "registration_before": {
+        "commit": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+        "restore_exit": 1,
+        "project_graph_count": 18,
+        "findings": [
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Hosting.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents.Tests",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Agents",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg"
+          },
+          {
+            "project": "Penghou.Zhinu.Sample",
+            "severity": "error",
+            "diagnostic": "NU1903",
+            "message": "Warning As Error: Package 'System.Text.Json' 10.0.9 has a known high severity vulnerability, https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+          }
+        ]
+      },
+      "historical_reference_projects": 18,
+      "serviced_projects": 18,
+      "standalone_equals_aggregate": true,
+      "affected_dependency_paths": {
+        "Penghou.Zhinu.Sample": {
+          "main": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Sample",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Agents": {
+          "main": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Agents.Tests": {
+          "main": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Agents.AI.Abstractions/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI.Evaluation/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.VectorData.Abstractions/10.7.0",
+              "Microsoft.Extensions.AI.Abstractions/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "Microsoft.Agents.AI.Workflows/1.17.0",
+              "Microsoft.Agents.AI/1.17.0",
+              "Microsoft.Extensions.AI/10.7.0",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Agents.Tests",
+              "Penghou.Zhinu.Agents/0.2.0-preview.10",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        },
+        "Penghou.Zhinu.Hosting.Tests": {
+          "main": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "registration": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.9"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.9"
+            ]
+          ],
+          "serviced": [
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.UserSecrets/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Configuration.Json/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.Console/10.0.9",
+              "System.Text.Json/10.0.16"
+            ],
+            [
+              "Penghou.Zhinu.Hosting.Tests",
+              "Microsoft.Extensions.Hosting/10.0.9",
+              "Microsoft.Extensions.Logging.EventSource/10.0.9",
+              "System.Text.Json/10.0.16"
+            ]
+          ]
+        }
+      },
+      "changes": [
+        {
+          "project": "Penghou.Zhinu.Sample",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Agents",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Agents.Tests",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        },
+        {
+          "project": "Penghou.Zhinu.Hosting.Tests",
+          "framework": "net8.0",
+          "main_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          },
+          "registration_to_serviced": {
+            "old": {
+              "System.IO.Pipelines/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "raEAXJHu1ERuQnLhfaMUhK19A+i/CLHH5tFWi+azKxq2O4kzgvdeNuZTzMzyT7pyM1+zE2Pqb2g/DXJsuPp/LQ=="
+              },
+              "System.Text.Encodings.Web/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "65bbI+LWcVgq1mzPtv6bJF+ZXeeIawld/puK9ixD1l3gJGM2IU4gkYbZoKLVjsXJXbrZqSRf86RlKf1TcCTY1Q=="
+              },
+              "System.Text.Json/10.0.9": {
+                "type": "package",
+                "nuget_sha512": "mD4f7hUvjXEbLAnROibQswbYguGnfzN17gtkuqAHU1a0gJsqe7LXtV+0tItJsYrCBBpPYHiHFlLtjzG2ZEt5uQ=="
+              }
+            },
+            "new": {
+              "System.IO.Pipelines/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "BLzjlRMGs7R3lNV763TRdjLn1kCJwfhXx8fguyb9h+qF5xBAH8AEDE+6q2I88szqpOK4KTyNOhwjE8yUCoS+Iw=="
+              },
+              "System.Text.Encodings.Web/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "PgJZu3Gxl8eZu89G3dNHMWe5oxMxyj4k+K+tv4pTLj4CWVaKQS0xbv4aBgm0Z5TdHf1u6Ma/IGCWkdXrWWfbEQ=="
+              },
+              "System.Text.Json/10.0.16": {
+                "type": "package",
+                "nuget_sha512": "z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg=="
+              }
+            }
+          }
+        }
+      ],
+      "fuwen_restore_lanes": {
+        "source-assets": [
+          {
+            "project": "Fuwen.Inspect",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Fuwen.Inspect",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Baize.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Compiler.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net8.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net10.0",
+            "published_zhinu": false,
+            "identical_to_admitted": true
+          }
+        ],
+        "package-assets": [
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.GroupProcessProbe",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net8.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          },
+          {
+            "project": "Penghou.Fuwen.Zhinu.Tests",
+            "framework": "net10.0",
+            "published_zhinu": true,
+            "identical_to_admitted": true
+          }
+        ]
+      }
+    }
+  },
+  "unexpected_cells": []
+}

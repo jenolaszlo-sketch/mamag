@@ -1,0 +1,128 @@
+{
+  "checked": "2026-12-12T22:16:10.7531742+01:00",
+  "local_full_registration_seal": "72fe2c396596bc26494b93ee2e4118b6392f86202b7a32bfd06a9f9d16b48ab3",
+  "remote_registration_seal": "80d007f130294987beefaa8b7e4cdff5484335d389eb0e341443ca64eeb1701c",
+  "source_reference_seal": "bb23d810de294533438b2d452fdebe4b47cf4e2f610a0bda6ed1b4e9f3b6b39c",
+  "runs": [
+    {
+      "conclusion": "success",
+      "head_sha": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+      "html_url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/46926736888",
+      "id": 46926736888,
+      "status": "completed"
+    },
+    {
+      "conclusion": "failure",
+      "head_sha": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+      "html_url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49017786188",
+      "id": 49017786188,
+      "status": "completed"
+    },
+    {
+      "conclusion": "failure",
+      "head_sha": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+      "html_url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49018014958",
+      "id": 49018014958,
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "head_sha": "7a69af741d59fdf2b8821a0927d1d950e23a6a87",
+      "html_url": "https://github.com/jenolaszlo-sketch/mamag/actions/runs/49018716153",
+      "id": 49018716153,
+      "status": "completed"
+    }
+  ],
+  "nugetDependencyGroups": {
+    "10.0.9": [
+      {
+        "framework": ".NETFramework4.6.2",
+        "dependencies": [
+          "Microsoft.Bcl.AsyncInterfaces/10.0.9",
+          "System.IO.Pipelines/10.0.9",
+          "System.Text.Encodings.Web/10.0.9",
+          "System.Buffers/4.6.1",
+          "System.Memory/4.6.3",
+          "System.Runtime.CompilerServices.Unsafe/6.1.2",
+          "System.Threading.Tasks.Extensions/4.6.3",
+          "System.ValueTuple/4.6.2"
+        ]
+      },
+      {
+        "framework": "net8.0",
+        "dependencies": [
+          "System.IO.Pipelines/10.0.9",
+          "System.Text.Encodings.Web/10.0.9"
+        ]
+      },
+      {
+        "framework": "net9.0",
+        "dependencies": [
+          "System.IO.Pipelines/10.0.9",
+          "System.Text.Encodings.Web/10.0.9"
+        ]
+      },
+      {
+        "framework": "net10.0",
+        "dependencies": []
+      },
+      {
+        "framework": ".NETStandard2.0",
+        "dependencies": [
+          "Microsoft.Bcl.AsyncInterfaces/10.0.9",
+          "System.IO.Pipelines/10.0.9",
+          "System.Text.Encodings.Web/10.0.9",
+          "System.Buffers/4.6.1",
+          "System.Memory/4.6.3",
+          "System.Runtime.CompilerServices.Unsafe/6.1.2",
+          "System.Threading.Tasks.Extensions/4.6.3"
+        ]
+      }
+    ],
+    "10.0.16": [
+      {
+        "framework": ".NETFramework4.6.2",
+        "dependencies": [
+          "Microsoft.Bcl.AsyncInterfaces/10.0.16",
+          "System.IO.Pipelines/10.0.16",
+          "System.Text.Encodings.Web/10.0.16",
+          "System.Buffers/4.6.1",
+          "System.Memory/4.6.3",
+          "System.Runtime.CompilerServices.Unsafe/6.1.2",
+          "System.Threading.Tasks.Extensions/4.6.3",
+          "System.ValueTuple/4.6.2"
+        ]
+      },
+      {
+        "framework": "net8.0",
+        "dependencies": [
+          "System.IO.Pipelines/10.0.16",
+          "System.Text.Encodings.Web/10.0.16"
+        ]
+      },
+      {
+        "framework": "net9.0",
+        "dependencies": [
+          "System.IO.Pipelines/10.0.16",
+          "System.Text.Encodings.Web/10.0.16"
+        ]
+      },
+      {
+        "framework": "net10.0",
+        "dependencies": []
+      },
+      {
+        "framework": ".NETStandard2.0",
+        "dependencies": [
+          "Microsoft.Bcl.AsyncInterfaces/10.0.16",
+          "System.IO.Pipelines/10.0.16",
+          "System.Text.Encodings.Web/10.0.16",
+          "System.Buffers/4.6.1",
+          "System.Memory/4.6.3",
+          "System.Runtime.CompilerServices.Unsafe/6.1.2",
+          "System.Threading.Tasks.Extensions/4.6.3"
+        ]
+      }
+    ]
+  }
+}

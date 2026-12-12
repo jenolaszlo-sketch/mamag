@@ -1,0 +1,45 @@
+{
+  "registry_id": "MAMAG-DEPENDENCY-SERVICING-01-WINDOWS",
+  "state": "Registered",
+  "workspace_created": false,
+  "preflights": [
+    {
+      "allowed": false,
+      "policy": "Restrict",
+      "reasons": [
+        "C: projected reserve",
+        "D: projected reserve",
+        "Physical RAM headroom",
+        "Commit headroom",
+        "One heavy or recovery workload at a time",
+        "Heavy workload 4 GiB physical admission"
+      ],
+      "observation": {
+        "time": "2026-12-12T21:21:03.0071717+00:00",
+        "c": 32130670592,
+        "d": 84621570048,
+        "physical": 3026563072,
+        "commit": 7481643008
+      }
+    },
+    {
+      "allowed": false,
+      "policy": "Restrict",
+      "reasons": [
+        "C: projected reserve",
+        "D: projected reserve",
+        "Physical RAM headroom",
+        "Commit headroom",
+        "One heavy or recovery workload at a time",
+        "Heavy workload 4 GiB physical admission"
+      ],
+      "observation": {
+        "time": "2026-12-12T21:32:59.7224060+00:00",
+        "c": 32097648640,
+        "d": 80298676224,
+        "physical": 2320478208,
+        "commit": 6652510208
+      }
+    }
+  ]
+}
