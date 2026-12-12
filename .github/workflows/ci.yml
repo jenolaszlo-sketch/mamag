@@ -4,6 +4,13 @@ on:
   push:
     branches: [main, codex/zhinu-activity-groups, codex/zg-rq-02-zhinu]
   workflow_dispatch:
+    inputs:
+      evidence-mode:
+        description: Evidence execution mode
+        required: false
+        type: choice
+        default: all
+        options: [all, runtime]
   pull_request:
     branches: [main]
 
@@ -164,7 +171,7 @@ jobs:
           if-no-files-found: ignore
 
   before-servicing-restore-evidence:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/mamag-dependency-servicing-evidence-01'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/codex/mamag-dependency-servicing-evidence-01' && inputs['evidence-mode'] != 'runtime'
     strategy:
       fail-fast: false
       matrix:
@@ -211,6 +218,7 @@ jobs:
                   throw "The independently audited before-state result differs for $advisory."
               }
           }
+          exit 0
 
       - name: Retain the audited before-state evidence
         if: ${{ !cancelled() }}

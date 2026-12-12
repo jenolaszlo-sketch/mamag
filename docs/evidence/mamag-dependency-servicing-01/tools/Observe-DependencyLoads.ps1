@@ -44,16 +44,27 @@ try {
             $root = @($assets.packageFolders.Keys | ForEach-Object { Join-Path $_ $package.path } | Where-Object { Test-Path -LiteralPath "$_/$archiveName" })
             if ($root.Count -ne 1) { throw "Expected a single fresh archive for $id in the hosted restore." }
             $archive = "$($root[0])/$archiveName"
-            $base64 = (Get-Content -Raw -LiteralPath "$archive.sha512").Trim()
-            if ($base64 -cne $package.sha512) { throw "$id content hash differs from NuGet's restore receipt." }
             $metadata = Get-Content -Raw -LiteralPath "$($root[0])/.nupkg.metadata" | ConvertFrom-Json
+            $contentHash = $metadata.contentHash
+            if ($contentHash -cne $package.sha512) { throw "$id NuGet content hash differs from the restore receipt." }
             if ($metadata.source -ne 'https://api.nuget.org/v3/index.json') { throw "$id was not restored from the approved feed." }
+            $binaryHash = (Get-FileHash -LiteralPath $archive).Hash.ToLowerInvariant()
+            $remote = [Net.Http.HttpClient]::new()
+            $remote.Timeout = [TimeSpan]::FromSeconds(30)
+            try {
+                $uri = "https://api.nuget.org/v3-flatcontainer/$($id.ToLowerInvariant())/10.0.16/$archiveName"
+                $official = $remote.GetByteArrayAsync($uri).GetAwaiter().GetResult()
+                $officialHash = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($official)).ToLowerInvariant()
+                if ($binaryHash -cne $officialHash) { throw "$id archive differs from official feed bytes." }
+            }
+            finally { $remote.Dispose() }
             $runtime = @($target[0].Value.runtime.Keys | Where-Object { [IO.Path]::GetFileName($_) -eq "$id.dll" })
             if ($runtime.Count -ne 1) { throw "Expected one runtime asset for $id in the .NET 8 graph." }
             $binary = "$($root[0])/$($runtime[0])"
             if (!(Test-Path -LiteralPath $binary)) { throw "Missing .NET 8 package library for $id." }
-            [ordered]@{ id=$id; version='10.0.16'; source=$metadata.source; archiveSha256=(Get-FileHash -LiteralPath $archive).Hash.ToLowerInvariant();
-                        nugetContentSha512=$base64; librarySha256=(Get-FileHash -LiteralPath $binary).Hash.ToLowerInvariant() }
+            [ordered]@{ id=$id; version='10.0.16'; source=$metadata.source; archiveSha256=$binaryHash;
+                        nugetContentSha512=$contentHash; officialArchiveSha256=$officialHash;
+                        librarySha256=(Get-FileHash -LiteralPath $binary).Hash.ToLowerInvariant() }
         }
         $archives | ConvertTo-Json -Depth 4 | Set-Content -LiteralPath "$profileRoot/archives.json"
 
