@@ -23,7 +23,10 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $expectedLegacyVersion = '0.1.0-preview.15'
 $neutralPackageId = 'Penghou.Workflow.Abstractions'
+# The old consumer is compiled and executed from the historical deployment closure.
+# The current package closure separately tests the stable neutral contract.
 $neutralPackageVersion = '0.1.0-preview.2'
+$candidateNeutralPackageVersion = '1.0.0'
 $corePackageId = 'Penghou.Zhinu'
 $sqlitePackageId = 'Penghou.Zhinu.Sqlite'
 $resolvedArtifacts = (Resolve-Path -LiteralPath $ArtifactsDirectory).Path
@@ -163,8 +166,8 @@ $sqliteNuspec = Assert-PackageIdentity -Path $sqliteArtifact -ExpectedId $sqlite
 $coreDependencies = @($coreNuspec.SelectNodes("/*[local-name()='package']/*[local-name()='metadata']//*[local-name()='dependency']") |
     Where-Object { $_.GetAttribute('id') -ceq $neutralPackageId })
 if ($coreDependencies.Count -eq 0 -or
-    @($coreDependencies | Where-Object { $_.GetAttribute('version') -cne "[$neutralPackageVersion]" }).Count -gt 0) {
-    throw "Candidate core nuspec must pin $neutralPackageId exactly as [$neutralPackageVersion]."
+    @($coreDependencies | Where-Object { $_.GetAttribute('version') -cne "[$candidateNeutralPackageVersion]" }).Count -gt 0) {
+    throw "Candidate core nuspec must pin $neutralPackageId exactly as [$candidateNeutralPackageVersion]."
 }
 $sqliteCoreDependencies = @($sqliteNuspec.SelectNodes("/*[local-name()='package']/*[local-name()='metadata']//*[local-name()='dependency']") |
     Where-Object { $_.GetAttribute('id') -ceq $corePackageId })
@@ -454,6 +457,7 @@ $qualification = [ordered]@{
     ExpectedCandidateSchemaVersion = $ExpectedCandidateSchemaVersion
     PackageVersion = $PackageVersion
     NeutralPackage = [ordered]@{ Id = $neutralPackageId; ExactVersion = $neutralPackageVersion }
+    CandidateNeutralPackage = [ordered]@{ Id = $neutralPackageId; ExactVersion = $candidateNeutralPackageVersion }
     CandidateArtifacts = @(
         [ordered]@{ Id = $corePackageId; File = [System.IO.Path]::GetFileName($coreArtifact) },
         [ordered]@{ Id = $sqlitePackageId; File = [System.IO.Path]::GetFileName($sqliteArtifact) }

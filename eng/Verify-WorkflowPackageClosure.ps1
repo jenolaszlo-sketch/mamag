@@ -28,7 +28,7 @@ $packageIds = @(
     'Penghou.Zhinu.Testing'
 )
 $neutralPackageId = 'Penghou.Workflow.Abstractions'
-$neutralPackageVersion = '0.1.0-preview.2'
+$neutralPackageVersion = '1.0.0'
 
 if ($PackageVersion -notmatch '^[0-9A-Za-z][0-9A-Za-z.+-]*$') {
     throw "PackageVersion '$PackageVersion' is not a supported NuGet version string."
