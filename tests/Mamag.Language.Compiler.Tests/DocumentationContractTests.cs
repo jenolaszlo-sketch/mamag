@@ -101,7 +101,7 @@ public sealed class DocumentationContractTests
     [Fact]
     public async Task Checked_in_language_corpus_compiles_formats_and_covers_documented_constructs()
     {
-        var fixtureDirectory = Path.Combine(FindRepositoryRoot(), "tests", "fixtures", "documentation");
+        var fixtureDirectory = Path.GetFullPath(Path.Combine(FindRepositoryRoot(), "..", "..", "tests", "fixtures", "documentation"));
         var fixturePaths = Directory.GetFiles(fixtureDirectory, "*.fuwen").Order(StringComparer.Ordinal).ToArray();
         fixturePaths.Select(Path.GetFileName).Should().Equal(
             "capability.fuwen", "conditional.fuwen", "declarations-and-nodes.fuwen", "enum.fuwen", "fanout.fuwen",
