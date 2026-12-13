@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="1.*" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0-pre.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+    <PackageReference Include="FluentAssertions" Version="7.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Mamag.Runtime/Mamag.Runtime.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Testing/Mamag.Runtime.Testing.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Hosting/Mamag.Runtime.Hosting.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Hosting.AspNetCore/Mamag.Runtime.Hosting.AspNetCore.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

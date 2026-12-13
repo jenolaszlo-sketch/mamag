@@ -1,0 +1,8 @@
+#nullable enable
+Mamag.Runtime.Hosting.ServiceCollectionExtensions
+Mamag.Runtime.Hosting.ZhinuHostedService
+Mamag.Runtime.Hosting.ZhinuHostedService.ZhinuHostedService(Mamag.Runtime.WorkflowEngine! engine, Mamag.Runtime.ZhinuOptions! options, System.TimeProvider! timeProvider, Microsoft.Extensions.Logging.ILogger<Mamag.Runtime.Hosting.ZhinuHostedService!>! logger) -> void
+override Mamag.Runtime.Hosting.ZhinuHostedService.StopAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+static Mamag.Runtime.Hosting.ServiceCollectionExtensions.AddMamag(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Mamag.Runtime.ZhinuOptions!>? configure = null, System.Text.Json.JsonSerializerOptions? serializerOptions = null) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Mamag.Runtime.Hosting.ServiceCollectionExtensions.AddMamagWorkflow<TWorkflow, TInput, TOutput>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, string! name, string! version) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Mamag.Runtime.Hosting.ServiceCollectionExtensions.AddMamagWorkflowsFromAssembly(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Reflection.Assembly! assembly, System.Func<System.Type!, string!>? nameSelector = null, System.Func<System.Type!, string!>? versionSelector = null) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!

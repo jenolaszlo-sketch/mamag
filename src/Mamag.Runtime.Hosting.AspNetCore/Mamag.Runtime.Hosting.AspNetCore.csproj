@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Runtime.Hosting.AspNetCore</PackageId>
+    <Title>Mamag Runtime ASP.NET Core</Title>
+    <Authors>Mamag contributors</Authors>
+    <Description>Minimal ASP.NET Core health and diagnostics endpoints for Mamag.Runtime.</Description>
+    <PackageTags>workflow;durable;health;aspnetcore;readiness</PackageTags>
+    <RepositoryUrl>https://github.com/jenolaszlo-sketch/mamag</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/jenolaszlo-sketch/mamag</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Runtime/Mamag.Runtime.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.401" PrivateAssets="all" Condition="'$(CI)' == 'true'" />
+  </ItemGroup>
+</Project>

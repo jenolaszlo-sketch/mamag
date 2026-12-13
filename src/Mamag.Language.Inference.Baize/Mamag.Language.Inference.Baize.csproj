@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Language.Inference.Baize</PackageId>
+    <Title>Mamag Language Baize Inference Adapter</Title>
+    <Description>Admission-bound structured inference adapter from Mamag Language to Penghou Baize.</Description>
+    <PackageTags>workflow;inference;baize;structured-output;mamag</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PublicApiAnalyzerEnabled>true</PublicApiAnalyzerEnabled>
+    <IsMamagLanguagePackage>true</IsMamagLanguagePackage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Penghou.Baize" Version="0.3.0-preview.5" />
+    <PackageReference Include="Penghou.Baize.Tools" Version="0.3.0-preview.5" />
+    <PackageReference Include="Penghou.Nuwa" Version="1.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Language/Mamag.Language.csproj" />
+    <ProjectReference Include="../Mamag.Language.Compiler/Mamag.Language.Compiler.csproj" />
+  </ItemGroup>
+
+</Project>

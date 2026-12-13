@@ -1,0 +1,3 @@
+#nullable enable
+Mamag.Runtime.Hosting.WorkflowEngineEndpoints
+static Mamag.Runtime.Hosting.WorkflowEngineEndpoints.MapZhinuEndpoints(this Microsoft.AspNetCore.Routing.IEndpointRouteBuilder! endpoints, string! prefix = "/zhinu") -> Microsoft.AspNetCore.Routing.IEndpointRouteBuilder!

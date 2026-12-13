@@ -14,9 +14,6 @@ defaults:
   run:
     shell: pwsh
 
-env:
-  FUWEN_QUALIFICATION_VERSION: 0.0.0-ci.${{ github.run_id }}
-
 jobs:
   build:
     strategy:
@@ -24,66 +21,33 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-
-      - name: Use runner work volume for temporary databases
-        run: |
-          $temporary = Join-Path $env:RUNNER_TEMP 'activity-groups'
-          New-Item -ItemType Directory -Path $temporary -Force | Out-Null
-          foreach ($name in @('TEMP', 'TMP', 'TMPDIR')) { "$name=$temporary" >> $env:GITHUB_ENV }
-
       - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: |
             8.0.x
             10.0.x
-
-      - name: Build, test and qualify source and packages
+      - name: Use runner volume for temporary workflow databases
         run: |
-          ./eng/Invoke-MamagQualification.ps1 -Stage Build `
-            -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'mamag') `
-            -FuwenPackageVersion $env:FUWEN_QUALIFICATION_VERSION
-
-      # The canonical producer name and seven-package release manifest are
-      # retained for the existing verifier. Workflow success also requires both
-      # consumer jobs. These are CI artifacts and this workflow cannot publish.
-      - name: Emit release qualification manifest (ubuntu producer)
-        if: matrix.os == 'ubuntu-latest'
+          $temporary = Join-Path $env:RUNNER_TEMP 'mamag-databases'
+          New-Item -ItemType Directory -Path $temporary | Out-Null
+          foreach ($name in 'TEMP', 'TMP', 'TMPDIR') { "$name=$temporary" >> $env:GITHUB_ENV }
+      - name: Restore, test, pack and verify Mamag
         run: |
-          $archives = Join-Path $env:RUNNER_TEMP 'mamag/build/zhinu-packages'
-          ./eng/New-ReleaseQualificationManifest.ps1 `
-            -ArtifactsDirectory $archives `
-            -OutputPath (Join-Path $archives 'release-qualification-manifest.json') `
-            -Repository "$env:GITHUB_REPOSITORY" `
-            -CommitSha "$env:GITHUB_SHA" `
-            -WorkflowPath '.github/workflows/ci.yml' `
-            -RunId "$env:GITHUB_RUN_ID" `
-            -RunUrl "$env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID"
-
-      - name: Upload release qualification artifact set (ubuntu producer)
-        if: matrix.os == 'ubuntu-latest'
-        uses: actions/upload-artifact@v4
-        with:
-          name: release-qualification-ubuntu-latest
-          path: |
-            ${{ runner.temp }}/mamag/build/zhinu-packages/release-qualification-manifest.json
-            ${{ runner.temp }}/mamag/build/zhinu-packages/*.nupkg
-            ${{ runner.temp }}/mamag/build/zhinu-packages/*.snupkg
-          if-no-files-found: error
-
-      - name: Upload Fuwen candidate closure
+          ./eng/Invoke-MamagQualification.ps1 -Stage Build -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'mamag')
+      - name: Retain the package closure
         uses: actions/upload-artifact@v6
         with:
-          name: mamag-fuwen-packages-${{ matrix.os }}
+          name: mamag-packages-${{ matrix.os }}
           path: |
-            ${{ runner.temp }}/mamag/build/fuwen-packages/*.nupkg
-            ${{ runner.temp }}/mamag/build/fuwen-packages/*.snupkg
+            ${{ runner.temp }}/mamag/build/packages/*.nupkg
+            ${{ runner.temp }}/mamag/build/packages/*.snupkg
           if-no-files-found: error
-
-      - name: Retain source, package and restore evidence
+      - name: Retain source and verification receipts
         if: always()
         uses: actions/upload-artifact@v6
         with:
@@ -91,27 +55,22 @@ jobs:
           path: |
             ${{ runner.temp }}/mamag/build/**/*.trx
             ${{ runner.temp }}/mamag/build/**/Sequence*.xml
-            ${{ runner.temp }}/mamag/build/*-assets.json
-            ${{ runner.temp }}/mamag/build/dotnet-info.txt
-            ${{ runner.temp }}/mamag/build/zhinu-public-baseline.json
-            ${{ runner.temp }}/mamag/build/source/source-assets/*.json
-            ${{ runner.temp }}/mamag/build/package-assets/*.json
-            ${{ runner.temp }}/mamag/build/source-assembly-proof.json
+            ${{ runner.temp }}/mamag/build/source-assets/*.json
             ${{ runner.temp }}/mamag/build/assembly-loads/*.jsonl
-            ${{ runner.temp }}/mamag/build/public-zhinu-rejection.json
-            ${{ runner.temp }}/mamag/build/zhinu-qualification/**/qualification.json
-            ${{ runner.temp }}/mamag/build/zhinu-qualification/**/logs/*.log
-            ${{ runner.temp }}/mamag/build/zhinu-packages/*.nupkg
-            ${{ runner.temp }}/mamag/build/zhinu-packages/*.snupkg
+            ${{ runner.temp }}/mamag/build/dotnet-info.txt
+            ${{ runner.temp }}/mamag/build/*.json
+            ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/qualification.json
+            ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/logs/*.log
           if-no-files-found: ignore
 
   consumer-proof:
+    needs: build
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
-    needs: build
+    timeout-minutes: 20
     permissions:
       contents: read
       actions: read
@@ -119,44 +78,27 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-
-      - name: Use runner work volume for temporary databases
-        run: |
-          $temporary = Join-Path $env:RUNNER_TEMP 'activity-groups'
-          New-Item -ItemType Directory -Path $temporary -Force | Out-Null
-          foreach ($name in @('TEMP', 'TMP', 'TMPDIR')) { "$name=$temporary" >> $env:GITHUB_ENV }
-
       - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: |
             8.0.x
             10.0.x
-
-      - name: Download exact Ubuntu Fuwen packages
-        uses: actions/download-artifact@v6
+      - uses: actions/download-artifact@v6
         with:
-          name: mamag-fuwen-packages-ubuntu-latest
-          path: ${{ runner.temp }}/mamag/fuwen-input
-
-      - name: Qualify isolated and legacy Fuwen consumers
+          name: mamag-packages-ubuntu-latest
+          path: ${{ runner.temp }}/mamag/packages
+      - name: Verify isolated package consumers
         run: |
           $results = Join-Path $env:RUNNER_TEMP 'mamag'
-          ./eng/Invoke-MamagQualification.ps1 -Stage Consumer `
-            -ResultsDirectory $results `
-            -FuwenArtifactsDirectory (Join-Path $results 'fuwen-input') `
-            -FuwenPackageVersion $env:FUWEN_QUALIFICATION_VERSION
-
-      - name: Retain consumer qualification evidence
+          ./eng/Invoke-MamagQualification.ps1 -Stage Consumer -ResultsDirectory $results `
+            -PackageArtifactsDirectory (Join-Path $results 'packages')
+      - name: Retain consumer qualification receipts
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: mamag-fuwen-consumer-${{ matrix.os }}
+          name: mamag-consumers-${{ matrix.os }}
           path: |
             ${{ runner.temp }}/mamag/consumer/**/*.trx
-            ${{ runner.temp }}/mamag/consumer/consumer-qualification.json
-            ${{ runner.temp }}/mamag/consumer/legacy-fuwen/**/qualification.json
-            ${{ runner.temp }}/mamag/consumer/legacy-fuwen/**/logs/*.log
-            ${{ runner.temp }}/mamag/consumer/zhinu-public-baseline.json
-            ${{ runner.temp }}/mamag/consumer/consumer-assembly-proof.json
+            ${{ runner.temp }}/mamag/consumer/*.json
             ${{ runner.temp }}/mamag/consumer/assembly-loads/*.jsonl
           if-no-files-found: ignore

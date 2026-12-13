@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <MamagPackageVersion Condition="'$(MamagPackageVersion)' == ''">0.1.0-preview.1</MamagPackageVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="1.1.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0-pre.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="FluentAssertions" Version="7.2.2" />
+    <PackageReference Include="Mamag.Runtime.Sqlite" Version="[$(MamagPackageVersion)]" />
+    <PackageReference Include="Mamag.Language" Version="[$(MamagPackageVersion)]" />
+    <PackageReference Include="Mamag.Language.Compiler" Version="[$(MamagPackageVersion)]" />
+    <PackageReference Include="Mamag.Language.Runtime" Version="[$(MamagPackageVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

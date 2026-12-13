@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Language.Runtime</PackageId>
+    <Title>Mamag Language Runtime Adapter</Title>
+    <Description>Admission-bound durable execution adapter for immutable Mamag plans on the durable runtime.</Description>
+    <PackageTags>workflow;durable;mamag;admission</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PublicApiAnalyzerEnabled>true</PublicApiAnalyzerEnabled>
+    <IsMamagLanguagePackage>true</IsMamagLanguagePackage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.10" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.13" />
+    <ProjectReference Include="../Mamag.Runtime/Mamag.Runtime.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Language/Mamag.Language.csproj" />
+    <ProjectReference Include="../Mamag.Language.Compiler/Mamag.Language.Compiler.csproj" />
+  </ItemGroup>
+
+
+</Project>

@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/Mamag.Runtime.Sample/Mamag.Runtime.Sample.csproj" />
+    <Project Path="samples/Mamag.Runtime.Direct/Mamag.Runtime.Direct.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Mamag.Runtime/Mamag.Runtime.csproj" />
+    <Project Path="src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+    <Project Path="src/Mamag.Runtime.Cli/Mamag.Runtime.Cli.csproj" />
+    <Project Path="src/Mamag.Runtime.Hosting/Mamag.Runtime.Hosting.csproj" />
+    <Project Path="src/Mamag.Runtime.Hosting.AspNetCore/Mamag.Runtime.Hosting.AspNetCore.csproj" />
+    <Project Path="src/Mamag.Runtime.Agents/Mamag.Runtime.Agents.csproj" />
+    <Project Path="src/Mamag.Runtime.Testing/Mamag.Runtime.Testing.csproj" />
+    <Project Path="src/Mamag.Runtime.OpenTelemetry/Mamag.Runtime.OpenTelemetry.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mamag.Runtime.Tests/Mamag.Runtime.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Sqlite.Tests/Mamag.Runtime.Sqlite.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Sqlite.ProcessProbe/Mamag.Runtime.Sqlite.ProcessProbe.csproj" />
+    <Project Path="tests/Mamag.Runtime.Agents.Tests/Mamag.Runtime.Agents.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Hosting.Tests/Mamag.Runtime.Hosting.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Hosting.AspNetCore.Tests/Mamag.Runtime.Hosting.AspNetCore.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.OpenTelemetry.Tests/Mamag.Runtime.OpenTelemetry.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Benchmarks/Mamag.Runtime.Benchmarks.csproj" />
+  </Folder>
+</Solution>

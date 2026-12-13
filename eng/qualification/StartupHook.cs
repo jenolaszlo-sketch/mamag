@@ -38,7 +38,7 @@ internal static class StartupHook
         if (assembly.IsDynamic || string.IsNullOrEmpty(assembly.Location))
             return;
         var name = assembly.GetName().Name!;
-        if (!name.StartsWith("Penghou.", StringComparison.Ordinal) &&
+        if (!name.StartsWith("Mamag.", StringComparison.Ordinal) &&
             name != "Microsoft.Data.Sqlite" &&
             !name.StartsWith("SQLitePCLRaw.", StringComparison.Ordinal))
             return;

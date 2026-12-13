@@ -1,0 +1,376 @@
+#nullable enable
+Mamag.Language.Compiler.ITrustedCatalogueDiscovery
+Mamag.Language.Compiler.ITrustedCatalogueDiscovery.TryGetDescriptor(Mamag.Language.DescriptorKind kind, string! name, string! version, out Mamag.Language.Compiler.TrustedCatalogueDescriptor? descriptor) -> bool
+Mamag.Language.Compiler.ITrustedCatalogueDiscovery.TryGetDescriptor(Mamag.Language.DescriptorReference! descriptor, out Mamag.Language.Compiler.TrustedCatalogueDescriptor? result) -> bool
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.TryGetDescriptor(Mamag.Language.DescriptorKind kind, string! name, string! version, out Mamag.Language.Compiler.TrustedCatalogueDescriptor? descriptor) -> bool
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.TryGetDescriptor(Mamag.Language.DescriptorReference! descriptor, out Mamag.Language.Compiler.TrustedCatalogueDescriptor? result) -> bool
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ConditionalBranchValueUnsupported = "FWN-CONTROL-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.FanOutBodyUnsupported = "FWN-CONTROL-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.LexUnterminatedComment = "FWN-LEX-004" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.LexInvalidUnicode = "FWN-LEX-005" -> string!
+Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenTokenKind.Identifier = 0 -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenTokenKind.String = 1 -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenTokenKind.Number = 2 -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenTokenKind.Symbol = 3 -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenTokenKind.EndOfFile = 4 -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenToken
+Mamag.Language.Compiler.FuwenToken.FuwenToken(Mamag.Language.Compiler.FuwenTokenKind Kind, string! Text, Mamag.Language.SourceSpan! Span) -> void
+Mamag.Language.Compiler.FuwenToken.Kind.get -> Mamag.Language.Compiler.FuwenTokenKind
+Mamag.Language.Compiler.FuwenToken.Text.get -> string!
+Mamag.Language.Compiler.FuwenToken.Span.get -> Mamag.Language.SourceSpan!
+Mamag.Language.Compiler.FuwenLexResult
+Mamag.Language.Compiler.FuwenLexResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.FuwenLexResult.Succeeded.get -> bool
+Mamag.Language.Compiler.FuwenLexResult.Tokens.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.FuwenToken!>!
+Mamag.Language.Compiler.FuwenLexResult.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+static Mamag.Language.Compiler.FuwenLexer.Lex(string! source, string! documentId = "source.fuwen", Mamag.Language.Compiler.CompilationBudget? budget = null) -> Mamag.Language.Compiler.FuwenLexResult!
+Mamag.Language.Compiler.FuwenFormatter
+static Mamag.Language.Compiler.FuwenFormatter.Format(string! source, Mamag.Language.Compiler.CompilationBudget? budget = null) -> string!
+Mamag.Language.Compiler.WorkflowFormatter
+static Mamag.Language.Compiler.WorkflowFormatter.Format(string! source, Mamag.Language.Compiler.CompilationBudget? budget = null) -> string!
+Mamag.Language.Compiler.FuwenSourceCompilationResult
+Mamag.Language.Compiler.FuwenSourceCompilationResult.Compilation.get -> Mamag.Language.Compiler.CompilationResult!
+Mamag.Language.Compiler.FuwenSourceCompilationResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.FuwenSourceCompilationResult.FormattedSource.get -> string!
+Mamag.Language.Compiler.FuwenSourceCompilationResult.GroupedDefinition.get -> Mamag.Language.GroupedWorkflowDefinitionDocument?
+Mamag.Language.Compiler.FuwenSourceCompilationResult.Plan.get -> Mamag.Language.WorkflowPlan?
+Mamag.Language.Compiler.FuwenSourceCompilationResult.SourceMap.get -> Mamag.Language.WorkflowSourceMap?
+Mamag.Language.Compiler.FuwenSourceCompilationResult.Succeeded.get -> bool
+Mamag.Language.Compiler.FuwenSourceCompilationResult.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+Mamag.Language.Compiler.FuwenSourceCompiler
+Mamag.Language.Compiler.FuwenSourceCompiler.FuwenSourceCompiler(Mamag.Language.Compiler.ITrustedCatalogue! catalogue, Mamag.Language.Compiler.CompilationBudget? hostBudget = null, Mamag.Language.Compiler.CapabilityGrantPolicy? capabilityPolicy = null) -> void
+Mamag.Language.Compiler.FuwenSourceCompiler.Compile(string! source, string! documentId = "source.fuwen", string! logicalName = "source.fuwen", Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> Mamag.Language.Compiler.FuwenSourceCompilationResult!
+Mamag.Language.Compiler.FuwenSourceCompiler.CompileAsync(string! source, string! documentId = "source.fuwen", string! logicalName = "source.fuwen", Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.FuwenSourceCompilationResult!>
+const Mamag.Language.Compiler.CompilationBudget.DefaultMaximumDiagnostics = 100 -> int
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueArtifactDescriptorMismatch = "FWN-RUNTIME-011" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueCanonicalJsonInvalid = "FWN-RUNTIME-004" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueDepthExceeded = "FWN-RUNTIME-009" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueEnumLiteralInvalid = "FWN-RUNTIME-012" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueKindMismatch = "FWN-RUNTIME-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueListLimitExceeded = "FWN-RUNTIME-008" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueMalformed = "FWN-RUNTIME-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueMissing = "FWN-RUNTIME-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueNodeLimitExceeded = "FWN-RUNTIME-010" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueNumberInvalid = "FWN-RUNTIME-013" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueRequiredFieldMissing = "FWN-RUNTIME-006" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueSchemaNotFound = "FWN-RUNTIME-005" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.RuntimeValueUnknownField = "FWN-RUNTIME-007" -> string!
+Mamag.Language.Compiler.CompilationBudget
+Mamag.Language.Compiler.CompilationBudget.CompilationBudget(long maxSourceBytes = 1048576, long maxTokens = 100000, long maxAstNodes = 100000, int maxNestingDepth = 128, int maxWorkflowNodes = 1000, int maxSchemas = 1000, int maxSchemaDepth = 64, int maxSchemaFields = 10000, int maxExpressions = 100000, long maxStringBytes = 1048576, int maxDiagnostics = 100, int maxCatalogueLookups = 10000, long maxCatalogueLookupMilliseconds = 5000, long maxCompilationMilliseconds = 30000) -> void
+Mamag.Language.Compiler.RuntimeValueValidationResult
+Mamag.Language.Compiler.RuntimeValueValidationResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.RuntimeValueValidationResult.Succeeded.get -> bool
+Mamag.Language.Compiler.RuntimeValueValidator
+static Mamag.Language.Compiler.CompilationBudget.Default.get -> Mamag.Language.Compiler.CompilationBudget!
+static Mamag.Language.Compiler.CompilationBudget.HostDefaults.get -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.CompilationBudget.MaxAstNodes.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxCatalogueLookupMilliseconds.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxCatalogueLookups.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxCompilationMilliseconds.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxDiagnostics.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxExpressions.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxNestingDepth.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxSchemaDepth.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxSchemaFields.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxSchemas.get -> int
+Mamag.Language.Compiler.CompilationBudget.MaxSourceBytes.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxStringBytes.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxTokens.get -> long
+Mamag.Language.Compiler.CompilationBudget.MaxWorkflowNodes.get -> int
+static Mamag.Language.Compiler.CompilationBudget.ApplyCaller(Mamag.Language.Compiler.CompilationBudget! host, Mamag.Language.Compiler.CompilationBudget! caller) -> Mamag.Language.Compiler.CompilationBudget!
+static Mamag.Language.Compiler.CompilationBudget.CreateEffective(Mamag.Language.Compiler.CompilationBudget! host, Mamag.Language.Compiler.CompilationBudget! caller) -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.CompilationBudget.IsAtMost(Mamag.Language.Compiler.CompilationBudget! ceiling) -> bool
+Mamag.Language.Compiler.CompilationBudget.Narrow(Mamag.Language.Compiler.CompilationBudget! caller) -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.AstNodes = 2 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.CatalogueLookupMilliseconds = 12 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.CatalogueLookups = 11 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.CompilationMilliseconds = 13 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.Diagnostics = 10 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.Expressions = 8 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.NestingDepth = 3 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.SchemaDepth = 6 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.SchemaFields = 7 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.Schemas = 5 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.SourceBytes = 0 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.StringBytes = 9 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.Tokens = 1 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetDimension.WorkflowNodes = 4 -> Mamag.Language.Compiler.CompilationBudgetDimension
+Mamag.Language.Compiler.CompilationBudgetEvaluation
+Mamag.Language.Compiler.CompilationBudgetEvaluation.Budget.get -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.CompilationBudgetEvaluation.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.CompilationBudgetEvaluation.ExceededDimensions.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.CompilationBudgetDimension>!
+Mamag.Language.Compiler.CompilationBudgetEvaluation.IsWithinBudget.get -> bool
+Mamag.Language.Compiler.CompilationBudgetEvaluation.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+static Mamag.Language.Compiler.CompilationBudgetEvaluator.Evaluate(Mamag.Language.Compiler.CompilationBudget! budget, Mamag.Language.Compiler.CompilationUsageSummary! usage) -> Mamag.Language.Compiler.CompilationBudgetEvaluation!
+Mamag.Language.Compiler.CompilationBudgetEvaluator
+Mamag.Language.Compiler.CompilationBudgetTracker
+Mamag.Language.Compiler.CompilationBudgetTracker.CompilationBudgetTracker(Mamag.Language.Compiler.CompilationBudget! budget) -> void
+Mamag.Language.Compiler.CompilationBudgetTracker.Evaluate() -> Mamag.Language.Compiler.CompilationBudgetEvaluation!
+Mamag.Language.Compiler.CompilationBudgetTracker.IsExceeded(Mamag.Language.Compiler.CompilationBudgetDimension dimension) -> bool
+Mamag.Language.Compiler.CompilationBudgetTracker.Snapshot() -> Mamag.Language.Compiler.CompilationUsageSummary!
+Mamag.Language.Compiler.CompilationBudgetTracker.TryConsume(Mamag.Language.Compiler.CompilationBudgetDimension dimension, long amount = 1) -> bool
+Mamag.Language.Compiler.CompilationResult
+Mamag.Language.Compiler.CompilationResult.CompilationResult(Mamag.Language.WorkflowPlan? plan, System.Collections.Generic.IEnumerable<Mamag.Language.Compiler.CompilerDiagnostic!>! diagnostics, Mamag.Language.Compiler.CompilationUsageSummary! usage, Mamag.Language.Compiler.CompilationBudget! budget) -> void
+Mamag.Language.Compiler.CompilationResult.Budget.get -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.CompilationResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.CompilationResult.Definition.get -> Mamag.Language.WorkflowDefinitionDocument?
+Mamag.Language.Compiler.CompilationResult.Plan.get -> Mamag.Language.WorkflowPlan?
+Mamag.Language.Compiler.CompilationResult.Succeeded.get -> bool
+Mamag.Language.Compiler.CompilationResult.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+Mamag.Language.Compiler.CompilationUsageSummary
+Mamag.Language.Compiler.CompilationUsageSummary.CompilationUsageSummary(long sourceBytes = 0, long tokens = 0, long astNodes = 0, int nestingDepth = 0, int workflowNodes = 0, int schemas = 0, int schemaDepth = 0, int schemaFields = 0, int expressions = 0, long stringBytes = 0, int diagnostics = 0, int catalogueLookups = 0, long catalogueLookupMilliseconds = 0, long compilationMilliseconds = 0) -> void
+Mamag.Language.Compiler.CompilationUsageSummary.AstNodes.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.CatalogueLookupMilliseconds.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.CatalogueLookups.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.CompilationMilliseconds.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.Diagnostics.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.Expressions.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.NestingDepth.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.SchemaDepth.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.SchemaFields.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.Schemas.get -> int
+Mamag.Language.Compiler.CompilationUsageSummary.SourceBytes.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.StringBytes.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.Tokens.get -> long
+Mamag.Language.Compiler.CompilationUsageSummary.WorkflowNodes.get -> int
+Mamag.Language.Compiler.CompilerDiagnostic
+Mamag.Language.Compiler.CompilerDiagnostic.CompilerDiagnostic(string! code, Mamag.Language.Compiler.DiagnosticSeverity severity, Mamag.Language.Compiler.DiagnosticPhase phase, string! message, string? path = null, Mamag.Language.SourceSpan? span = null, string? expected = null, string? actual = null) -> void
+Mamag.Language.Compiler.CompilerDiagnostic.Actual.get -> string?
+Mamag.Language.Compiler.CompilerDiagnostic.Code.get -> string!
+Mamag.Language.Compiler.CompilerDiagnostic.Expected.get -> string?
+Mamag.Language.Compiler.CompilerDiagnostic.Message.get -> string!
+Mamag.Language.Compiler.CompilerDiagnostic.Path.get -> string?
+Mamag.Language.Compiler.CompilerDiagnostic.Phase.get -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.CompilerDiagnostic.Severity.get -> Mamag.Language.Compiler.DiagnosticSeverity
+Mamag.Language.Compiler.CompilerDiagnostic.Span.get -> Mamag.Language.SourceSpan?
+Mamag.Language.Compiler.CompilerDiagnosticCodes
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.DiagnosticsTruncated = "FWN-BUDGET-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.InvalidBudget = "FWN-BUDGET-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetSourceBytesExceeded = "FWN-BUDGET-101" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetTokensExceeded = "FWN-BUDGET-102" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetAstNodesExceeded = "FWN-BUDGET-103" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetNestingDepthExceeded = "FWN-BUDGET-104" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetWorkflowNodesExceeded = "FWN-BUDGET-105" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetSchemasExceeded = "FWN-BUDGET-106" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetSchemaDepthExceeded = "FWN-BUDGET-107" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetSchemaFieldsExceeded = "FWN-BUDGET-108" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetExpressionsExceeded = "FWN-BUDGET-109" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetStringBytesExceeded = "FWN-BUDGET-110" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetCatalogueLookupsExceeded = "FWN-BUDGET-111" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetCatalogueLookupMillisecondsExceeded = "FWN-BUDGET-112" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetCompilationMillisecondsExceeded = "FWN-BUDGET-113" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BudgetDiagnosticsExceeded = "FWN-BUDGET-114" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CanonicalDefinitionTooLarge = "FWN-BUDGET-115" -> string!
+Mamag.Language.Compiler.DiagnosticBuilder
+Mamag.Language.Compiler.DiagnosticBuilder.DiagnosticBuilder(int maximumCount = 100) -> void
+Mamag.Language.Compiler.DiagnosticBuilder.Add(Mamag.Language.Compiler.CompilerDiagnostic! diagnostic) -> bool
+Mamag.Language.Compiler.DiagnosticBuilder.Count.get -> int
+Mamag.Language.Compiler.DiagnosticBuilder.DroppedCount.get -> int
+Mamag.Language.Compiler.DiagnosticBuilder.ToImmutable() -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.DiagnosticCollection
+const Mamag.Language.Compiler.DiagnosticCollection.MaximumInputDiagnostics = 100000 -> int
+Mamag.Language.Compiler.DiagnosticCollection.DiagnosticCollection(System.Collections.Generic.IEnumerable<Mamag.Language.Compiler.CompilerDiagnostic!>! diagnostics, int maximumCount = 100) -> void
+Mamag.Language.Compiler.DiagnosticCollection.Count.get -> int
+Mamag.Language.Compiler.DiagnosticCollection.DroppedCount.get -> int
+Mamag.Language.Compiler.DiagnosticCollection.IsTruncated.get -> bool
+Mamag.Language.Compiler.DiagnosticCollection.this[int index].get -> Mamag.Language.Compiler.CompilerDiagnostic!
+Mamag.Language.Compiler.DiagnosticCollection.GetEnumerator() -> System.Collections.Generic.IEnumerator<Mamag.Language.Compiler.CompilerDiagnostic!>!
+Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Admission = 6 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Binding = 3 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Budget = 7 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.General = 0 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Lexing = 1 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Parsing = 2 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Typing = 4 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticPhase.Validation = 5 -> Mamag.Language.Compiler.DiagnosticPhase
+Mamag.Language.Compiler.DiagnosticSeverity
+Mamag.Language.Compiler.DiagnosticSeverity.Error = 2 -> Mamag.Language.Compiler.DiagnosticSeverity
+Mamag.Language.Compiler.DiagnosticSeverity.Info = 0 -> Mamag.Language.Compiler.DiagnosticSeverity
+Mamag.Language.Compiler.DiagnosticSeverity.Warning = 1 -> Mamag.Language.Compiler.DiagnosticSeverity
+Mamag.Language.Compiler.DescriptorResolutionBatchResult
+Mamag.Language.Compiler.DescriptorResolutionBatchResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.DescriptorResolutionBatchResult.Results.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.DescriptorResolutionResult!>!
+Mamag.Language.Compiler.DescriptorResolutionBatchResult.Succeeded.get -> bool
+Mamag.Language.Compiler.DescriptorResolutionBatchResult.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+Mamag.Language.Compiler.DescriptorResolutionResult
+Mamag.Language.Compiler.DescriptorResolutionResult.Descriptor.get -> Mamag.Language.Compiler.TrustedCatalogueDescriptor?
+Mamag.Language.Compiler.DescriptorResolutionResult.DescriptorResolutionResult(Mamag.Language.DescriptorReference! requested, Mamag.Language.Compiler.DescriptorResolutionStatus status, Mamag.Language.Compiler.TrustedCatalogueDescriptor? descriptor = null, System.Collections.Generic.IEnumerable<Mamag.Language.Compiler.CompilerDiagnostic!>? diagnostics = null, Mamag.Language.Compiler.CompilationUsageSummary? usage = null, int maximumDiagnostics = 100) -> void
+Mamag.Language.Compiler.DescriptorResolutionResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.DescriptorResolutionResult.IsResolved.get -> bool
+Mamag.Language.Compiler.DescriptorResolutionResult.Requested.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Compiler.DescriptorResolutionResult.Resolved.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.Compiler.DescriptorResolutionResult.Status.get -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionResult.Succeeded.get -> bool
+Mamag.Language.Compiler.DescriptorResolutionResult.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!
+Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionStatus.BudgetExceeded = 4 -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionStatus.DigestMismatch = 2 -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionStatus.InvalidRequest = 3 -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionStatus.NotFound = 1 -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.DescriptorResolutionStatus.Resolved = 0 -> Mamag.Language.Compiler.DescriptorResolutionStatus
+Mamag.Language.Compiler.ITrustedCatalogue
+Mamag.Language.Compiler.ITrustedCatalogue.ResolveAsync(Mamag.Language.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.DescriptorResolutionResult!>
+Mamag.Language.Compiler.InMemoryTrustedCatalogue
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.Descriptors.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.TrustedCatalogueDescriptor!>!
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.InMemoryTrustedCatalogue(System.Collections.Generic.IEnumerable<Mamag.Language.Compiler.TrustedCatalogueDescriptor!>! descriptors) -> void
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.ResolveAsync(Mamag.Language.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.DescriptorResolutionResult!>
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.TryGet(Mamag.Language.DescriptorReference! descriptor, out Mamag.Language.Compiler.TrustedCatalogueDescriptor? result) -> bool
+Mamag.Language.Compiler.TrustedCatalogueDescriptor
+Mamag.Language.Compiler.TrustedCatalogueDescriptor.Descriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Compiler.TrustedCatalogueDescriptor.RequiredCapabilities.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.CapabilityRequirement!>!
+Mamag.Language.Compiler.TrustedCatalogueDescriptor.CallableContract.get -> Mamag.Language.Compiler.CallableContract?
+Mamag.Language.Compiler.TrustedCatalogueDescriptor.SchemaDefinition.get -> Mamag.Language.ResolvedSchemaDefinition?
+Mamag.Language.Compiler.TrustedCatalogueDescriptor.TrustedCatalogueDescriptor(Mamag.Language.DescriptorReference! descriptor, Mamag.Language.ResolvedSchemaDefinition? schemaDefinition = null, System.Collections.Generic.IEnumerable<Mamag.Language.CapabilityRequirement!>? requiredCapabilities = null, Mamag.Language.Compiler.CallableContract? callableContract = null) -> void
+Mamag.Language.Compiler.TrustedCatalogueResolver
+Mamag.Language.Compiler.TrustedCatalogueResolver.ResolveAsync(Mamag.Language.DescriptorReference! descriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.DescriptorResolutionResult!>
+Mamag.Language.Compiler.TrustedCatalogueResolver.ResolveManyAsync(System.Collections.Generic.IEnumerable<Mamag.Language.DescriptorReference!>! descriptors, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.DescriptorResolutionBatchResult!>
+Mamag.Language.Compiler.TrustedCatalogueResolver.TrustedCatalogueResolver(Mamag.Language.Compiler.ITrustedCatalogue! catalogue, Mamag.Language.Compiler.CompilationBudget? budget = null) -> void
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.SemanticValidationFailed = "FWN-VALIDATION-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BindingReferenceInvalid = "FWN-BINDING-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BindingTypeMismatch = "FWN-TYPING-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.BindingProjectionInvalid = "FWN-TYPING-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CapabilityManifestMismatch = "FWN-ADMISSION-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CapabilityNotGranted = "FWN-ADMISSION-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueSchemaPayloadMissing = "FWN-CATALOGUE-004" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueSchemaMismatch = "FWN-CATALOGUE-005" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ContextSnapshotInvalid = "FWN-BINDING-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ContextSnapshotDuplicate = "FWN-BINDING-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ContextRequirementInvalid = "FWN-CONTEXT-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ContextRequirementSourceInvalid = "FWN-CONTEXT-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.ContextRequirementTypeMismatch = "FWN-CONTEXT-003" -> string!
+Mamag.Language.Compiler.CapabilityGrantPolicy
+Mamag.Language.Compiler.CapabilityGrantPolicy.CapabilityGrantPolicy(System.Collections.Generic.IEnumerable<Mamag.Language.CapabilityRequirement!>! grantedCapabilities) -> void
+static Mamag.Language.Compiler.CapabilityGrantPolicy.AllowAll.get -> Mamag.Language.Compiler.CapabilityGrantPolicy!
+Mamag.Language.Compiler.CapabilityGrantPolicy.IsGranted(Mamag.Language.CapabilityRequirement! requirement) -> bool
+Mamag.Language.Compiler.WorkflowPlanBuilder
+Mamag.Language.Compiler.WorkflowPlanBuilder.WorkflowPlanBuilder(string! name, string! revision, Mamag.Language.FuwenType! inputType, Mamag.Language.FuwenType! outputType, string! routingPolicyRevision, string! languageVersion = "fuwen-language/v1") -> void
+Mamag.Language.Compiler.WorkflowPlanBuilder.AddCatalogueBinding(Mamag.Language.DescriptorReference! descriptor) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.AddNode(Mamag.Language.WorkflowNode! node) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.AddFanOut(Mamag.Language.FanOutNode! node) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.AddPrompt(Mamag.Language.PromptDefinition! prompt) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.AddSchema(Mamag.Language.ResolvedSchemaDefinition! schema) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.Build() -> Mamag.Language.WorkflowPlan!
+Mamag.Language.Compiler.WorkflowPlanBuilder.RequireCapability(Mamag.Language.CapabilityRequirement! capability) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowPlanBuilder.SetExecutionOrder(Mamag.Language.WorkflowExecutionOrder! order) -> Mamag.Language.Compiler.WorkflowPlanBuilder!
+Mamag.Language.Compiler.WorkflowCompiler
+Mamag.Language.Compiler.WorkflowCompiler.WorkflowCompiler(Mamag.Language.Compiler.ITrustedCatalogue! catalogue, Mamag.Language.Compiler.CompilationBudget? hostBudget = null, Mamag.Language.Compiler.CapabilityGrantPolicy? capabilityPolicy = null) -> void
+Mamag.Language.Compiler.WorkflowCompiler.Compile(Mamag.Language.WorkflowPlan! plan, Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> Mamag.Language.Compiler.CompilationResult!
+Mamag.Language.Compiler.WorkflowCompiler.CompileAsync(Mamag.Language.WorkflowPlan! plan, Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.CompilationResult!>
+Mamag.Language.Compiler.CallableParameter
+Mamag.Language.Compiler.CallableParameter.CallableParameter(string! Name, Mamag.Language.FuwenType! Type) -> void
+Mamag.Language.Compiler.CallableParameter.Name.get -> string!
+Mamag.Language.Compiler.CallableParameter.Name.init -> void
+Mamag.Language.Compiler.CallableParameter.Type.get -> Mamag.Language.FuwenType!
+Mamag.Language.Compiler.CallableParameter.Type.init -> void
+Mamag.Language.Compiler.CallableSignature
+Mamag.Language.Compiler.CallableSignature.CallableSignature(System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.CallableParameter!>! Parameters, Mamag.Language.FuwenType! OutputType) -> void
+Mamag.Language.Compiler.CallableSignature.Parameters.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.CallableParameter!>!
+Mamag.Language.Compiler.CallableSignature.Parameters.init -> void
+Mamag.Language.Compiler.CallableSignature.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.Compiler.CallableSignature.OutputType.init -> void
+Mamag.Language.Compiler.CallableContract
+Mamag.Language.Compiler.CallableContract.CallableContract(Mamag.Language.Compiler.CallableSignature! Signature, Mamag.Language.Compiler.CallableEffect Effect, Mamag.Language.Compiler.CallableIdempotency Idempotency, Mamag.Language.Compiler.CallableRetrySafety RetrySafety) -> void
+Mamag.Language.Compiler.CallableContract.Signature.get -> Mamag.Language.Compiler.CallableSignature!
+Mamag.Language.Compiler.CallableContract.Signature.init -> void
+Mamag.Language.Compiler.CallableContract.Effect.get -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableContract.Effect.init -> void
+Mamag.Language.Compiler.CallableContract.Idempotency.get -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableContract.Idempotency.init -> void
+Mamag.Language.Compiler.CallableContract.RetrySafety.get -> Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.CallableContract.RetrySafety.init -> void
+Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffect.None = 0 -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffect.Read = 1 -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffect.Write = 2 -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffect.External = 3 -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffect.Destructive = 4 -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableIdempotency.Idempotent = 0 -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableIdempotency.IdempotentWithKey = 1 -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableIdempotency.NonIdempotent = 2 -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableIdempotency.Unknown = 3 -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.CallableRetrySafety.Safe = 0 -> Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.CallableRetrySafety.Unsafe = 1 -> Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.CallableRetrySafety.HostControlled = 2 -> Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.CallableRetrySafety.Unknown = 3 -> Mamag.Language.Compiler.CallableRetrySafety
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableArgumentMissing = "FWN-SIGNATURE-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableArgumentUnknown = "FWN-SIGNATURE-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableArgumentTypeMismatch = "FWN-SIGNATURE-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableOutputTypeMismatch = "FWN-SIGNATURE-004" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableEffectRejected = "FWN-EFFECT-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CallableRetryRejected = "FWN-EFFECT-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueDescriptorDigestMismatch = "FWN-CATALOGUE-002" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueDescriptorNotFound = "FWN-CATALOGUE-001" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueResolutionInvalidResult = "FWN-CATALOGUE-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractMissing = "FWN-CATALOGUE-006" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractInvalid = "FWN-CATALOGUE-007" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.CatalogueCallableContractReferenceMissing = "FWN-CATALOGUE-008" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.AdmissionCatalogueSnapshotUnavailable = "FWN-ADMISSION-003" -> string!
+const Mamag.Language.Compiler.CompilerDiagnosticCodes.AdmissionPolicyRevisionUnavailable = "FWN-ADMISSION-004" -> string!
+Mamag.Language.Compiler.CapabilityGrantPolicy.CapabilityGrantPolicy(string! policyRevision, System.Collections.Generic.IEnumerable<Mamag.Language.CapabilityRequirement!>! grantedCapabilities) -> void
+Mamag.Language.Compiler.CapabilityGrantPolicy.GrantSetFingerprint.get -> string!
+Mamag.Language.Compiler.CapabilityGrantPolicy.PolicyRevision.get -> string?
+Mamag.Language.Compiler.ITrustedCatalogueSnapshot
+Mamag.Language.Compiler.ITrustedCatalogueSnapshot.SnapshotRevision.get -> string!
+Mamag.Language.Compiler.InMemoryTrustedCatalogue.SnapshotRevision.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.CapabilityGrantFingerprint.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.CapabilityPolicyRevision.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.CatalogueSnapshotRevision.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.EffectiveBudget.get -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.ExecutionFingerprint.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.ReceiptFingerprint.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionReceipt.ResolvedDescriptorSetFingerprint.get -> string!
+Mamag.Language.Compiler.WorkflowAdmissionResult
+Mamag.Language.Compiler.WorkflowAdmissionResult.Compilation.get -> Mamag.Language.Compiler.CompilationResult!
+Mamag.Language.Compiler.WorkflowAdmissionResult.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.WorkflowAdmissionResult.Receipt.get -> Mamag.Language.Compiler.WorkflowAdmissionReceipt?
+Mamag.Language.Compiler.WorkflowAdmissionResult.Succeeded.get -> bool
+Mamag.Language.Compiler.WorkflowAdmissionResult.TrustedToolSignatures.get -> System.Collections.Generic.IReadOnlyDictionary<Mamag.Language.DescriptorReference!, Mamag.Language.Compiler.CallableSignature!>!
+Mamag.Language.Compiler.GroupedWorkflowAdmissionResult
+Mamag.Language.Compiler.GroupedWorkflowAdmissionResult.Admission.get -> Mamag.Language.Compiler.WorkflowAdmissionResult!
+Mamag.Language.Compiler.GroupedWorkflowAdmissionResult.Definition.get -> Mamag.Language.GroupedWorkflowDefinitionDocument!
+Mamag.Language.Compiler.GroupedWorkflowAdmissionResult.Succeeded.get -> bool
+Mamag.Language.Compiler.WorkflowAdmissionService
+Mamag.Language.Compiler.WorkflowAdmissionService.AdmitAsync(Mamag.Language.WorkflowPlan! plan, Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.WorkflowAdmissionResult!>
+Mamag.Language.Compiler.WorkflowAdmissionService.AdmitGroupedAsync(Mamag.Language.GroupedWorkflowDefinitionDocument! definition, Mamag.Language.Compiler.CompilationBudget? callerBudget = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Compiler.GroupedWorkflowAdmissionResult!>
+Mamag.Language.Compiler.WorkflowAdmissionService.WorkflowAdmissionService(Mamag.Language.Compiler.WorkflowCompiler! compiler) -> void
+Mamag.Language.Compiler.CallableEffectSummary
+Mamag.Language.Compiler.CallableEffectSummary.CallableEffectSummary(Mamag.Language.DescriptorReference! descriptor, Mamag.Language.Compiler.CallableEffect effect, Mamag.Language.Compiler.CallableIdempotency idempotency, Mamag.Language.Compiler.CallableRetrySafety retrySafety, System.Collections.Generic.IEnumerable<string!>! nodePaths) -> void
+Mamag.Language.Compiler.CallableEffectSummary.Descriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Compiler.CallableEffectSummary.Effect.get -> Mamag.Language.Compiler.CallableEffect
+Mamag.Language.Compiler.CallableEffectSummary.Idempotency.get -> Mamag.Language.Compiler.CallableIdempotency
+Mamag.Language.Compiler.CallableEffectSummary.InvocationCount.get -> int
+Mamag.Language.Compiler.CallableEffectSummary.NodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.Compiler.CallableEffectSummary.RetrySafety.get -> Mamag.Language.Compiler.CallableRetrySafety
+Mamag.Language.Compiler.DiagnosticRepairGuidance
+Mamag.Language.Compiler.DiagnosticRepairGuidance.Code.get -> string!
+Mamag.Language.Compiler.DiagnosticRepairGuidance.Diagnostic.get -> Mamag.Language.Compiler.CompilerDiagnostic!
+Mamag.Language.Compiler.DiagnosticRepairGuidance.DiagnosticIndex.get -> int
+Mamag.Language.Compiler.DiagnosticRepairGuidance.Guidance.get -> string!
+Mamag.Language.Compiler.DiagnosticRepairGuidance.Path.get -> string?
+Mamag.Language.Compiler.WorkflowExplanation
+static Mamag.Language.Compiler.RuntimeValueValidator.Validate(Mamag.Language.RuntimeValue? value, Mamag.Language.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas, string! path = "value", int maximumDiagnostics = 100) -> Mamag.Language.Compiler.RuntimeValueValidationResult!
+Mamag.Language.Compiler.ModelFacingToolContractBuilder
+static Mamag.Language.Compiler.ModelFacingToolContractBuilder.Build(Mamag.Language.DescriptorReference! tool, Mamag.Language.Compiler.CallableContract! callable, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas) -> Mamag.Language.InferenceModelToolContract!
+static Mamag.Language.Compiler.ModelFacingToolContractBuilder.Build(Mamag.Language.DescriptorReference! tool, Mamag.Language.Compiler.CallableSignature! signature, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas) -> Mamag.Language.InferenceModelToolContract!
+const Mamag.Language.Compiler.ModelFacingToolContractBuilder.ValidatorIdentity = "fuwen.runtime-value-validator/v1" -> string!
+static Mamag.Language.Compiler.WorkflowExplanation.Create(Mamag.Language.Compiler.CompilationResult! compilation) -> Mamag.Language.Compiler.WorkflowExplanation!
+static Mamag.Language.Compiler.WorkflowExplanation.Create(Mamag.Language.Compiler.WorkflowAdmissionResult! admission) -> Mamag.Language.Compiler.WorkflowExplanation!
+Mamag.Language.Compiler.WorkflowExplanation.AdmissionEvaluated.get -> bool
+Mamag.Language.Compiler.WorkflowExplanation.AdmissionSucceeded.get -> bool
+Mamag.Language.Compiler.WorkflowExplanation.Compilation.get -> Mamag.Language.Compiler.CompilationResult!
+Mamag.Language.Compiler.WorkflowExplanation.CompilationSucceeded.get -> bool
+Mamag.Language.Compiler.WorkflowExplanation.CallableEffectSummaries.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.CallableEffectSummary!>!
+Mamag.Language.Compiler.WorkflowExplanation.RepairGuidance.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Compiler.DiagnosticRepairGuidance!>!
+Mamag.Language.Compiler.WorkflowExplanation.Diagnostics.get -> Mamag.Language.Compiler.DiagnosticCollection!
+Mamag.Language.Compiler.WorkflowExplanation.EffectiveBudget.get -> Mamag.Language.Compiler.CompilationBudget!
+Mamag.Language.Compiler.WorkflowExplanation.ExecutionFingerprint.get -> string?
+Mamag.Language.Compiler.WorkflowExplanation.Plan.get -> Mamag.Language.WorkflowPlan?
+Mamag.Language.Compiler.WorkflowExplanation.RequiredCapabilities.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.CapabilityRequirement!>!
+Mamag.Language.Compiler.WorkflowExplanation.ResolvedDescriptorPins.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.Compiler.WorkflowExplanation.Usage.get -> Mamag.Language.Compiler.CompilationUsageSummary!

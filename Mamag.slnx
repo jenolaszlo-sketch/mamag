@@ -1,42 +1,42 @@
 <Solution>
   <Folder Name="/Zhinu/samples/">
-    <Project Path="samples/Penghou.Zhinu.Sample/Penghou.Zhinu.Sample.csproj" />
-    <Project Path="samples/Penghou.Zhinu.Direct/Penghou.Zhinu.Direct.csproj" />
+    <Project Path="samples/Mamag.Runtime.Sample/Mamag.Runtime.Sample.csproj" />
+    <Project Path="samples/Mamag.Runtime.Direct/Mamag.Runtime.Direct.csproj" />
   </Folder>
   <Folder Name="/Zhinu/src/">
-    <Project Path="src/Penghou.Zhinu/Penghou.Zhinu.csproj" />
-    <Project Path="src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj" />
-    <Project Path="src/Penghou.Zhinu.Cli/Penghou.Zhinu.Cli.csproj" />
-    <Project Path="src/Penghou.Zhinu.Hosting/Penghou.Zhinu.Hosting.csproj" />
-    <Project Path="src/Penghou.Zhinu.Hosting.AspNetCore/Penghou.Zhinu.Hosting.AspNetCore.csproj" />
-    <Project Path="src/Penghou.Zhinu.Agents/Penghou.Zhinu.Agents.csproj" />
-    <Project Path="src/Penghou.Zhinu.Testing/Penghou.Zhinu.Testing.csproj" />
-    <Project Path="src/Penghou.Zhinu.OpenTelemetry/Penghou.Zhinu.OpenTelemetry.csproj" />
+    <Project Path="src/Mamag.Runtime/Mamag.Runtime.csproj" />
+    <Project Path="src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+    <Project Path="src/Mamag.Runtime.Cli/Mamag.Runtime.Cli.csproj" />
+    <Project Path="src/Mamag.Runtime.Hosting/Mamag.Runtime.Hosting.csproj" />
+    <Project Path="src/Mamag.Runtime.Hosting.AspNetCore/Mamag.Runtime.Hosting.AspNetCore.csproj" />
+    <Project Path="src/Mamag.Runtime.Agents/Mamag.Runtime.Agents.csproj" />
+    <Project Path="src/Mamag.Runtime.Testing/Mamag.Runtime.Testing.csproj" />
+    <Project Path="src/Mamag.Runtime.OpenTelemetry/Mamag.Runtime.OpenTelemetry.csproj" />
   </Folder>
   <Folder Name="/Zhinu/tests/">
-    <Project Path="tests/Penghou.Zhinu.Tests/Penghou.Zhinu.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Sqlite.Tests/Penghou.Zhinu.Sqlite.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Sqlite.ProcessProbe/Penghou.Zhinu.Sqlite.ProcessProbe.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Agents.Tests/Penghou.Zhinu.Agents.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Hosting.Tests/Penghou.Zhinu.Hosting.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Hosting.AspNetCore.Tests/Penghou.Zhinu.Hosting.AspNetCore.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.OpenTelemetry.Tests/Penghou.Zhinu.OpenTelemetry.Tests.csproj" />
-    <Project Path="tests/Penghou.Zhinu.Benchmarks/Penghou.Zhinu.Benchmarks.csproj" />
+    <Project Path="tests/Mamag.Runtime.Tests/Mamag.Runtime.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Sqlite.Tests/Mamag.Runtime.Sqlite.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Sqlite.ProcessProbe/Mamag.Runtime.Sqlite.ProcessProbe.csproj" />
+    <Project Path="tests/Mamag.Runtime.Agents.Tests/Mamag.Runtime.Agents.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Hosting.Tests/Mamag.Runtime.Hosting.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Hosting.AspNetCore.Tests/Mamag.Runtime.Hosting.AspNetCore.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.OpenTelemetry.Tests/Mamag.Runtime.OpenTelemetry.Tests.csproj" />
+    <Project Path="tests/Mamag.Runtime.Benchmarks/Mamag.Runtime.Benchmarks.csproj" />
   </Folder>
   <Folder Name="/Fuwen/src/">
-    <Project Path="components/fuwen/src/Penghou.Fuwen/Penghou.Fuwen.csproj" />
-    <Project Path="components/fuwen/src/Penghou.Fuwen.Compiler/Penghou.Fuwen.Compiler.csproj" />
-    <Project Path="components/fuwen/src/Penghou.Fuwen.Zhinu/Penghou.Fuwen.Zhinu.csproj" />
-    <Project Path="components/fuwen/src/Penghou.Fuwen.Baize/Penghou.Fuwen.Baize.csproj" />
+    <Project Path="src/Mamag.Language/Mamag.Language.csproj" />
+    <Project Path="src/Mamag.Language.Compiler/Mamag.Language.Compiler.csproj" />
+    <Project Path="src/Mamag.Language.Runtime/Mamag.Language.Runtime.csproj" />
+    <Project Path="src/Mamag.Language.Inference.Baize/Mamag.Language.Inference.Baize.csproj" />
   </Folder>
   <Folder Name="/Fuwen/samples/">
-    <Project Path="components/fuwen/samples/Fuwen.Inspect/Fuwen.Inspect.csproj" />
+    <Project Path="samples/Mamag.Language.Inspect/Mamag.Language.Inspect.csproj" />
   </Folder>
   <Folder Name="/Fuwen/tests/">
-    <Project Path="components/fuwen/tests/Penghou.Fuwen.GroupProcessProbe/Penghou.Fuwen.GroupProcessProbe.csproj" />
-    <Project Path="components/fuwen/tests/Penghou.Fuwen.Tests/Penghou.Fuwen.Tests.csproj" />
-    <Project Path="components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/Penghou.Fuwen.Compiler.Tests.csproj" />
-    <Project Path="components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/Penghou.Fuwen.Zhinu.Tests.csproj" />
-    <Project Path="components/fuwen/tests/Penghou.Fuwen.Baize.Tests/Penghou.Fuwen.Baize.Tests.csproj" />
+    <Project Path="tests/Mamag.Language.GroupProcessProbe/Mamag.Language.GroupProcessProbe.csproj" />
+    <Project Path="tests/Mamag.Language.Tests/Mamag.Language.Tests.csproj" />
+    <Project Path="tests/Mamag.Language.Compiler.Tests/Mamag.Language.Compiler.Tests.csproj" />
+    <Project Path="tests/Mamag.Language.Runtime.Tests/Mamag.Language.Runtime.Tests.csproj" />
+    <Project Path="tests/Mamag.Language.Inference.Baize.Tests/Mamag.Language.Inference.Baize.Tests.csproj" />
   </Folder>
 </Solution>

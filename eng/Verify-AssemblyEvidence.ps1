@@ -11,9 +11,9 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
 $projects = if ($Mode -eq 'Source') {
-    'Penghou.Fuwen.Zhinu.Tests', 'Penghou.Fuwen.GroupProcessProbe'
+    'Mamag.Language.Runtime.Tests', 'Mamag.Language.GroupProcessProbe'
 } else {
-    'Penghou.Fuwen.MarangConsumer.Tests', 'Penghou.Fuwen.ReviewConsumer.Tests'
+    'Mamag.Language.MarangConsumer.Tests', 'Mamag.Language.ReviewConsumer.Tests'
 }
 
 function Read-ArchiveHash([string] $Path, [string] $Entry) {
@@ -31,7 +31,7 @@ function Read-ArchiveHash([string] $Path, [string] $Entry) {
 $archives = @{}
 foreach ($directory in $PackageDirectories) {
     foreach ($file in Get-ChildItem -LiteralPath $directory -Filter '*.nupkg' -File) {
-        if ($file.Name -notmatch '^(Penghou\.(?:Zhinu|Fuwen)(?:\.[A-Za-z]+)*)\.\d') {
+        if ($file.Name -notmatch '^(Mamag\.(?:Runtime|Language)(?:\.[A-Za-z]+)*)\.\d') {
             throw "Unexpected archive $($file.Name)"
         }
         $id = $Matches[1]
@@ -39,7 +39,7 @@ foreach ($directory in $PackageDirectories) {
         $archives[$id] = $file.FullName
     }
 }
-if ($Mode -eq 'Consumer' -and $archives.Count -ne 11) { throw 'Expected both exact package closures' }
+if ($Mode -eq 'Consumer' -and $archives.Count -ne 11) { throw 'Expected the complete Mamag package family' }
 
 $cells = @{}
 $checked = @()
@@ -49,11 +49,11 @@ foreach ($file in Get-ChildItem -LiteralPath $EvidenceDirectory -Filter '*.jsonl
     if (!$project) { continue }
     if ($project.Count -ne 1) { throw "Mixed test suites in $($file.Name)" }
     $framework = $events[0].framework
-    $relative = "components/fuwen/tests/$($project[0])/bin/Release/$framework"
+    $relative = "tests/$($project[0])/bin/Release/$framework"
     $bin = Join-Path $root $relative
     foreach ($entry in $events) {
         if ($entry.kind -ne 'managed') { continue }
-        $isZhinu = $entry.name -in 'Penghou.Zhinu', 'Penghou.Zhinu.Sqlite'
+        $isZhinu = $entry.name -in 'Mamag.Runtime', 'Mamag.Runtime.Sqlite'
         if (!$isZhinu -and !($Mode -eq 'Consumer' -and $archives.ContainsKey($entry.name))) { continue }
         $expectPath = Join-Path $bin "$($entry.name).dll"
         if ($entry.path -ne $expectPath.Replace('/', [IO.Path]::DirectorySeparatorChar)) {
@@ -67,7 +67,7 @@ foreach ($file in Get-ChildItem -LiteralPath $EvidenceDirectory -Filter '*.jsonl
         if ($entry.sha256 -ine $expectedHash) { throw "Loaded $($entry.name) differs from its $Mode provenance." }
     }
 
-    $required = @('Penghou.Zhinu', 'Penghou.Zhinu.Sqlite', 'Microsoft.Data.Sqlite', 'SQLitePCLRaw.core', 'SQLitePCLRaw.provider.e_sqlite3')
+    $required = @('Mamag.Runtime', 'Mamag.Runtime.Sqlite', 'Microsoft.Data.Sqlite', 'SQLitePCLRaw.core', 'SQLitePCLRaw.provider.e_sqlite3')
     $key = "$($project[0])/$framework"
     if (@($required | Where-Object { $_ -notin $events.name }).Count -eq 0) {
         $cells[$key] = $true

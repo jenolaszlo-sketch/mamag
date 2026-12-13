@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Runtime.OpenTelemetry</PackageId>
+    <Title>Mamag Runtime OpenTelemetry</Title>
+    <Authors>Mamag contributors</Authors>
+    <Description>OpenTelemetry registration helpers for Mamag.Runtime.</Description>
+    <PackageTags>workflow;durable;opentelemetry;tracing;metrics</PackageTags>
+    <RepositoryUrl>https://github.com/jenolaszlo-sketch/mamag</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/jenolaszlo-sketch/mamag</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Runtime/Mamag.Runtime.csproj" />
+    <ProjectReference Include="../Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.401" PrivateAssets="all" Condition="'$(CI)' == 'true'" />
+    <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.17.0" />
+  </ItemGroup>
+</Project>

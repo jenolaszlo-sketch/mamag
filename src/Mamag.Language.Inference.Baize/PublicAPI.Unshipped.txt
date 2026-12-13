@@ -1,0 +1,115 @@
+#nullable enable
+Mamag.Language.Inference.Baize.BaizeInferenceRoute
+Mamag.Language.Inference.Baize.BaizeInferenceRoute.BaizeInferenceRoute(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference! promptTemplate, Mamag.Language.IInferenceExecutor! executor) -> void
+Mamag.Language.Inference.Baize.BaizeInferenceRoute.Executor.get -> Mamag.Language.IInferenceExecutor!
+Mamag.Language.Inference.Baize.BaizeInferenceRoute.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeInferenceRoute.PromptTemplate.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeOneTurnMapper
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor.BaizeRoutedInferenceExecutor(System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeInferenceRoute!>! routes) -> void
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor.FeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor.ExecuteAsync(Mamag.Language.InferenceExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceExecutionResult!>
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor.Preflight(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.ExecutionFailure?
+Mamag.Language.Inference.Baize.BaizeRoutedInferenceExecutor.PreflightDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.BaizeEndpointBinding(string! endpointId, string! provider, string! model, Penghou.Baize.ILlmClient! client, Mamag.Language.Inference.Baize.BaizeTokenPricing? pricing = null) -> void
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.Pricing.get -> Mamag.Language.Inference.Baize.BaizeTokenPricing?
+Mamag.Language.Inference.Baize.BaizeGenerationBinding
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.ArtifactDescriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.BaizeGenerationBinding(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference! promptTemplate, Mamag.Language.DescriptorReference! artifactDescriptor, Mamag.Language.Inference.Baize.BaizeGenerationModality modality, string! endpointId, string! provider, string! model, Penghou.Baize.Generation.IGenerationClient! client, System.Func<Mamag.Language.InferenceExecutionRequest!, Penghou.Baize.Generation.GenerationRequest!>! requestFactory, Mamag.Language.Inference.Baize.IBaizeGeneratedAssetPublisher! publisher, Mamag.Language.Inference.Baize.BaizeGenerationPolicy? policy = null, System.Func<Penghou.Baize.Generation.GenerationResult!, Mamag.Language.InferenceCostEvidence?>? costResolver = null) -> void
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.CostResolver.get -> System.Func<Penghou.Baize.Generation.GenerationResult!, Mamag.Language.InferenceCostEvidence?>?
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.EndpointId.get -> string!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Client.get -> Penghou.Baize.Generation.IGenerationClient!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Modality.get -> Mamag.Language.Inference.Baize.BaizeGenerationModality
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Model.get -> string!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Policy.get -> Mamag.Language.Inference.Baize.BaizeGenerationPolicy!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.PromptTemplate.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Provider.get -> string!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.Publisher.get -> Mamag.Language.Inference.Baize.IBaizeGeneratedAssetPublisher!
+Mamag.Language.Inference.Baize.BaizeGenerationBinding.RequestFactory.get -> System.Func<Mamag.Language.InferenceExecutionRequest!, Penghou.Baize.Generation.GenerationRequest!>!
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor.BaizeGenerationInferenceExecutor(System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeGenerationBinding!>! bindings, Mamag.Language.Inference.Baize.IBaizeInferenceProvenanceSink? provenanceSink = null) -> void
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor.ExecuteAsync(Mamag.Language.InferenceExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceExecutionResult!>
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor.FeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor.Preflight(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.ExecutionFailure?
+Mamag.Language.Inference.Baize.BaizeGenerationInferenceExecutor.PreflightDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.Inference.Baize.BaizeGenerationModality
+Mamag.Language.Inference.Baize.BaizeGenerationModality.Audio = 2 -> Mamag.Language.Inference.Baize.BaizeGenerationModality
+Mamag.Language.Inference.Baize.BaizeGenerationModality.Image = 0 -> Mamag.Language.Inference.Baize.BaizeGenerationModality
+Mamag.Language.Inference.Baize.BaizeGenerationModality.Video = 1 -> Mamag.Language.Inference.Baize.BaizeGenerationModality
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy
+const Mamag.Language.Inference.Baize.BaizeGenerationPolicy.MaximumGeneratedAssets = 256 -> int
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.BaizeGenerationPolicy(int maximumAssets = 1, string? policyRevision = null, string? routingPolicyRevision = null, System.Func<Mamag.Language.InferenceExecutionRequest!, string?>? rejection = null, System.TimeSpan? timeout = null, System.TimeSpan? pollingInterval = null) -> void
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.MaximumAssets.get -> int
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.PolicyRevision.get -> string?
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.PollingInterval.get -> System.TimeSpan
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.Rejection.get -> System.Func<Mamag.Language.InferenceExecutionRequest!, string?>?
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.RoutingPolicyRevision.get -> string?
+Mamag.Language.Inference.Baize.BaizeGenerationPolicy.Timeout.get -> System.TimeSpan
+Mamag.Language.Inference.Baize.BaizeInferenceOutputMode
+Mamag.Language.Inference.Baize.BaizeInferenceOutputMode.StructuredContent = 0 -> Mamag.Language.Inference.Baize.BaizeInferenceOutputMode
+Mamag.Language.Inference.Baize.BaizeInferenceOutputMode.ToolCall = 1 -> Mamag.Language.Inference.Baize.BaizeInferenceOutputMode
+Mamag.Language.Inference.Baize.BaizeEndpointBinding
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.Client.get -> Penghou.Baize.ILlmClient!
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.EndpointId.get -> string!
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.Model.get -> string!
+Mamag.Language.Inference.Baize.BaizeEndpointBinding.Provider.get -> string!
+Mamag.Language.Inference.Baize.BaizeTokenPricing
+Mamag.Language.Inference.Baize.BaizeTokenPricing.BaizeTokenPricing(string! currencyCode, long promptMicrounitsPerMillionTokens, long completionMicrounitsPerMillionTokens, string? pricingRevision = null) -> void
+Mamag.Language.Inference.Baize.BaizeTokenPricing.CompletionMicrounitsPerMillionTokens.get -> long
+Mamag.Language.Inference.Baize.BaizeTokenPricing.CurrencyCode.get -> string!
+Mamag.Language.Inference.Baize.BaizeTokenPricing.PromptMicrounitsPerMillionTokens.get -> long
+Mamag.Language.Inference.Baize.BaizeTokenPricing.PricingRevision.get -> string?
+Mamag.Language.Inference.Baize.BaizeToolBinding
+Mamag.Language.Inference.Baize.BaizeToolBinding.BaizeToolBinding(Mamag.Language.DescriptorReference! descriptor, Penghou.Baize.LlmTool! tool) -> void
+Mamag.Language.Inference.Baize.BaizeToolBinding.Descriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeToolBinding.Tool.get -> Penghou.Baize.LlmTool!
+Mamag.Language.Inference.Baize.BaizeInferencePolicy
+const Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumAllowedAttempts = 8 -> int
+const Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumAllowedResponseUtf8Bytes = 4194304 -> int
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.BaizeInferencePolicy(int maximumAttempts = 1, int? maximumTokens = null, bool retryRepresentationFailures = false, string? policyRevision = null, string? routingPolicyRevision = null, System.Func<Mamag.Language.InferenceExecutionRequest!, string?>? rejection = null, long? maximumCostMicrounits = null, int maximumResponseUtf8Bytes = 4194304) -> void
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumAttempts.get -> int
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumCostMicrounits.get -> long?
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumResponseUtf8Bytes.get -> int
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.MaximumTokens.get -> int?
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.PolicyRevision.get -> string?
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.Rejection.get -> System.Func<Mamag.Language.InferenceExecutionRequest!, string?>?
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.RetryRepresentationFailures.get -> bool
+Mamag.Language.Inference.Baize.BaizeInferencePolicy.RoutingPolicyRevision.get -> string?
+Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy
+const Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy.MaximumAllowedContextUtf8Bytes = 4194304 -> int
+Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy.BaizeContextDeliveryPolicy(string! policyRevision, int maximumContextUtf8Bytes = 16384) -> void
+Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy.MaximumContextUtf8Bytes.get -> int
+Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy.PolicyRevision.get -> string!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.BaizeInferenceBinding(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeEndpointBinding!>! endpoints, string! userPromptTemplate = "{arguments}", string? systemPrompt = null, Mamag.Language.Inference.Baize.BaizeInferenceOutputMode outputMode = Mamag.Language.Inference.Baize.BaizeInferenceOutputMode.StructuredContent, string? expectedToolName = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeToolBinding!>? tools = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>? schemas = null, Mamag.Language.Inference.Baize.BaizeInferencePolicy? policy = null, Mamag.Language.PromptDefinition? prompt = null, Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy? contextDeliveryPolicy = null) -> void
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.ContextDeliveryPolicy.get -> Mamag.Language.Inference.Baize.BaizeContextDeliveryPolicy?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Endpoints.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeEndpointBinding!>!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.ExpectedToolName.get -> string?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.OutputMode.get -> Mamag.Language.Inference.Baize.BaizeInferenceOutputMode
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Policy.get -> Mamag.Language.Inference.Baize.BaizeInferencePolicy!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.PromptTemplate.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Prompt.get -> Mamag.Language.PromptDefinition?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.PromptDigest.get -> string?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Schemas.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.SystemPrompt.get -> string?
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.Tools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeToolBinding!>!
+Mamag.Language.Inference.Baize.BaizeInferenceBinding.UserPromptTemplate.get -> string!
+Mamag.Language.Inference.Baize.IBaizeGeneratedAssetPublisher
+Mamag.Language.Inference.Baize.IBaizeGeneratedAssetPublisher.PublishAsync(Mamag.Language.InferenceExecutionRequest! request, System.Collections.Generic.IReadOnlyList<Penghou.Baize.Generation.GeneratedAsset!>! assets, Mamag.Language.DescriptorReference! artifactDescriptor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>!>
+Mamag.Language.Inference.Baize.IBaizeInferenceProvenanceSink
+Mamag.Language.Inference.Baize.IBaizeInferenceProvenanceSink.RecordAsync(Mamag.Language.InferenceExecutionEvidence! evidence, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor.BaizeInferenceExecutor(System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeInferenceBinding!>! bindings, Penghou.Nuwa.IJsonRepairPipeline? repairPipeline = null, Mamag.Language.Inference.Baize.IBaizeInferenceProvenanceSink? provenanceSink = null) -> void
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor.ExecuteAsync(Mamag.Language.InferenceExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceExecutionResult!>
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor.FeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor.Preflight(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.ExecutionFailure?
+Mamag.Language.Inference.Baize.BaizeInferenceExecutor.PreflightDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.Inference.Baize.BaizeInferenceTurnExecutor
+Mamag.Language.Inference.Baize.BaizeInferenceTurnExecutor.BaizeInferenceTurnExecutor(Mamag.Language.Inference.Baize.BaizeInferenceBinding! binding) -> void
+Mamag.Language.Inference.Baize.BaizeInferenceTurnExecutor.ExecuteTurnAsync(Mamag.Language.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnResult!>
+Mamag.Language.Inference.Baize.BaizeInferenceTurnExecutor.PreflightTurnDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.Inference.Baize.BaizeInferenceTurnExecutor.TurnFeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+static Mamag.Language.Inference.Baize.BaizeOneTurnMapper.MapToolCalls(System.Collections.Generic.IReadOnlyList<Penghou.Baize.LlmToolCall!>? toolCalls, System.Collections.Generic.IReadOnlyList<Mamag.Language.Inference.Baize.BaizeToolBinding!>! declaredTools, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>! visibleRequirements, int maximumArgumentBytes) -> (System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>? Proposals, Mamag.Language.ExecutionFailure? Failure)
+static Mamag.Language.Inference.Baize.BaizeOneTurnMapper.MapUsage(Penghou.Baize.LlmUsage? usage) -> Mamag.Language.InferenceTurnUsage!

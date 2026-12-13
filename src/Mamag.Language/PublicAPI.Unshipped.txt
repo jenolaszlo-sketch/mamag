@@ -1,0 +1,1374 @@
+#nullable enable
+abstract Mamag.Language.InferenceTurnResult.IsToolCall.get -> bool
+const Mamag.Language.InferenceConversationMessage.MaximumTextUtf8Bytes = 65536 -> int
+const Mamag.Language.InferenceConversationMessage.MaximumToolCallIdUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceFeatureManifest.MaximumBindings = 256 -> int
+const Mamag.Language.InferenceFeatureManifest.MaximumVersions = 32 -> int
+const Mamag.Language.InferenceFinalCandidateResult.MaximumCandidateUtf8Bytes = 262144 -> int
+const Mamag.Language.InferenceLimitSet.MaximumDimensions = 16 -> int
+const Mamag.Language.InferenceProtocolEvidence.CurrentSemantics = "fuwen-inference-protocol/v1" -> string!
+const Mamag.Language.InferenceProtocolEvidence.MaximumFailureCodeUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumInteractionIdUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumOperationIdUtf8Bytes = 512 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumOperations = 256 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumProtectedPayloads = 64 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumSemanticsUtf8Bytes = 128 -> int
+const Mamag.Language.InferenceProtocolEvidence.MaximumToolOutcomes = 256 -> int
+const Mamag.Language.InferenceReadToolRequest.MaximumOperationKeyUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceReadToolRequest.MaximumScopeUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceToolCallProposal.MaximumArgumentsUtf8Bytes = 65536 -> int
+const Mamag.Language.InferenceToolCallProposal.MaximumCallIdUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceTurnRequest.MaximumInteractionIdUtf8Bytes = 256 -> int
+const Mamag.Language.InferenceTurnRequest.MaximumMessages = 64 -> int
+const Mamag.Language.InferenceTurnRequest.MaximumProposals = 16 -> int
+const Mamag.Language.ProtectedPayloadReference.MaximumIdentityUtf8Bytes = 256 -> int
+const Mamag.Language.ProtectedPayloadReference.MaximumPayloadIdUtf8Bytes = 512 -> int
+const Mamag.Language.WorkflowGroupManifest.ContractVersion = "fuwen-group-manifest/v1" -> string!
+override Mamag.Language.InferenceFinalCandidateResult.IsToolCall.get -> bool
+override Mamag.Language.InferenceToolCallTurnResult.IsToolCall.get -> bool
+Mamag.Language.DeterministicFakeReadToolExecutor
+Mamag.Language.DeterministicFakeReadToolExecutor.DeterministicFakeReadToolExecutor() -> void
+Mamag.Language.DeterministicFakeReadToolExecutor.ExecuteAsync(Mamag.Language.InferenceReadToolRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceReadToolResult!>
+Mamag.Language.DeterministicFakeReadToolExecutor.ObservedRequests.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceReadToolRequest!>!
+Mamag.Language.DeterministicFakeReadToolExecutor.Register(Mamag.Language.DescriptorReference! tool, System.Func<Mamag.Language.InferenceReadToolRequest!, Mamag.Language.InferenceReadToolResult!>! handler) -> Mamag.Language.DeterministicFakeReadToolExecutor!
+Mamag.Language.DeterministicFakeReadToolExecutor.RegisterSuccess(Mamag.Language.DescriptorReference! tool, Mamag.Language.RuntimeValue! output) -> Mamag.Language.DeterministicFakeReadToolExecutor!
+Mamag.Language.DeterministicFakeTurnExecutor
+Mamag.Language.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(System.Collections.Generic.IEnumerable<Mamag.Language.InferenceTurnResult!>! script) -> void
+Mamag.Language.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(System.Func<Mamag.Language.InferenceTurnRequest!, Mamag.Language.InferenceTurnResult!>! responder) -> void
+Mamag.Language.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(bool supportsHardCompletionTokenLimit, System.Collections.Generic.IEnumerable<Mamag.Language.InferenceTurnResult!>! script) -> void
+Mamag.Language.DeterministicFakeTurnExecutor.DeterministicFakeTurnExecutor(bool supportsHardCompletionTokenLimit, System.Func<Mamag.Language.InferenceTurnRequest!, Mamag.Language.InferenceTurnResult!>! responder) -> void
+Mamag.Language.DeterministicFakeTurnExecutor.ExecuteTurnAsync(Mamag.Language.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnResult!>
+Mamag.Language.DeterministicFakeTurnExecutor.ObservedRequests.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceTurnRequest!>!
+Mamag.Language.DeterministicFakeTurnExecutor.PreflightTurnDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.DeterministicFakeTurnExecutor.TurnFeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.DirectoryWorkflowDefinitionStore
+Mamag.Language.DirectoryWorkflowDefinitionStore.DirectoryWorkflowDefinitionStore(string! directory) -> void
+Mamag.Language.DirectoryWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionDocument?>
+Mamag.Language.DirectoryWorkflowDefinitionStore.ReadGroupedAsync(string! fingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.GroupedWorkflowDefinitionDocument?>
+Mamag.Language.DirectoryWorkflowDefinitionStore.StoreAsync(Mamag.Language.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionWriteDisposition>
+Mamag.Language.DirectoryWorkflowDefinitionStore.StoreGroupedAsync(Mamag.Language.GroupedWorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionWriteDisposition>
+Mamag.Language.ExecutionFailureCode.AmbiguousOperation = 27 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.BudgetUnknown = 26 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.CostLimitExceeded = 24 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ModelCallLimitExceeded = 21 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.PayloadLimitExceeded = 25 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.PerCallLimitExceeded = 28 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.TokenLimitExceeded = 23 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ToolCallLimitExceeded = 22 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.TurnLimitExceeded = 20 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.Unknown = 29 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.GroupedWorkflowDefinitionDocument
+Mamag.Language.GroupedWorkflowDefinitionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Mamag.Language.GroupedWorkflowDefinitionDocument.Definition.get -> Mamag.Language.WorkflowDefinitionDocument!
+Mamag.Language.GroupedWorkflowDefinitionDocument.Fingerprint.get -> string!
+Mamag.Language.GroupedWorkflowDefinitionDocument.Groups.get -> Mamag.Language.WorkflowGroupManifest!
+Mamag.Language.IGroupedWorkflowDefinitionStore
+Mamag.Language.IGroupedWorkflowDefinitionStore.ReadGroupedAsync(string! fingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.GroupedWorkflowDefinitionDocument?>
+Mamag.Language.IGroupedWorkflowDefinitionStore.StoreGroupedAsync(Mamag.Language.GroupedWorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionWriteDisposition>
+Mamag.Language.IInferenceEvidenceSink
+Mamag.Language.IInferenceEvidenceSink.RecordAsync(Mamag.Language.InferenceProtocolEvidence! evidence, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.IInferenceReadToolExecutor
+Mamag.Language.IInferenceReadToolExecutor.ExecuteAsync(Mamag.Language.InferenceReadToolRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceReadToolResult!>
+Mamag.Language.IInferenceTurnExecutor
+Mamag.Language.IInferenceTurnExecutor.ExecuteTurnAsync(Mamag.Language.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnResult!>
+Mamag.Language.IInferenceTurnExecutorManifest
+Mamag.Language.IInferenceTurnExecutorManifest.PreflightTurnDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.IInferenceTurnExecutorManifest.TurnFeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.InferenceConversationMessage
+Mamag.Language.InferenceConversationMessage.InferenceConversationMessage(Mamag.Language.InferenceTurnRole role, string! text, string? toolCallId = null, Mamag.Language.DescriptorReference? tool = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>? toolCalls = null) -> void
+Mamag.Language.InferenceConversationMessage.Role.get -> Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceConversationMessage.Text.get -> string!
+Mamag.Language.InferenceConversationMessage.Tool.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.InferenceConversationMessage.ToolCallId.get -> string?
+Mamag.Language.InferenceConversationMessage.ToolCalls.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>?
+Mamag.Language.InferenceConversationMessage.ToolName.get -> string?
+Mamag.Language.InferenceExecutionRequirement.InferenceExecutionRequirement(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools, bool hasContextInputs, Mamag.Language.InferenceModality? modality, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>? toolRequirements = null, Mamag.Language.InferenceLimitSet? limits = null, Mamag.Language.InferenceRecoveryQuality minimumRecoveryQuality = Mamag.Language.InferenceRecoveryQuality.Unsupported, int? maximumContextPayloadUtf8Bytes = null, bool requiresExactUsageEvidence = false, bool requiresExactPricingEvidence = false, bool requiresStructuredOutput = false) -> void
+Mamag.Language.InferenceExecutionRequirement.InferenceExecutionRequirement(bool requiresHardCompletionTokenLimit, Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools, bool hasContextInputs, Mamag.Language.InferenceModality? modality, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>? toolRequirements = null, Mamag.Language.InferenceLimitSet? limits = null, Mamag.Language.InferenceRecoveryQuality minimumRecoveryQuality = Mamag.Language.InferenceRecoveryQuality.Unsupported, int? maximumContextPayloadUtf8Bytes = null, bool requiresExactUsageEvidence = false, bool requiresExactPricingEvidence = false, bool requiresStructuredOutput = false) -> void
+Mamag.Language.InferenceExecutionRequirement.Limits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.InferenceExecutionRequirement.MaximumContextPayloadUtf8Bytes.get -> int?
+Mamag.Language.InferenceExecutionRequirement.MinimumRecoveryQuality.get -> Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceExecutionRequirement.Modality.get -> Mamag.Language.InferenceModality?
+Mamag.Language.InferenceExecutionRequirement.PromptForm.get -> Mamag.Language.InferencePromptForm
+Mamag.Language.InferenceExecutionRequirement.RequiresExactPricingEvidence.get -> bool
+Mamag.Language.InferenceExecutionRequirement.RequiresExactUsageEvidence.get -> bool
+Mamag.Language.InferenceExecutionRequirement.RequiresStructuredOutput.get -> bool
+Mamag.Language.InferenceExecutionRequirement.RequiresHardCompletionTokenLimit.get -> bool
+Mamag.Language.InferenceExecutionRequirement.ToolRequirements.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>!
+Mamag.Language.InferenceFeatureManifest
+Mamag.Language.InferenceFeatureManifest.InferenceFeatureManifest(System.Collections.Generic.IReadOnlyList<Mamag.Language.InferencePromptForm>! supportedPromptForms, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceModality>! supportedModalities, bool supportsContextDelivery, int? maximumContextPayloadUtf8Bytes, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolEffect>! supportedToolEffects, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceLimit!>! supportedLimits, Mamag.Language.InferenceRecoveryQuality recoveryQuality, Mamag.Language.InferenceUsageQuality usageQuality, Mamag.Language.InferencePricingQuality pricingQuality, bool supportsStructuredOutput = true, bool supportsSyntheticStructuredOutput = false, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? profiles = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? promptTemplates = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools = null, System.Collections.Generic.IReadOnlyList<string!>? workflowPromptDigests = null) -> void
+Mamag.Language.InferenceFeatureManifest.InferenceFeatureManifest(bool supportsHardCompletionTokenLimit, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferencePromptForm>! supportedPromptForms, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceModality>! supportedModalities, bool supportsContextDelivery, int? maximumContextPayloadUtf8Bytes, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolEffect>! supportedToolEffects, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceLimit!>! supportedLimits, Mamag.Language.InferenceRecoveryQuality recoveryQuality, Mamag.Language.InferenceUsageQuality usageQuality, Mamag.Language.InferencePricingQuality pricingQuality, bool supportsStructuredOutput = true, bool supportsSyntheticStructuredOutput = false, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? profiles = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? promptTemplates = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools = null, System.Collections.Generic.IReadOnlyList<string!>? workflowPromptDigests = null) -> void
+Mamag.Language.InferenceFeatureManifest.MaximumContextPayloadUtf8Bytes.get -> int?
+Mamag.Language.InferenceFeatureManifest.Preflight(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+Mamag.Language.InferenceFeatureManifest.PricingQuality.get -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferenceFeatureManifest.Profiles.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.InferenceFeatureManifest.PromptTemplates.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.InferenceFeatureManifest.RecoveryQuality.get -> Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceFeatureManifest.SupportedLimits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.InferenceFeatureManifest.SupportedModalities.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceModality>!
+Mamag.Language.InferenceFeatureManifest.SupportedPromptForms.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferencePromptForm>!
+Mamag.Language.InferenceFeatureManifest.SupportedToolEffects.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolEffect>!
+Mamag.Language.InferenceFeatureManifest.SupportsContextDelivery.get -> bool
+Mamag.Language.InferenceFeatureManifest.SupportsHardCompletionTokenLimit.get -> bool
+Mamag.Language.InferenceFeatureManifest.SupportsStructuredOutput.get -> bool
+Mamag.Language.InferenceFeatureManifest.SupportsSyntheticStructuredOutput.get -> bool
+Mamag.Language.InferenceFeatureManifest.Tools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.InferenceFeatureManifest.UsageQuality.get -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceFeatureManifest.WorkflowPromptDigests.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.InferenceFinalCandidateResult
+Mamag.Language.InferenceFinalCandidateResult.CandidateJson.get -> string!
+Mamag.Language.InferenceFinalCandidateResult.InferenceFinalCandidateResult(string! candidateJson, Mamag.Language.InferenceTurnUsage? usage = null) -> void
+Mamag.Language.InferenceLimit
+Mamag.Language.InferenceLimit.Dimension.get -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimit.InferenceLimit(Mamag.Language.InferenceLimitDimension dimension, long maximum) -> void
+Mamag.Language.InferenceLimit.Maximum.get -> long
+Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.CompletionTokens = 4 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.CostMicrounits = 7 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.DurationMilliseconds = 6 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.ModelCalls = 1 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.PromptTokens = 3 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.RetainedConversationBytes = 10 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.RetainedEvidenceBytes = 11 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.ToolArgumentBytes = 8 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.ToolCalls = 2 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.ToolResultBytes = 9 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.TotalTokens = 5 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitDimension.Turns = 0 -> Mamag.Language.InferenceLimitDimension
+Mamag.Language.InferenceLimitSet
+Mamag.Language.InferenceLimitSet.GetMaximum(Mamag.Language.InferenceLimitDimension dimension) -> long?
+Mamag.Language.InferenceLimitSet.InferenceLimitSet(System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceLimit!>? limits = null) -> void
+Mamag.Language.InferenceLimitSet.Limits.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceLimit!>!
+Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationDisposition.Ambiguous = 3 -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationDisposition.Failed = 1 -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationDisposition.Reused = 2 -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationDisposition.Succeeded = 0 -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationEvidence
+Mamag.Language.InferenceOperationEvidence.CompletionTokens.get -> int?
+Mamag.Language.InferenceOperationEvidence.Cost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceOperationEvidence.Disposition.get -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceOperationEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceOperationEvidence.FailureCode.get -> string?
+Mamag.Language.InferenceOperationEvidence.InferenceOperationEvidence(int ordinal, Mamag.Language.InferenceOperationKind kind, string! operationId, Mamag.Language.InferenceOperationDisposition disposition, bool mayHaveCommittedEffect = false, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Mamag.Language.InferenceCostEvidence? cost = null, Mamag.Language.InferenceUsageQuality usageQuality = Mamag.Language.InferenceUsageQuality.Unknown, Mamag.Language.InferencePricingQuality pricingQuality = Mamag.Language.InferencePricingQuality.Unknown, long? durationMilliseconds = null, string? failureCode = null) -> void
+Mamag.Language.InferenceOperationEvidence.Kind.get -> Mamag.Language.InferenceOperationKind
+Mamag.Language.InferenceOperationEvidence.MayHaveCommittedEffect.get -> bool
+Mamag.Language.InferenceOperationEvidence.OperationId.get -> string!
+Mamag.Language.InferenceOperationEvidence.Ordinal.get -> int
+Mamag.Language.InferenceOperationEvidence.PricingQuality.get -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferenceOperationEvidence.PromptTokens.get -> int?
+Mamag.Language.InferenceOperationEvidence.TotalTokens.get -> int?
+Mamag.Language.InferenceOperationEvidence.UsageQuality.get -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceOperationKind
+Mamag.Language.InferenceOperationKind.ModelTurn = 0 -> Mamag.Language.InferenceOperationKind
+Mamag.Language.InferenceOperationKind.ToolCall = 1 -> Mamag.Language.InferenceOperationKind
+Mamag.Language.InferenceOperationKind.Validation = 2 -> Mamag.Language.InferenceOperationKind
+Mamag.Language.InferencePreflight
+Mamag.Language.InferencePreflightDiagnostic
+Mamag.Language.InferencePreflightDiagnostic.Code.get -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnostic.InferencePreflightDiagnostic(Mamag.Language.InferencePreflightDiagnosticCode code, string! message, bool isError = true, string? subject = null) -> void
+Mamag.Language.InferencePreflightDiagnostic.IsError.get -> bool
+Mamag.Language.InferencePreflightDiagnostic.Message.get -> string!
+Mamag.Language.InferencePreflightDiagnostic.Subject.get -> string?
+Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.ContextDeliveryUnavailable = 3 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.ContextPayloadTooLarge = 4 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.LimitExceedsHostMaximum = 10 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.MissingProfileBinding = 5 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.MissingPromptTemplateBinding = 6 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.MissingWorkflowPromptBinding = 14 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.MissingToolBinding = 7 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.PricingEvidenceUnavailable = 13 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.RecoveryUnsupported = 11 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.StructuredOutputUnavailable = 2 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.UnsupportedLimit = 9 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.UnsupportedModality = 1 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.UnsupportedPromptForm = 0 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.UnsupportedToolEffect = 8 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.UsageEvidenceUnavailable = 12 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightDiagnosticCode.HardCompletionTokenLimitUnavailable = 15 -> Mamag.Language.InferencePreflightDiagnosticCode
+Mamag.Language.InferencePreflightReport
+Mamag.Language.InferencePreflightReport.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferencePreflightDiagnostic!>!
+Mamag.Language.InferencePreflightReport.EffectiveLimits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.InferencePreflightReport.Failure.get -> Mamag.Language.ExecutionFailure?
+Mamag.Language.InferencePreflightReport.IsExecutable.get -> bool
+Mamag.Language.InferencePreflightReport.Manifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.InferencePreflightReport.MatchedFeatures.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.InferencePreflightReport.MissingBindings.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.InferencePreflightReport.Requirement.get -> Mamag.Language.InferenceExecutionRequirement!
+Mamag.Language.InferencePreflightReportRenderer
+Mamag.Language.InferencePricingQuality
+Mamag.Language.InferencePricingQuality.Estimated = 1 -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferencePricingQuality.Exact = 2 -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferencePricingQuality.Unknown = 0 -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferencePromptForm
+Mamag.Language.InferencePromptForm.RegisteredTemplate = 0 -> Mamag.Language.InferencePromptForm
+Mamag.Language.InferencePromptForm.WorkflowOwned = 1 -> Mamag.Language.InferencePromptForm
+Mamag.Language.InferenceProtocolEvidence
+Mamag.Language.InferenceProtocolEvidence.CommitmentUncertainty.get -> bool
+Mamag.Language.InferenceProtocolEvidence.CompletionTokens.get -> int?
+Mamag.Language.InferenceProtocolEvidence.Cost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceProtocolEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceProtocolEvidence.EffectiveLimits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.InferenceProtocolEvidence.Failure.get -> Mamag.Language.ExecutionFailure?
+Mamag.Language.InferenceProtocolEvidence.InferenceProtocolEvidence(string! interactionId, Mamag.Language.InferenceLimitSet! effectiveLimits, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceOperationEvidence!>! operations, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolOutcomeEvidence!>! toolOutcomes, int validationAttempts = 0, Mamag.Language.InferenceRecoveryDisposition recoveryDisposition = Mamag.Language.InferenceRecoveryDisposition.Fresh, bool commitmentUncertainty = false, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Mamag.Language.InferenceUsageQuality usageQuality = Mamag.Language.InferenceUsageQuality.Unknown, Mamag.Language.InferenceCostEvidence? cost = null, Mamag.Language.InferencePricingQuality pricingQuality = Mamag.Language.InferencePricingQuality.Unknown, long? durationMilliseconds = null, Mamag.Language.ExecutionFailure? failure = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.ProtectedPayloadReference!>? protectedPayloads = null, string! semantics = "fuwen-inference-protocol/v1", bool operationsTruncated = false, bool toolOutcomesTruncated = false) -> void
+Mamag.Language.InferenceProtocolEvidence.InteractionId.get -> string!
+Mamag.Language.InferenceProtocolEvidence.Operations.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceOperationEvidence!>!
+Mamag.Language.InferenceProtocolEvidence.OperationsTruncated.get -> bool
+Mamag.Language.InferenceProtocolEvidence.PricingQuality.get -> Mamag.Language.InferencePricingQuality
+Mamag.Language.InferenceProtocolEvidence.PromptTokens.get -> int?
+Mamag.Language.InferenceProtocolEvidence.ProtectedPayloads.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ProtectedPayloadReference!>!
+Mamag.Language.InferenceProtocolEvidence.RecoveryDisposition.get -> Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceProtocolEvidence.Semantics.get -> string!
+Mamag.Language.InferenceProtocolEvidence.ToolOutcomes.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolOutcomeEvidence!>!
+Mamag.Language.InferenceProtocolEvidence.ToolOutcomesTruncated.get -> bool
+Mamag.Language.InferenceProtocolEvidence.TotalTokens.get -> int?
+Mamag.Language.InferenceProtocolEvidence.UsageQuality.get -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceProtocolEvidence.ValidationAttempts.get -> int
+Mamag.Language.InferenceProtocolEvidenceRenderer
+Mamag.Language.InferenceReadToolEvidence
+Mamag.Language.InferenceReadToolEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceReadToolEvidence.InferenceReadToolEvidence(Mamag.Language.DescriptorReference! tool, string! operationKey, int? resultUtf8Bytes = null, long? durationMilliseconds = null) -> void
+Mamag.Language.InferenceReadToolEvidence.OperationKey.get -> string!
+Mamag.Language.InferenceReadToolEvidence.ResultUtf8Bytes.get -> int?
+Mamag.Language.InferenceReadToolEvidence.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceReadToolRequest
+Mamag.Language.InferenceReadToolRequest.Arguments.get -> Mamag.Language.RuntimeValue!
+Mamag.Language.InferenceReadToolRequest.InferenceReadToolRequest(Mamag.Language.DescriptorReference! tool, Mamag.Language.RuntimeValue! arguments, string! scope, string! operationKey, Mamag.Language.InferenceReadToolRetrySafety retrySafety = Mamag.Language.InferenceReadToolRetrySafety.Safe, int? maximumResultUtf8Bytes = null) -> void
+Mamag.Language.InferenceReadToolRequest.MaximumResultUtf8Bytes.get -> int?
+Mamag.Language.InferenceReadToolRequest.OperationKey.get -> string!
+Mamag.Language.InferenceReadToolRequest.RetrySafety.get -> Mamag.Language.InferenceReadToolRetrySafety
+Mamag.Language.InferenceReadToolRequest.Scope.get -> string!
+Mamag.Language.InferenceReadToolRequest.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceReadToolResult
+Mamag.Language.InferenceReadToolResult.Evidence.get -> Mamag.Language.InferenceReadToolEvidence?
+Mamag.Language.InferenceReadToolResult.Failure.get -> Mamag.Language.ExecutionFailure?
+Mamag.Language.InferenceReadToolResult.IsSuccess.get -> bool
+Mamag.Language.InferenceReadToolResult.Output.get -> Mamag.Language.RuntimeValue?
+Mamag.Language.InferenceReadToolRetrySafety
+Mamag.Language.InferenceReadToolRetrySafety.Safe = 0 -> Mamag.Language.InferenceReadToolRetrySafety
+Mamag.Language.InferenceReadToolRetrySafety.Unsafe = 1 -> Mamag.Language.InferenceReadToolRetrySafety
+Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceRecoveryDisposition.Ambiguous = 3 -> Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceRecoveryDisposition.Fresh = 0 -> Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceRecoveryDisposition.Reconciled = 2 -> Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceRecoveryDisposition.Replayed = 1 -> Mamag.Language.InferenceRecoveryDisposition
+Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceRecoveryQuality.Reconcilable = 2 -> Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceRecoveryQuality.Resumable = 1 -> Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceRecoveryQuality.Unsupported = 0 -> Mamag.Language.InferenceRecoveryQuality
+Mamag.Language.InferenceToolCallProposal
+Mamag.Language.InferenceToolCallProposal.ArgumentsJson.get -> string!
+Mamag.Language.InferenceToolCallProposal.CallId.get -> string!
+Mamag.Language.InferenceToolCallProposal.InferenceToolCallProposal(string! callId, Mamag.Language.DescriptorReference! tool, string! argumentsJson) -> void
+Mamag.Language.InferenceToolCallProposal.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceToolCallTurnResult
+Mamag.Language.InferenceToolCallTurnResult.InferenceToolCallTurnResult(System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>! proposals, Mamag.Language.InferenceTurnUsage? usage = null, string? assistantText = null) -> void
+Mamag.Language.InferenceToolCallTurnResult.AssistantText.get -> string?
+Mamag.Language.InferenceToolCallTurnResult.Proposals.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>!
+Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolEffect.Destructive = 3 -> Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolEffect.ExternalWrite = 2 -> Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolEffect.IdempotentWrite = 1 -> Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolEffect.ReadOnly = 0 -> Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolOutcomeEvidence
+Mamag.Language.InferenceToolOutcomeEvidence.Disposition.get -> Mamag.Language.InferenceOperationDisposition
+Mamag.Language.InferenceToolOutcomeEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceToolOutcomeEvidence.FailureCode.get -> string?
+Mamag.Language.InferenceToolOutcomeEvidence.InferenceToolOutcomeEvidence(Mamag.Language.DescriptorReference! tool, string! operationKey, Mamag.Language.InferenceOperationDisposition disposition, bool mayHaveCommittedEffect = false, Mamag.Language.ContentDigest? resultDigest = null, int? resultUtf8Bytes = null, Mamag.Language.InferenceReadToolRetrySafety retrySafety = Mamag.Language.InferenceReadToolRetrySafety.Safe, long? durationMilliseconds = null, string? failureCode = null) -> void
+Mamag.Language.InferenceToolOutcomeEvidence.MayHaveCommittedEffect.get -> bool
+Mamag.Language.InferenceToolOutcomeEvidence.OperationKey.get -> string!
+Mamag.Language.InferenceToolOutcomeEvidence.ResultDigest.get -> Mamag.Language.ContentDigest?
+Mamag.Language.InferenceToolOutcomeEvidence.ResultUtf8Bytes.get -> int?
+Mamag.Language.InferenceToolOutcomeEvidence.RetrySafety.get -> Mamag.Language.InferenceReadToolRetrySafety
+Mamag.Language.InferenceToolOutcomeEvidence.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceToolRequirement
+Mamag.Language.InferenceToolRequirement.Descriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceToolRequirement.Effect.get -> Mamag.Language.InferenceToolEffect
+Mamag.Language.InferenceToolRequirement.InferenceToolRequirement(Mamag.Language.DescriptorReference! descriptor, Mamag.Language.InferenceToolEffect effect = Mamag.Language.InferenceToolEffect.ReadOnly, Mamag.Language.InferenceModelToolContract? modelContract = null) -> void
+Mamag.Language.InferenceToolRequirement.ModelContract.get -> Mamag.Language.InferenceModelToolContract?
+Mamag.Language.InferenceModelToolContract
+Mamag.Language.InferenceModelToolContract.ContractDigest.get -> string!
+Mamag.Language.InferenceModelToolContract.DescriptorDigest.get -> string!
+Mamag.Language.InferenceModelToolContract.InferenceModelToolContract(string! providerName, string! parametersSchemaJson, string! resultSchemaJson, string! descriptorDigest, string! validatorIdentity, string! contractDigest) -> void
+Mamag.Language.InferenceModelToolContract.ParametersSchemaJson.get -> string!
+Mamag.Language.InferenceModelToolContract.ProviderName.get -> string!
+Mamag.Language.InferenceModelToolContract.ResultSchemaJson.get -> string!
+Mamag.Language.InferenceModelToolContract.ValidatorIdentity.get -> string!
+Mamag.Language.InferenceTurnRequest
+Mamag.Language.InferenceTurnRequest.Conversation.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceConversationMessage!>!
+Mamag.Language.InferenceTurnRequest.InferenceTurnRequest(string! interactionId, int turnOrdinal, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceConversationMessage!>! conversation, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>! visibleTools, Mamag.Language.InferenceLimitSet? remainingLimits = null, int? maximumNewToolCalls = null, int? maxCompletionTokens = null, int? timeoutSeconds = null) -> void
+Mamag.Language.InferenceTurnRequest.InteractionId.get -> string!
+Mamag.Language.InferenceTurnRequest.MaxCompletionTokens.get -> int?
+Mamag.Language.InferenceTurnRequest.MaximumNewToolCalls.get -> int?
+Mamag.Language.InferenceTurnRequest.RemainingLimits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.InferenceTurnRequest.TimeoutSeconds.get -> int?
+Mamag.Language.InferenceTurnRequest.TurnOrdinal.get -> int
+Mamag.Language.InferenceTurnRequest.VisibleTools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>!
+Mamag.Language.InferenceTurnResult
+Mamag.Language.InferenceTurnResult.Usage.get -> Mamag.Language.InferenceTurnUsage?
+Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceTurnRole.Assistant = 2 -> Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceTurnRole.System = 0 -> Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceTurnRole.Tool = 3 -> Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceTurnRole.User = 1 -> Mamag.Language.InferenceTurnRole
+Mamag.Language.InferenceTurnToolConformance
+Mamag.Language.InferenceTurnUsage
+Mamag.Language.InferenceTurnUsage.CompletionTokens.get -> int?
+Mamag.Language.InferenceTurnUsage.Cost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceTurnUsage.InferenceTurnUsage(int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, Mamag.Language.InferenceCostEvidence? cost = null) -> void
+Mamag.Language.InferenceTurnUsage.PromptTokens.get -> int?
+Mamag.Language.InferenceTurnUsage.TotalTokens.get -> int?
+Mamag.Language.InferenceTurnValidation
+Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceUsageQuality.Estimated = 1 -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceUsageQuality.Exact = 2 -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.InferenceUsageQuality.Unknown = 0 -> Mamag.Language.InferenceUsageQuality
+Mamag.Language.ProtectedPayloadReference
+Mamag.Language.ProtectedPayloadReference.ByteLength.get -> long?
+Mamag.Language.ProtectedPayloadReference.Descriptor.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.ProtectedPayloadReference.Digest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.ProtectedPayloadReference.PayloadId.get -> string!
+Mamag.Language.ProtectedPayloadReference.ProtectedPayloadReference(string! provider, string! payloadId, Mamag.Language.ContentDigest! digest, Mamag.Language.DescriptorReference? descriptor = null, long? byteLength = null, string? retentionPolicyRevision = null, string? storageIdentity = null) -> void
+Mamag.Language.ProtectedPayloadReference.Provider.get -> string!
+Mamag.Language.ProtectedPayloadReference.RetentionPolicyRevision.get -> string?
+Mamag.Language.ProtectedPayloadReference.StorageIdentity.get -> string?
+Mamag.Language.RuntimeValueJson
+Mamag.Language.WorkflowGroupDefinition
+Mamag.Language.WorkflowGroupDefinition.ChildOrdinal.get -> int
+Mamag.Language.WorkflowGroupDefinition.ChildOrdinal.init -> void
+Mamag.Language.WorkflowGroupDefinition.DisplayName.get -> string!
+Mamag.Language.WorkflowGroupDefinition.DisplayName.init -> void
+Mamag.Language.WorkflowGroupDefinition.GroupKey.get -> string!
+Mamag.Language.WorkflowGroupDefinition.GroupKey.init -> void
+Mamag.Language.WorkflowGroupDefinition.Kind.get -> Mamag.Language.WorkflowGroupKind
+Mamag.Language.WorkflowGroupDefinition.Kind.init -> void
+Mamag.Language.WorkflowGroupDefinition.ParentGroupKey.get -> string?
+Mamag.Language.WorkflowGroupDefinition.ParentGroupKey.init -> void
+Mamag.Language.WorkflowGroupDefinition.Provenance.get -> Mamag.Language.WorkflowMacroProvenance?
+Mamag.Language.WorkflowGroupDefinition.Provenance.init -> void
+Mamag.Language.WorkflowGroupDefinition.WorkflowGroupDefinition(string! GroupKey, string? ParentGroupKey, Mamag.Language.WorkflowGroupKind Kind, string! DisplayName, int ChildOrdinal, Mamag.Language.WorkflowMacroProvenance? Provenance = null) -> void
+Mamag.Language.WorkflowGroupKind
+Mamag.Language.WorkflowGroupKind.Logical = 0 -> Mamag.Language.WorkflowGroupKind
+Mamag.Language.WorkflowGroupKind.Macro = 1 -> Mamag.Language.WorkflowGroupKind
+Mamag.Language.WorkflowGroupManifest
+Mamag.Language.WorkflowGroupManifest.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Mamag.Language.WorkflowGroupManifest.Fingerprint.get -> string!
+Mamag.Language.WorkflowGroupManifest.Groups.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowGroupDefinition!>!
+Mamag.Language.WorkflowGroupManifest.Members.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowGroupMember!>!
+Mamag.Language.WorkflowGroupMember
+Mamag.Language.WorkflowGroupMember.GroupKey.get -> string!
+Mamag.Language.WorkflowGroupMember.GroupKey.init -> void
+Mamag.Language.WorkflowGroupMember.NodePath.get -> string!
+Mamag.Language.WorkflowGroupMember.NodePath.init -> void
+Mamag.Language.WorkflowGroupMember.WorkflowGroupMember(string! NodePath, string! GroupKey) -> void
+Mamag.Language.WorkflowMacroProvenance
+Mamag.Language.WorkflowMacroProvenance.DefinitionFingerprint.get -> string!
+Mamag.Language.WorkflowMacroProvenance.DefinitionFingerprint.init -> void
+Mamag.Language.WorkflowMacroProvenance.DefinitionSource.get -> Mamag.Language.SourceSpan?
+Mamag.Language.WorkflowMacroProvenance.DefinitionSource.init -> void
+Mamag.Language.WorkflowMacroProvenance.InvocationKey.get -> string!
+Mamag.Language.WorkflowMacroProvenance.InvocationKey.init -> void
+Mamag.Language.WorkflowMacroProvenance.InvocationSource.get -> Mamag.Language.SourceSpan?
+Mamag.Language.WorkflowMacroProvenance.InvocationSource.init -> void
+Mamag.Language.WorkflowMacroProvenance.MacroName.get -> string!
+Mamag.Language.WorkflowMacroProvenance.MacroName.init -> void
+Mamag.Language.WorkflowMacroProvenance.WorkflowMacroProvenance(string! MacroName, string! DefinitionFingerprint, string! InvocationKey, Mamag.Language.SourceSpan? DefinitionSource = null, Mamag.Language.SourceSpan? InvocationSource = null) -> void
+static Mamag.Language.DeterministicFakeTurnExecutor.Cancelling() -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.DeterministicFakeTurnExecutor.FinalCandidate(string! candidateJson, Mamag.Language.InferenceTurnUsage? usage = null) -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.DeterministicFakeTurnExecutor.FinalCandidate(bool supportsHardCompletionTokenLimit, string! candidateJson, Mamag.Language.InferenceTurnUsage? usage = null) -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.DeterministicFakeTurnExecutor.FromResponder(System.Func<Mamag.Language.InferenceTurnRequest!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnResult!>>! responder) -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.DeterministicFakeTurnExecutor.FromResponder(bool supportsHardCompletionTokenLimit, System.Func<Mamag.Language.InferenceTurnRequest!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnResult!>>! responder) -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.DeterministicFakeTurnExecutor.ToolCalls(params Mamag.Language.InferenceToolCallProposal![]! proposals) -> Mamag.Language.DeterministicFakeTurnExecutor!
+static Mamag.Language.GroupedWorkflowDefinitionDocument.Create(Mamag.Language.WorkflowDefinitionDocument! definition, Mamag.Language.WorkflowGroupManifest! groups) -> Mamag.Language.GroupedWorkflowDefinitionDocument!
+static Mamag.Language.GroupedWorkflowDefinitionDocument.LoadVerified(string! fingerprint, System.ReadOnlySpan<byte> bytes) -> Mamag.Language.GroupedWorkflowDefinitionDocument!
+static Mamag.Language.InferencePreflight.Evaluate(Mamag.Language.InferenceExecutionRequirement! requirement, Mamag.Language.InferenceFeatureManifest! manifest) -> Mamag.Language.InferencePreflightReport!
+static Mamag.Language.InferencePreflightReportRenderer.RenderHuman(Mamag.Language.InferencePreflightReport! report) -> string!
+static Mamag.Language.InferencePreflightReportRenderer.RenderJson(Mamag.Language.InferencePreflightReport! report) -> string!
+static Mamag.Language.InferencePreflightReportRenderer.ToHumanString(Mamag.Language.InferencePreflightReport! report) -> string!
+static Mamag.Language.InferencePreflightReportRenderer.ToJson(Mamag.Language.InferencePreflightReport! report) -> string!
+Mamag.Language.IInferenceExecutorManifest
+Mamag.Language.IInferenceExecutorManifest.FeatureManifest.get -> Mamag.Language.InferenceFeatureManifest!
+Mamag.Language.IInferenceExecutorManifest.PreflightDetailed(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.InferencePreflightReport!
+static Mamag.Language.InferenceProtocolEvidenceRenderer.RenderHuman(Mamag.Language.InferenceProtocolEvidence! evidence) -> string!
+static Mamag.Language.InferenceProtocolEvidenceRenderer.RenderJson(Mamag.Language.InferenceProtocolEvidence! evidence) -> string!
+static Mamag.Language.InferenceReadToolResult.Failed(Mamag.Language.ExecutionFailure! failure, Mamag.Language.InferenceReadToolEvidence? evidence = null) -> Mamag.Language.InferenceReadToolResult!
+static Mamag.Language.InferenceReadToolResult.Succeeded(Mamag.Language.RuntimeValue! output, Mamag.Language.InferenceReadToolEvidence? evidence = null) -> Mamag.Language.InferenceReadToolResult!
+static Mamag.Language.InferenceTurnToolConformance.OperationKeyFor(string! interactionId, int toolOrdinal, string! callId) -> string!
+static Mamag.Language.InferenceTurnToolConformance.ScopeFor(Mamag.Language.DescriptorReference! tool) -> string!
+static Mamag.Language.InferenceTurnToolConformance.VerifyReadToolExecutorAsync(Mamag.Language.IInferenceReadToolExecutor! executor, Mamag.Language.InferenceReadToolRequest! sample, Mamag.Language.RuntimeValue! expectedOutput, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Mamag.Language.InferenceTurnToolConformance.VerifyTurnExecutorAsync(Mamag.Language.IInferenceTurnExecutor! executor, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Mamag.Language.InferenceTurnValidation.ValidateProposals(System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolCallProposal!>! proposals, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>! visibleTools, int maximumArgumentBytes) -> Mamag.Language.ExecutionFailure?
+static Mamag.Language.RuntimeValueJson.Normalize(Mamag.Language.RuntimeValue! value, Mamag.Language.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas) -> Mamag.Language.RuntimeValue!
+static Mamag.Language.RuntimeValueJson.Normalize(System.Text.Json.JsonElement value, Mamag.Language.FuwenType! expectedType, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas) -> Mamag.Language.RuntimeValue!
+static Mamag.Language.RuntimeValueJson.NormalizeList(Mamag.Language.RuntimeValue! value, Mamag.Language.FuwenType! itemType, int maximumItems, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! schemas) -> Mamag.Language.ListRuntimeValue!
+static Mamag.Language.RuntimeValueJson.ToJsonElement(Mamag.Language.RuntimeValue! value) -> System.Text.Json.JsonElement
+Mamag.Language.FanOutItemBinding
+Mamag.Language.FanOutItemBinding.FanOutItemBinding(string! Name, Mamag.Language.FuwenType! Type) -> void
+Mamag.Language.FanOutItemBinding.Name.get -> string!
+Mamag.Language.FanOutItemBinding.Name.init -> void
+Mamag.Language.FanOutItemBinding.Type.get -> Mamag.Language.FuwenType!
+Mamag.Language.FanOutItemBinding.Type.init -> void
+Mamag.Language.FanOutItemValueBinding
+Mamag.Language.FanOutItemValueBinding.FanOutItemValueBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Mamag.Language.FanOutItemValueBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.FanOutItemValueBinding.Projection.init -> void
+Mamag.Language.LoopStateBinding
+Mamag.Language.LoopStateBinding.LoopStateBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Mamag.Language.LoopStateBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.LoopStateBinding.Projection.init -> void
+Mamag.Language.LoopIterationBinding
+Mamag.Language.LoopIterationBinding.LoopIterationBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Mamag.Language.LoopIterationBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.LoopIterationBinding.Projection.init -> void
+Mamag.Language.RepeatNode
+Mamag.Language.RepeatNode.RepeatNode(string! Name, string! StructuralPath, int MaxIterations, Mamag.Language.FuwenType! StateType, Mamag.Language.Binding! InitialState, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>! Body, Mamag.Language.Binding! ContinueWith, Mamag.Language.ConditionExpression! BreakWhen, Mamag.Language.FuwenType! ResultType) -> void
+Mamag.Language.RepeatNode.Body.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>!
+Mamag.Language.RepeatNode.Body.init -> void
+Mamag.Language.RepeatNode.BreakWhen.get -> Mamag.Language.ConditionExpression!
+Mamag.Language.RepeatNode.BreakWhen.init -> void
+Mamag.Language.RepeatNode.ContinueWith.get -> Mamag.Language.Binding!
+Mamag.Language.RepeatNode.ContinueWith.init -> void
+Mamag.Language.RepeatNode.InitialState.get -> Mamag.Language.Binding!
+Mamag.Language.RepeatNode.InitialState.init -> void
+Mamag.Language.RepeatNode.MaxIterations.get -> int
+Mamag.Language.RepeatNode.MaxIterations.init -> void
+Mamag.Language.RepeatNode.ResultType.get -> Mamag.Language.FuwenType!
+Mamag.Language.RepeatNode.ResultType.init -> void
+Mamag.Language.RepeatNode.StateType.get -> Mamag.Language.FuwenType!
+Mamag.Language.RepeatNode.StateType.init -> void
+Mamag.Language.FanOutNode
+Mamag.Language.FanOutNode.FanOutNode(string! Name, string! StructuralPath, Mamag.Language.Binding! Source, Mamag.Language.FanOutItemBinding! Item, Mamag.Language.Binding! Key, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>! Body, Mamag.Language.Binding! Yield, Mamag.Language.FuwenType! ResultType, int MaximumItems, int MaximumConcurrency) -> void
+Mamag.Language.FanOutNode.Body.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>!
+Mamag.Language.FanOutNode.Body.init -> void
+Mamag.Language.FanOutNode.Item.get -> Mamag.Language.FanOutItemBinding!
+Mamag.Language.FanOutNode.Item.init -> void
+Mamag.Language.FanOutNode.Key.get -> Mamag.Language.Binding!
+Mamag.Language.FanOutNode.Key.init -> void
+Mamag.Language.FanOutNode.MaximumConcurrency.get -> int
+Mamag.Language.FanOutNode.MaximumConcurrency.init -> void
+Mamag.Language.FanOutNode.MaximumItems.get -> int
+Mamag.Language.FanOutNode.MaximumItems.init -> void
+Mamag.Language.FanOutNode.ResultType.get -> Mamag.Language.FuwenType!
+Mamag.Language.FanOutNode.ResultType.init -> void
+Mamag.Language.FanOutNode.Source.get -> Mamag.Language.Binding!
+Mamag.Language.FanOutNode.Source.init -> void
+Mamag.Language.FanOutNode.Yield.get -> Mamag.Language.Binding!
+Mamag.Language.FanOutNode.Yield.init -> void
+Mamag.Language.CheckpointNode
+Mamag.Language.CheckpointNode.CheckpointNode(string! Name, string! StructuralPath, Mamag.Language.Binding! Value, Mamag.Language.FuwenType! OutputType) -> void
+Mamag.Language.CheckpointNode.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.CheckpointNode.OutputType.init -> void
+Mamag.Language.CheckpointNode.Value.get -> Mamag.Language.Binding!
+Mamag.Language.CheckpointNode.Value.init -> void
+Mamag.Language.WaitNode
+Mamag.Language.WaitNode.WaitNode(string! Name, string! StructuralPath, string! SignalName, Mamag.Language.FuwenType! OutputType, int? TimeoutSeconds = null) -> void
+Mamag.Language.WaitNode.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.WaitNode.OutputType.init -> void
+Mamag.Language.WaitNode.SignalName.get -> string!
+Mamag.Language.WaitNode.SignalName.init -> void
+Mamag.Language.WaitNode.TimeoutSeconds.get -> int?
+Mamag.Language.WaitNode.TimeoutSeconds.init -> void
+Mamag.Language.ApprovalOutcome
+Mamag.Language.ApprovalOutcome.Approved = 0 -> Mamag.Language.ApprovalOutcome
+Mamag.Language.ApprovalOutcome.Denied = 1 -> Mamag.Language.ApprovalOutcome
+const Mamag.Language.ContextSnapshotReference.MaximumProvenanceReceiptUtf8Bytes = 2048 -> int
+const Mamag.Language.ContextSnapshotReference.MaximumSnapshotIdUtf8Bytes = 512 -> int
+const Mamag.Language.ContextSnapshotReference.MaximumSourceRevisions = 64 -> int
+const Mamag.Language.FuwenContracts.CanonicalJsonVersion = "penghou-canonical-json/v1" -> string!
+const Mamag.Language.FuwenContracts.CompilerSemanticVersion = "compiler-semantics/1" -> string!
+const Mamag.Language.FuwenContracts.ExecutionFingerprintVersion = "fuwen-execution/v1" -> string!
+const Mamag.Language.FuwenContracts.IrVersion = "fuwen-ir/v1" -> string!
+const Mamag.Language.FuwenContracts.InferenceFallbackIrVersion = "fuwen-ir/v2-inference-fallback" -> string!
+const Mamag.Language.FuwenContracts.MaximumCanonicalPlanBytes = 4194304 -> int
+const Mamag.Language.FuwenContracts.SourceFingerprintVersion = "fuwen-source/v1" -> string!
+const Mamag.Language.JsonRuntimeValue.MaximumJsonDepth = 128 -> int
+const Mamag.Language.JsonRuntimeValue.MaximumJsonNodes = 100000 -> int
+const Mamag.Language.JsonRuntimeValue.MaximumJsonUtf8Bytes = 4194304 -> int
+const Mamag.Language.ListRuntimeValue.MaximumItems = 100000 -> int
+const Mamag.Language.ObjectRuntimeValue.MaximumProperties = 10000 -> int
+const Mamag.Language.ObjectRuntimeValue.MaximumPropertyNameUtf8Bytes = 512 -> int
+const Mamag.Language.RuntimeValue.MaximumCompositeDepth = 128 -> int
+const Mamag.Language.RuntimeValue.MaximumCompositeNodes = 100000 -> int
+const Mamag.Language.RuntimeNodeIdentity.MaximumKeyUtf8Bytes = 256 -> int
+const Mamag.Language.StructuralNodeIdentity.MaximumPathUtf8Bytes = 1024 -> int
+const Mamag.Language.StructuralNodeIdentity.MaximumSegmentCharacters = 64 -> int
+Mamag.Language.ActivityExecutionRequest.ActivityExecutionRequest(Mamag.Language.ExecutionInvocation! invocation, Mamag.Language.DescriptorReference! activity, System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>! arguments, Mamag.Language.FuwenType! outputType) -> void
+Mamag.Language.ActivityExecutionRequest.ActivityExecutionRequest(Mamag.Language.ExecutionInvocation! invocation, Mamag.Language.DescriptorReference! activity, System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>! arguments, Mamag.Language.FuwenType! outputType, Mamag.Language.ActivityExecutionIntent? executionIntent) -> void
+Mamag.Language.ActivityExecutionRequest.ExecutionIntent.get -> Mamag.Language.ActivityExecutionIntent?
+Mamag.Language.ActivityNode
+Mamag.Language.ActivityNode.Activity.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ActivityNode.Activity.init -> void
+Mamag.Language.ActivityNode.ActivityNode(string! Name, string! StructuralPath, Mamag.Language.DescriptorReference! Activity, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>! Arguments, Mamag.Language.FuwenType! OutputType) -> void
+Mamag.Language.ActivityNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>!
+Mamag.Language.ActivityNode.Arguments.init -> void
+Mamag.Language.ActivityNode.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.ActivityNode.OutputType.init -> void
+Mamag.Language.ActivityNode.ExecutionIntent.get -> Mamag.Language.ActivityExecutionIntent?
+Mamag.Language.ActivityNode.ExecutionIntent.init -> void
+Mamag.Language.ActivityExecutionIntent
+Mamag.Language.ActivityExecutionIntent.ActivityExecutionIntent(string! Profile, System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionGuarantee!>! Required, System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionGuarantee!>! Preferred) -> void
+Mamag.Language.ActivityExecutionIntent.Preferred.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionGuarantee!>!
+Mamag.Language.ActivityExecutionIntent.Preferred.init -> void
+Mamag.Language.ActivityExecutionIntent.Profile.get -> string!
+Mamag.Language.ActivityExecutionIntent.Profile.init -> void
+Mamag.Language.ActivityExecutionIntent.Required.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionGuarantee!>!
+Mamag.Language.ActivityExecutionIntent.Required.init -> void
+Mamag.Language.ExecutionGuarantee
+Mamag.Language.ExecutionGuarantee.Capability.get -> string!
+Mamag.Language.ExecutionGuarantee.Capability.init -> void
+Mamag.Language.ExecutionGuarantee.ExecutionGuarantee(string! Capability, Mamag.Language.ExecutionGuaranteeLevel Minimum) -> void
+Mamag.Language.ExecutionGuarantee.Minimum.get -> Mamag.Language.ExecutionGuaranteeLevel
+Mamag.Language.ExecutionGuarantee.Minimum.init -> void
+Mamag.Language.ExecutionGuaranteeLevel
+Mamag.Language.ExecutionGuaranteeLevel.Full = 1 -> Mamag.Language.ExecutionGuaranteeLevel
+Mamag.Language.ExecutionGuaranteeLevel.Partial = 0 -> Mamag.Language.ExecutionGuaranteeLevel
+const Mamag.Language.FuwenContracts.ExecutionIntentIrVersion = "fuwen-ir/v3-execution-intent" -> string!
+const Mamag.Language.FuwenContracts.GroupExpansionIrVersion = "fuwen-ir/v4-group-expansion" -> string!
+Mamag.Language.ArgumentBinding
+Mamag.Language.ArgumentBinding.ArgumentBinding(string! Name, Mamag.Language.Binding! Value) -> void
+Mamag.Language.ArgumentBinding.Name.get -> string!
+Mamag.Language.ArgumentBinding.Name.init -> void
+Mamag.Language.ArgumentBinding.Value.get -> Mamag.Language.Binding!
+Mamag.Language.ArgumentBinding.Value.init -> void
+Mamag.Language.ArtifactPublicationReceipt
+Mamag.Language.ArtifactPublicationReceipt.Artifact.get -> Mamag.Language.ArtifactReference!
+Mamag.Language.ArtifactPublicationReceipt.Artifact.init -> void
+Mamag.Language.ArtifactPublicationReceipt.ArtifactPublicationReceipt(string! IdempotencyKey, Mamag.Language.ArtifactReference! Artifact, string! ProviderReceiptId, Mamag.Language.PublicationDisposition Disposition) -> void
+Mamag.Language.ArtifactPublicationReceipt.Disposition.get -> Mamag.Language.PublicationDisposition
+Mamag.Language.ArtifactPublicationReceipt.Disposition.init -> void
+Mamag.Language.ArtifactPublicationReceipt.IdempotencyKey.get -> string!
+Mamag.Language.ArtifactPublicationReceipt.IdempotencyKey.init -> void
+Mamag.Language.ArtifactPublicationReceipt.ProviderReceiptId.get -> string!
+Mamag.Language.ArtifactPublicationReceipt.ProviderReceiptId.init -> void
+Mamag.Language.ArtifactReference
+Mamag.Language.ArtifactReference.ArtifactDescriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ArtifactReference.ArtifactDescriptor.init -> void
+Mamag.Language.ArtifactReference.ArtifactId.get -> string!
+Mamag.Language.ArtifactReference.ArtifactId.init -> void
+Mamag.Language.ArtifactReference.ArtifactReference(string! Provider, string! ArtifactId, Mamag.Language.DescriptorReference! ArtifactDescriptor, Mamag.Language.ContentDigest! ContentDigest, long? ByteLength = null, string? LogicalName = null) -> void
+Mamag.Language.ArtifactReference.ByteLength.get -> long?
+Mamag.Language.ArtifactReference.ByteLength.init -> void
+Mamag.Language.ArtifactReference.ContentDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.ArtifactReference.ContentDigest.init -> void
+Mamag.Language.ArtifactReference.LogicalName.get -> string?
+Mamag.Language.ArtifactReference.LogicalName.init -> void
+Mamag.Language.ArtifactReference.Provider.get -> string!
+Mamag.Language.ArtifactReference.Provider.init -> void
+Mamag.Language.ArtifactRuntimeValue
+Mamag.Language.ArtifactRuntimeValue.Artifact.get -> Mamag.Language.ArtifactReference!
+Mamag.Language.ArtifactRuntimeValue.ArtifactRuntimeValue(Mamag.Language.ArtifactReference! artifact) -> void
+Mamag.Language.ArtifactType
+Mamag.Language.ArtifactType.ArtifactDescriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ArtifactType.ArtifactDescriptor.init -> void
+Mamag.Language.ArtifactType.ArtifactType(Mamag.Language.DescriptorReference! ArtifactDescriptor) -> void
+Mamag.Language.Binding
+Mamag.Language.CanonicalJson
+Mamag.Language.CapabilityManifest
+Mamag.Language.CapabilityManifest.CapabilityManifest(System.Collections.Generic.IReadOnlyList<Mamag.Language.CapabilityRequirement!>! Requirements) -> void
+Mamag.Language.CapabilityManifest.Requirements.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.CapabilityRequirement!>!
+Mamag.Language.CapabilityManifest.Requirements.init -> void
+Mamag.Language.CapabilityRequirement
+Mamag.Language.CapabilityRequirement.CapabilityRequirement(string! Name, string? ScopeClass = null) -> void
+Mamag.Language.CapabilityRequirement.Name.get -> string!
+Mamag.Language.CapabilityRequirement.Name.init -> void
+Mamag.Language.CapabilityRequirement.ScopeClass.get -> string?
+Mamag.Language.CapabilityRequirement.ScopeClass.init -> void
+Mamag.Language.ConditionalMerge
+Mamag.Language.ConditionalMerge.ConditionalMerge(Mamag.Language.Binding! ThenValue, Mamag.Language.Binding! ElseValue, Mamag.Language.FuwenType! ResultType) -> void
+Mamag.Language.ConditionalMerge.ThenValue.get -> Mamag.Language.Binding!
+Mamag.Language.ConditionalMerge.ThenValue.init -> void
+Mamag.Language.ConditionalMerge.ElseValue.get -> Mamag.Language.Binding!
+Mamag.Language.ConditionalMerge.ElseValue.init -> void
+Mamag.Language.ConditionalMerge.ResultType.get -> Mamag.Language.FuwenType!
+Mamag.Language.ConditionalMerge.ResultType.init -> void
+Mamag.Language.ConditionalNode
+Mamag.Language.ConditionalNode.Condition.get -> Mamag.Language.ConditionExpression!
+Mamag.Language.ConditionalNode.Condition.init -> void
+Mamag.Language.ConditionalNode.ConditionalNode(string! Name, string! StructuralPath, Mamag.Language.ConditionExpression! Condition, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>! Then, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>! Else, Mamag.Language.ConditionalMerge? Merge = null) -> void
+Mamag.Language.ConditionalNode.Else.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>!
+Mamag.Language.ConditionalNode.Else.init -> void
+Mamag.Language.ConditionalNode.Merge.get -> Mamag.Language.ConditionalMerge?
+Mamag.Language.ConditionalNode.Merge.init -> void
+Mamag.Language.ConditionalNode.Then.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>!
+Mamag.Language.ConditionalNode.Then.init -> void
+Mamag.Language.ConditionExpression
+Mamag.Language.ConditionExpression.ConditionExpression(Mamag.Language.ConditionOperator Operator, Mamag.Language.Binding! Left, Mamag.Language.Binding? Right = null) -> void
+Mamag.Language.ConditionExpression.Left.get -> Mamag.Language.Binding!
+Mamag.Language.ConditionExpression.Left.init -> void
+Mamag.Language.ConditionExpression.Operator.get -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionExpression.Operator.init -> void
+Mamag.Language.ConditionExpression.Right.get -> Mamag.Language.Binding?
+Mamag.Language.ConditionExpression.Right.init -> void
+Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.And = 6 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.Equal = 0 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.Exists = 9 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.GreaterThan = 4 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.GreaterThanOrEqual = 5 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.LessThan = 2 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.LessThanOrEqual = 3 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.Not = 8 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.NotEqual = 1 -> Mamag.Language.ConditionOperator
+Mamag.Language.ConditionOperator.Or = 7 -> Mamag.Language.ConditionOperator
+Mamag.Language.ContentDigest
+Mamag.Language.ContentDigest.Algorithm.get -> string!
+Mamag.Language.ContentDigest.Algorithm.init -> void
+Mamag.Language.ContentDigest.ContentDigest(string! Algorithm, string! Contract, string! Value) -> void
+Mamag.Language.ContentDigest.Contract.get -> string!
+Mamag.Language.ContentDigest.Contract.init -> void
+Mamag.Language.ContentDigest.Value.get -> string!
+Mamag.Language.ContentDigest.Value.init -> void
+Mamag.Language.ContextExecutionRequest.ContextExecutionRequest(Mamag.Language.ExecutionInvocation! invocation, Mamag.Language.DescriptorReference! provider, System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>! arguments, Mamag.Language.FuwenType! outputType) -> void
+Mamag.Language.ContextExecutionResult.ContextExecutionResult(Mamag.Language.RuntimeValue! output, Mamag.Language.ContextSnapshotReference! contextSnapshot) -> void
+Mamag.Language.ContextNode
+Mamag.Language.ContextNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>!
+Mamag.Language.ContextNode.Arguments.init -> void
+Mamag.Language.ContextNode.ContextNode(string! Name, string! StructuralPath, Mamag.Language.DescriptorReference! Provider, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>! Arguments, Mamag.Language.FuwenType! OutputType) -> void
+Mamag.Language.ContextNode.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.ContextNode.OutputType.init -> void
+Mamag.Language.ContextNode.Provider.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ContextNode.Provider.init -> void
+Mamag.Language.ContextRequirement
+Mamag.Language.ContextRequirement.ContextRequirement(string! Name, Mamag.Language.NodeOutputBinding! Source, Mamag.Language.FuwenType! ExpectedType) -> void
+Mamag.Language.ContextRequirement.ExpectedType.get -> Mamag.Language.FuwenType!
+Mamag.Language.ContextRequirement.ExpectedType.init -> void
+Mamag.Language.ContextRequirement.Name.get -> string!
+Mamag.Language.ContextRequirement.Name.init -> void
+Mamag.Language.ContextRequirement.Source.get -> Mamag.Language.NodeOutputBinding!
+Mamag.Language.ContextRequirement.Source.init -> void
+Mamag.Language.ContextSnapshotBudgetEvidence
+Mamag.Language.ContextSnapshotBudgetEvidence.ContextSnapshotBudgetEvidence(bool WasTruncated, long? MaximumItems, long? MaximumBytes, long? ObservedItems, long? ObservedBytes) -> void
+Mamag.Language.ContextSnapshotBudgetEvidence.MaximumBytes.get -> long?
+Mamag.Language.ContextSnapshotBudgetEvidence.MaximumBytes.init -> void
+Mamag.Language.ContextSnapshotBudgetEvidence.MaximumItems.get -> long?
+Mamag.Language.ContextSnapshotBudgetEvidence.MaximumItems.init -> void
+Mamag.Language.ContextSnapshotBudgetEvidence.ObservedBytes.get -> long?
+Mamag.Language.ContextSnapshotBudgetEvidence.ObservedBytes.init -> void
+Mamag.Language.ContextSnapshotBudgetEvidence.ObservedItems.get -> long?
+Mamag.Language.ContextSnapshotBudgetEvidence.ObservedItems.init -> void
+Mamag.Language.ContextSnapshotBudgetEvidence.WasTruncated.get -> bool
+Mamag.Language.ContextSnapshotBudgetEvidence.WasTruncated.init -> void
+Mamag.Language.ContextSnapshotReference
+Mamag.Language.ContextSnapshotReference.Budget.get -> Mamag.Language.ContextSnapshotBudgetEvidence!
+Mamag.Language.ContextSnapshotReference.ContentDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.ContextSnapshotReference.ContextSnapshotReference(Mamag.Language.DescriptorReference! provider, string! snapshotId, Mamag.Language.ContentDigest! requestDigest, Mamag.Language.ContentDigest! contentDigest, System.Collections.Generic.IReadOnlyList<Mamag.Language.ContextSourceRevisionReference!>! sourceRevisions, string! policyRevision, Mamag.Language.ContextSnapshotBudgetEvidence! budget, System.DateTimeOffset createdAt, string? provenanceReceipt = null) -> void
+Mamag.Language.ContextSnapshotReference.CreatedAt.get -> System.DateTimeOffset
+Mamag.Language.ContextSnapshotReference.PolicyRevision.get -> string!
+Mamag.Language.ContextSnapshotReference.ProvenanceReceipt.get -> string?
+Mamag.Language.ContextSnapshotReference.Provider.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ContextSnapshotReference.RequestDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.ContextSnapshotReference.SnapshotId.get -> string!
+Mamag.Language.ContextSnapshotReference.SourceRevisions.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ContextSourceRevisionReference!>!
+Mamag.Language.ContextSourceRevisionReference
+Mamag.Language.ContextSourceRevisionReference.ContentDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.ContextSourceRevisionReference.ContentDigest.init -> void
+Mamag.Language.ContextSourceRevisionReference.ContextSourceRevisionReference(string! SourceId, string! Revision, Mamag.Language.ContentDigest! ContentDigest) -> void
+Mamag.Language.ContextSourceRevisionReference.Revision.get -> string!
+Mamag.Language.ContextSourceRevisionReference.Revision.init -> void
+Mamag.Language.ContextSourceRevisionReference.SourceId.get -> string!
+Mamag.Language.ContextSourceRevisionReference.SourceId.init -> void
+Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.Activity = 2 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.Artifact = 1 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.ContextProvider = 3 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.InferenceProfile = 4 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.PromptTemplate = 5 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.Schema = 0 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorKind.Tool = 6 -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorReference
+Mamag.Language.DescriptorReference.ContentDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.DescriptorReference.ContentDigest.init -> void
+Mamag.Language.DescriptorReference.DescriptorReference(Mamag.Language.DescriptorKind Kind, string! Name, string! Version, Mamag.Language.ContentDigest! ContentDigest) -> void
+Mamag.Language.DescriptorReference.Kind.get -> Mamag.Language.DescriptorKind
+Mamag.Language.DescriptorReference.Kind.init -> void
+Mamag.Language.DescriptorReference.Name.get -> string!
+Mamag.Language.DescriptorReference.Name.init -> void
+Mamag.Language.DescriptorReference.Version.get -> string!
+Mamag.Language.DescriptorReference.Version.init -> void
+Mamag.Language.EnumMember
+Mamag.Language.EnumMember.EnumMember(string! Name, string! Value) -> void
+Mamag.Language.EnumMember.Name.get -> string!
+Mamag.Language.EnumMember.Name.init -> void
+Mamag.Language.EnumMember.Value.get -> string!
+Mamag.Language.EnumMember.Value.init -> void
+Mamag.Language.EnumRuntimeKey
+Mamag.Language.EnumRuntimeKey.EnumRuntimeKey(Mamag.Language.DescriptorReference! EnumSchema, string! Value) -> void
+Mamag.Language.EnumRuntimeKey.EnumSchema.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.EnumRuntimeKey.EnumSchema.init -> void
+Mamag.Language.EnumRuntimeKey.Value.get -> string!
+Mamag.Language.EnumRuntimeKey.Value.init -> void
+Mamag.Language.EnumSchemaDefinition
+Mamag.Language.EnumSchemaDefinition.EnumSchemaDefinition(Mamag.Language.DescriptorReference! Descriptor, System.Collections.Generic.IReadOnlyList<Mamag.Language.EnumMember!>! Members) -> void
+Mamag.Language.EnumSchemaDefinition.Members.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.EnumMember!>!
+Mamag.Language.EnumSchemaDefinition.Members.init -> void
+Mamag.Language.ExecutionFailure.Code.get -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailure.ExecutionFailure(Mamag.Language.ExecutionFailureKind kind, Mamag.Language.ExecutionFailureCode code, string! message, Mamag.Language.ExecutionRetryDisposition retryDisposition = Mamag.Language.ExecutionRetryDisposition.Never, bool mayHaveCommittedEffect = false, string? providerCode = null) -> void
+Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.BindingFailure = 4 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.Cancelled = 16 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ContextSnapshotMismatch = 6 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.DescriptorUnavailable = 1 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.FencingLost = 15 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.InvalidInput = 3 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.LoopLimitExceeded = 18 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.MalformedOutput = 7 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.NotAdmitted = 0 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ObserverFailure = 19 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.OutputTypeMismatch = 5 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.PolicyRejected = 2 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ProviderError = 12 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.PublicationRejected = 17 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.RepairedOutputSchemaInvalid = 8 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.SchemaMismatch = 9 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.Timeout = 14 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.ToolMappingFailure = 10 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.TransientInfrastructureFailure = 13 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureCode.TruncatedOutput = 11 -> Mamag.Language.ExecutionFailureCode
+Mamag.Language.ExecutionFailureKind.Admission = 0 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Cancelled = 6 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Contract = 1 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Infrastructure = 4 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Observation = 7 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Provider = 3 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.ProviderOutput = 2 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Timeout = 5 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailureKind.Unknown = 8 -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionInvocation.ExecutionInvocation(string! executionFingerprint, string! structuralPath, string! runtimePath, long stepRevision, string! effectiveRequestFingerprint) -> void
+Mamag.Language.ExecutionInvocation.ExecutionInvocation(string! executionFingerprint, string! structuralPath, string! runtimePath, string! stepRevision, string! effectiveRequestFingerprint) -> void
+Mamag.Language.ExecutionRequest.ExecutionRequest(Mamag.Language.ExecutionInvocation! invocation, System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>! arguments, Mamag.Language.FuwenType! outputType) -> void
+Mamag.Language.ExecutionRequest.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.FuwenContracts
+Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.Boolean = 1 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.Duration = 4 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.Integer = 2 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.Json = 5 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.Number = 3 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenPrimitiveKind.String = 0 -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.FuwenType
+Mamag.Language.InferenceContextInput.ExpectedType.get -> Mamag.Language.FuwenType!
+Mamag.Language.InferenceContextInput.InferenceContextInput(string! name, Mamag.Language.FuwenType! expectedType, Mamag.Language.RuntimeValue! value, Mamag.Language.ContextSnapshotReference! contextSnapshot) -> void
+Mamag.Language.InferenceExecutionRequest.InferenceExecutionRequest(Mamag.Language.ExecutionInvocation! invocation, Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>! arguments, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceContextInput!>! contextInputs, Mamag.Language.FuwenType! outputType, Mamag.Language.PromptDefinition? prompt = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.RenderedPromptMessage!>? renderedPrompt = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools = null, Mamag.Language.InferenceLimits? limits = null) -> void
+Mamag.Language.InferenceExecutionRequest.Tools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>?
+Mamag.Language.InferenceExecutionRequest.Limits.get -> Mamag.Language.InferenceLimits?
+Mamag.Language.InferenceLimits
+Mamag.Language.InferenceLimits.InferenceLimits(int? MaxTokens, int? TimeoutSeconds) -> void
+Mamag.Language.InferenceLimits.MaxTokens.get -> int?
+Mamag.Language.InferenceLimits.MaxTokens.init -> void
+Mamag.Language.InferenceLimits.TimeoutSeconds.get -> int?
+Mamag.Language.InferenceLimits.TimeoutSeconds.init -> void
+Mamag.Language.InferenceCostLimit
+Mamag.Language.InferenceCostLimit.Currency.get -> string!
+Mamag.Language.InferenceCostLimit.InferenceCostLimit(string! currency, long maximumMicrounits) -> void
+Mamag.Language.InferenceCostLimit.MaximumMicrounits.get -> long
+Mamag.Language.InferenceBudgetEnforcement
+Mamag.Language.InferenceBudgetEnforcement.Strict = 0 -> Mamag.Language.InferenceBudgetEnforcement
+Mamag.Language.InferenceBudgetEnforcement.Advisory = 1 -> Mamag.Language.InferenceBudgetEnforcement
+Mamag.Language.InferenceProtocol
+Mamag.Language.InferenceProtocol.InferenceProtocol(Mamag.Language.InferenceProtocolLimits! limits) -> void
+Mamag.Language.InferenceProtocol.InferenceProtocol(Mamag.Language.InferenceProtocolLimits! limits, Mamag.Language.InferenceBudgetEnforcement budgetEnforcement) -> void
+Mamag.Language.InferenceProtocol.BudgetEnforcement.get -> Mamag.Language.InferenceBudgetEnforcement
+Mamag.Language.InferenceProtocol.Limits.get -> Mamag.Language.InferenceProtocolLimits!
+Mamag.Language.InferenceProtocolLimits
+Mamag.Language.InferenceProtocolLimits.Cost.get -> Mamag.Language.InferenceCostLimit?
+Mamag.Language.InferenceProtocolLimits.InferenceProtocolLimits(long? maxTurns = null, long? maxModelCalls = null, long? maxToolCalls = null, long? maxPromptTokens = null, long? maxCompletionTokens = null, long? maxTotalTokens = null, long? maxDurationMilliseconds = null, long? maxToolArgumentBytes = null, long? maxToolResultBytes = null, long? maxRetainedConversationBytes = null, long? maxRetainedEvidenceBytes = null, Mamag.Language.InferenceCostLimit? cost = null) -> void
+Mamag.Language.InferenceProtocolLimits.MaxCompletionTokens.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxDurationMilliseconds.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxModelCalls.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxPromptTokens.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxRetainedConversationBytes.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxRetainedEvidenceBytes.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxToolArgumentBytes.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxToolCalls.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxToolResultBytes.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxTotalTokens.get -> long?
+Mamag.Language.InferenceProtocolLimits.MaxTurns.get -> long?
+Mamag.Language.InferenceFailureFallback
+Mamag.Language.InferenceFailureFallback.CanHandle(Mamag.Language.ExecutionFailure! failure) -> bool
+Mamag.Language.InferenceFailureFallback.Codes.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionFailureCode>!
+Mamag.Language.InferenceFailureFallback.Codes.init -> void
+Mamag.Language.InferenceFailureFallback.InferenceFailureFallback(System.Collections.Generic.IReadOnlyList<Mamag.Language.ExecutionFailureCode>! Codes, Mamag.Language.Binding! Value) -> void
+const Mamag.Language.InferenceFailureFallback.MaximumValueUtf8Bytes = 65536 -> int
+static Mamag.Language.InferenceFailureFallback.IsSupportedCode(Mamag.Language.ExecutionFailureCode code) -> bool
+Mamag.Language.InferenceFailureFallback.Value.get -> Mamag.Language.Binding!
+Mamag.Language.InferenceFailureFallback.Value.init -> void
+Mamag.Language.InferenceNode
+Mamag.Language.InferenceNode.FailureFallback.get -> Mamag.Language.InferenceFailureFallback?
+Mamag.Language.InferenceNode.FailureFallback.init -> void
+Mamag.Language.InferenceNode.Arguments.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>!
+Mamag.Language.InferenceNode.Arguments.init -> void
+Mamag.Language.InferenceNode.ContextSnapshots.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.NodeOutputBinding!>!
+Mamag.Language.InferenceNode.ContextSnapshots.init -> void
+Mamag.Language.InferenceNode.ContextRequirements.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ContextRequirement!>?
+Mamag.Language.InferenceNode.ContextRequirements.init -> void
+Mamag.Language.InferenceNode.InferenceNode(string! Name, string! StructuralPath, Mamag.Language.DescriptorReference! Profile, Mamag.Language.DescriptorReference? PromptTemplate, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArgumentBinding!>! Arguments, System.Collections.Generic.IReadOnlyList<Mamag.Language.NodeOutputBinding!>! ContextSnapshots, Mamag.Language.FuwenType! OutputType, System.Collections.Generic.IReadOnlyList<Mamag.Language.ContextRequirement!>? ContextRequirements = null, string? PromptName = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptBinding!>? PromptBindings = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? Tools = null, Mamag.Language.InferenceLimits? Limits = null, Mamag.Language.InferenceProtocol? Protocol = null) -> void
+Mamag.Language.InferenceNode.Tools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>?
+Mamag.Language.InferenceNode.Tools.init -> void
+Mamag.Language.InferenceNode.Limits.get -> Mamag.Language.InferenceLimits?
+Mamag.Language.InferenceNode.Limits.init -> void
+Mamag.Language.InferenceNode.Protocol.get -> Mamag.Language.InferenceProtocol?
+Mamag.Language.InferenceNode.Protocol.init -> void
+Mamag.Language.InferenceNode.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.InferenceNode.OutputType.init -> void
+Mamag.Language.InferenceNode.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceNode.Profile.init -> void
+Mamag.Language.InferenceNode.PromptTemplate.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.InferenceNode.PromptTemplate.init -> void
+Mamag.Language.InferenceNode.PromptName.get -> string?
+Mamag.Language.InferenceNode.PromptName.init -> void
+Mamag.Language.InferenceNode.PromptBindings.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptBinding!>?
+Mamag.Language.InferenceNode.PromptBindings.init -> void
+Mamag.Language.InMemoryWorkflowDefinitionStore
+Mamag.Language.InMemoryWorkflowDefinitionStore.InMemoryWorkflowDefinitionStore() -> void
+Mamag.Language.InMemoryWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionDocument?>
+Mamag.Language.InMemoryWorkflowDefinitionStore.StoreAsync(Mamag.Language.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionWriteDisposition>
+Mamag.Language.InputBinding
+Mamag.Language.InputBinding.InputBinding(System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Mamag.Language.InputBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.InputBinding.Projection.init -> void
+Mamag.Language.IntegerRuntimeKey
+Mamag.Language.IntegerRuntimeKey.IntegerRuntimeKey(long Value) -> void
+Mamag.Language.IntegerRuntimeKey.Value.get -> long
+Mamag.Language.IntegerRuntimeKey.Value.init -> void
+Mamag.Language.IWorkflowDefinitionStore
+Mamag.Language.IWorkflowDefinitionStore.ReadAsync(string! executionFingerprint, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionDocument?>
+Mamag.Language.IWorkflowDefinitionStore.StoreAsync(Mamag.Language.WorkflowDefinitionDocument! definition, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.WorkflowDefinitionWriteDisposition>
+Mamag.Language.JsonRuntimeValue
+Mamag.Language.JsonRuntimeValue.JsonRuntimeValue(System.Text.Json.JsonElement value) -> void
+Mamag.Language.JsonRuntimeValue.Value.get -> System.Text.Json.JsonElement
+Mamag.Language.ListRuntimeValue
+Mamag.Language.ListRuntimeValue.Items.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeValue!>!
+Mamag.Language.ListRuntimeValue.ListRuntimeValue(System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeValue!>! items) -> void
+Mamag.Language.ListBinding
+Mamag.Language.ListBinding.Items.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Binding!>!
+Mamag.Language.ListBinding.Items.init -> void
+Mamag.Language.ListBinding.ListBinding(System.Collections.Generic.IReadOnlyList<Mamag.Language.Binding!>! Items) -> void
+Mamag.Language.ListType
+Mamag.Language.ListType.ItemType.get -> Mamag.Language.FuwenType!
+Mamag.Language.ListType.ItemType.init -> void
+Mamag.Language.ListType.ListType(Mamag.Language.FuwenType! ItemType, int MaxItems) -> void
+Mamag.Language.ListType.MaxItems.get -> int
+Mamag.Language.ListType.MaxItems.init -> void
+Mamag.Language.LiteralBinding
+Mamag.Language.LiteralBinding.LiteralBinding(System.Text.Json.JsonElement Value) -> void
+Mamag.Language.LiteralBinding.Value.get -> System.Text.Json.JsonElement
+Mamag.Language.LiteralBinding.Value.init -> void
+Mamag.Language.NamedTypeReference
+Mamag.Language.NamedTypeReference.NamedTypeReference(Mamag.Language.DescriptorReference! Schema) -> void
+Mamag.Language.NamedTypeReference.Schema.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.NamedTypeReference.Schema.init -> void
+Mamag.Language.NodeOutputBinding
+Mamag.Language.NodeOutputBinding.NodeOutputBinding(string! NodePath, System.Collections.Generic.IReadOnlyList<string!>! Projection) -> void
+Mamag.Language.NodeOutputBinding.NodePath.get -> string!
+Mamag.Language.NodeOutputBinding.NodePath.init -> void
+Mamag.Language.NodeOutputBinding.Projection.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.NodeOutputBinding.Projection.init -> void
+Mamag.Language.ObjectBinding
+Mamag.Language.ObjectBinding.ObjectBinding(System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.Binding!>! Properties) -> void
+Mamag.Language.ObjectBinding.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.Binding!>!
+Mamag.Language.ObjectBinding.Properties.init -> void
+Mamag.Language.ObjectSchemaDefinition
+Mamag.Language.ObjectSchemaDefinition.Fields.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.SchemaField!>!
+Mamag.Language.ObjectSchemaDefinition.Fields.init -> void
+Mamag.Language.ObjectSchemaDefinition.ObjectSchemaDefinition(Mamag.Language.DescriptorReference! Descriptor, System.Collections.Generic.IReadOnlyList<Mamag.Language.SchemaField!>! Fields) -> void
+Mamag.Language.OptionalType
+Mamag.Language.OptionalType.OptionalType(Mamag.Language.FuwenType! ValueType) -> void
+Mamag.Language.OptionalType.ValueType.get -> Mamag.Language.FuwenType!
+Mamag.Language.OptionalType.ValueType.init -> void
+Mamag.Language.PositionalRuntimeKey
+Mamag.Language.PositionalRuntimeKey.Index.get -> long
+Mamag.Language.PositionalRuntimeKey.Index.init -> void
+Mamag.Language.PositionalRuntimeKey.PositionalRuntimeKey(long Index) -> void
+Mamag.Language.PrimitiveType
+Mamag.Language.PrimitiveType.Primitive.get -> Mamag.Language.FuwenPrimitiveKind
+Mamag.Language.PrimitiveType.Primitive.init -> void
+Mamag.Language.PrimitiveType.PrimitiveType(Mamag.Language.FuwenPrimitiveKind Primitive) -> void
+Mamag.Language.PublicationDisposition
+Mamag.Language.PublicationDisposition.Created = 0 -> Mamag.Language.PublicationDisposition
+Mamag.Language.PublicationDisposition.Replayed = 1 -> Mamag.Language.PublicationDisposition
+Mamag.Language.ResolvedSchemaDefinition
+Mamag.Language.ResolvedSchemaDefinition.Descriptor.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ResolvedSchemaDefinition.Descriptor.init -> void
+Mamag.Language.ResolvedSchemaDefinition.ResolvedSchemaDefinition(Mamag.Language.DescriptorReference! Descriptor) -> void
+Mamag.Language.ResourceHandle
+Mamag.Language.ResourceHandle.HandleId.get -> string!
+Mamag.Language.ResourceHandle.HandleId.init -> void
+Mamag.Language.ResourceHandle.Kind.get -> string!
+Mamag.Language.ResourceHandle.Kind.init -> void
+Mamag.Language.ResourceHandle.ResourceHandle(string! Kind, string! HandleId) -> void
+Mamag.Language.ReturnNode
+Mamag.Language.ReturnNode.ReturnNode(string! Name, string! StructuralPath, Mamag.Language.Binding! Value) -> void
+Mamag.Language.ReturnNode.Value.get -> Mamag.Language.Binding!
+Mamag.Language.ReturnNode.Value.init -> void
+Mamag.Language.RuntimeIdentityKey
+Mamag.Language.RuntimeNodeIdentity
+Mamag.Language.RuntimeValue
+static Mamag.Language.ContextExecutionResult.Succeeded(Mamag.Language.RuntimeValue! output, Mamag.Language.ContextSnapshotReference! contextSnapshot) -> Mamag.Language.ContextExecutionResult!
+static Mamag.Language.ExecutionInvocation.ComputeOperationKey(string! executionFingerprint, string! structuralPath, string! runtimePath, string! stepRevision, string! effectiveRequestFingerprint) -> string!
+static Mamag.Language.RuntimeValue.FromList(System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeValue!>! items) -> Mamag.Language.RuntimeValue!
+static Mamag.Language.RuntimeValue.FromObject(System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.RuntimeValue!>! properties) -> Mamag.Language.RuntimeValue!
+Mamag.Language.ObjectRuntimeValue
+Mamag.Language.ObjectRuntimeValue.ObjectRuntimeValue(System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.RuntimeValue!>! properties) -> void
+Mamag.Language.ObjectRuntimeValue.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.RuntimeValue!>!
+Mamag.Language.SchemaField
+Mamag.Language.SchemaField.Name.get -> string!
+Mamag.Language.SchemaField.Name.init -> void
+Mamag.Language.SchemaField.SchemaField(string! Name, Mamag.Language.FuwenType! Type) -> void
+Mamag.Language.SchemaField.Type.get -> Mamag.Language.FuwenType!
+Mamag.Language.SchemaField.Type.init -> void
+Mamag.Language.SourceDocumentReference
+Mamag.Language.SourceDocumentReference.ContentDigest.get -> Mamag.Language.ContentDigest!
+Mamag.Language.SourceDocumentReference.ContentDigest.init -> void
+Mamag.Language.SourceDocumentReference.DocumentId.get -> string!
+Mamag.Language.SourceDocumentReference.DocumentId.init -> void
+Mamag.Language.SourceDocumentReference.LogicalName.get -> string!
+Mamag.Language.SourceDocumentReference.LogicalName.init -> void
+Mamag.Language.SourceDocumentReference.SourceDocumentReference(string! DocumentId, string! LogicalName, Mamag.Language.ContentDigest! ContentDigest, long Utf8ByteLength) -> void
+Mamag.Language.SourceDocumentReference.Utf8ByteLength.get -> long
+Mamag.Language.SourceDocumentReference.Utf8ByteLength.init -> void
+Mamag.Language.SourceIdentity
+Mamag.Language.SourceMapEntry
+Mamag.Language.SourceMapEntry.SourceMapEntry(string! StructuralPath, Mamag.Language.SourceSpan! Span) -> void
+Mamag.Language.SourceMapEntry.Span.get -> Mamag.Language.SourceSpan!
+Mamag.Language.SourceMapEntry.Span.init -> void
+Mamag.Language.SourceMapEntry.StructuralPath.get -> string!
+Mamag.Language.SourceMapEntry.StructuralPath.init -> void
+Mamag.Language.SourceSpan
+Mamag.Language.SourceSpan.DocumentId.get -> string!
+Mamag.Language.SourceSpan.DocumentId.init -> void
+Mamag.Language.SourceSpan.SourceSpan(string! DocumentId, long StartUtf8ByteOffset, long Utf8ByteLength, int StartLine, int StartUtf16Column) -> void
+Mamag.Language.SourceSpan.StartLine.get -> int
+Mamag.Language.SourceSpan.StartLine.init -> void
+Mamag.Language.SourceSpan.StartUtf16Column.get -> int
+Mamag.Language.SourceSpan.StartUtf16Column.init -> void
+Mamag.Language.SourceSpan.StartUtf8ByteOffset.get -> long
+Mamag.Language.SourceSpan.StartUtf8ByteOffset.init -> void
+Mamag.Language.SourceSpan.Utf8ByteLength.get -> long
+Mamag.Language.SourceSpan.Utf8ByteLength.init -> void
+Mamag.Language.StringRuntimeKey
+Mamag.Language.StringRuntimeKey.StringRuntimeKey(string! Value) -> void
+Mamag.Language.StringRuntimeKey.Value.get -> string!
+Mamag.Language.StringRuntimeKey.Value.init -> void
+Mamag.Language.StructuralNodeIdentity
+Mamag.Language.UuidRuntimeKey
+Mamag.Language.UuidRuntimeKey.UuidRuntimeKey(string! Value) -> void
+Mamag.Language.UuidRuntimeKey.Value.get -> string!
+Mamag.Language.UuidRuntimeKey.Value.init -> void
+Mamag.Language.WorkflowDefinitionConflictException
+Mamag.Language.WorkflowDefinitionConflictException.WorkflowDefinitionConflictException(string! executionFingerprint) -> void
+Mamag.Language.WorkflowDefinitionDocument
+Mamag.Language.WorkflowDefinitionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Mamag.Language.WorkflowDefinitionDocument.ExecutionFingerprint.get -> string!
+Mamag.Language.WorkflowDefinitionDocument.ReadPlan() -> Mamag.Language.WorkflowPlan!
+Mamag.Language.WorkflowDefinitionIntegrityException
+Mamag.Language.WorkflowDefinitionIntegrityException.WorkflowDefinitionIntegrityException(string! message) -> void
+Mamag.Language.WorkflowDefinitionWriteDisposition
+Mamag.Language.WorkflowDefinitionWriteDisposition.AlreadyExists = 1 -> Mamag.Language.WorkflowDefinitionWriteDisposition
+Mamag.Language.WorkflowDefinitionWriteDisposition.Created = 0 -> Mamag.Language.WorkflowDefinitionWriteDisposition
+Mamag.Language.WorkflowNode
+Mamag.Language.WorkflowNode.Name.get -> string!
+Mamag.Language.WorkflowNode.Name.init -> void
+Mamag.Language.WorkflowNode.StructuralPath.get -> string!
+Mamag.Language.WorkflowNode.StructuralPath.init -> void
+Mamag.Language.WorkflowNode.WorkflowNode(string! Name, string! StructuralPath) -> void
+Mamag.Language.WorkflowExecutionOrder
+Mamag.Language.WorkflowExecutionOrder.Regions.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowExecutionRegion!>!
+Mamag.Language.WorkflowExecutionOrder.Regions.init -> void
+Mamag.Language.WorkflowExecutionOrder.WorkflowExecutionOrder(System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowExecutionRegion!>! Regions) -> void
+Mamag.Language.WorkflowExecutionPhase
+Mamag.Language.WorkflowExecutionPhase.NodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.WorkflowExecutionPhase.NodePaths.init -> void
+Mamag.Language.WorkflowExecutionPhase.WorkflowExecutionPhase(System.Collections.Generic.IReadOnlyList<string!>! NodePaths) -> void
+Mamag.Language.WorkflowExecutionRegion
+Mamag.Language.WorkflowExecutionRegion.Phases.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowExecutionPhase!>!
+Mamag.Language.WorkflowExecutionRegion.Phases.init -> void
+Mamag.Language.WorkflowExecutionRegion.RegionPath.get -> string!
+Mamag.Language.WorkflowExecutionRegion.RegionPath.init -> void
+Mamag.Language.WorkflowExecutionRegion.WorkflowExecutionRegion(string! RegionPath, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowExecutionPhase!>! Phases) -> void
+Mamag.Language.WorkflowPlan
+Mamag.Language.WorkflowPlan.CanonicalJsonVersion.get -> string!
+Mamag.Language.WorkflowPlan.CanonicalJsonVersion.init -> void
+Mamag.Language.WorkflowPlan.CapabilityManifest.get -> Mamag.Language.CapabilityManifest!
+Mamag.Language.WorkflowPlan.CapabilityManifest.init -> void
+Mamag.Language.WorkflowPlan.CatalogueBindings.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.WorkflowPlan.CatalogueBindings.init -> void
+Mamag.Language.WorkflowPlan.ExecutionOrder.get -> Mamag.Language.WorkflowExecutionOrder?
+Mamag.Language.WorkflowPlan.ExecutionOrder.init -> void
+Mamag.Language.WorkflowPlan.Prompts.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptDefinition!>?
+Mamag.Language.WorkflowPlan.Prompts.init -> void
+Mamag.Language.PromptMessageRole
+Mamag.Language.PromptMessageRole.System = 0 -> Mamag.Language.PromptMessageRole
+Mamag.Language.PromptMessageRole.User = 1 -> Mamag.Language.PromptMessageRole
+Mamag.Language.PromptParameter
+Mamag.Language.PromptParameter.PromptParameter(string! Name, Mamag.Language.FuwenType! Type) -> void
+Mamag.Language.PromptParameter.Name.get -> string!
+Mamag.Language.PromptParameter.Name.init -> void
+Mamag.Language.PromptParameter.Type.get -> Mamag.Language.FuwenType!
+Mamag.Language.PromptParameter.Type.init -> void
+Mamag.Language.PromptMessage
+Mamag.Language.PromptMessage.PromptMessage(Mamag.Language.PromptMessageRole Role, string! Template) -> void
+Mamag.Language.PromptMessage.Role.get -> Mamag.Language.PromptMessageRole
+Mamag.Language.PromptMessage.Role.init -> void
+Mamag.Language.PromptMessage.Template.get -> string!
+Mamag.Language.PromptMessage.Template.init -> void
+Mamag.Language.PromptDefinition
+Mamag.Language.PromptDefinition.PromptDefinition(string! Name, System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptParameter!>! Parameters, System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptMessage!>! Messages, Mamag.Language.DescriptorReference? RegisteredSource = null) -> void
+Mamag.Language.PromptDefinition.RegisteredSource.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.PromptDefinition.RegisteredSource.init -> void
+Mamag.Language.PromptBinding
+Mamag.Language.PromptBinding.PromptBinding(string! ParameterName, Mamag.Language.Binding! Value) -> void
+Mamag.Language.PromptBinding.ParameterName.get -> string!
+Mamag.Language.PromptBinding.ParameterName.init -> void
+Mamag.Language.PromptBinding.Value.get -> Mamag.Language.Binding!
+Mamag.Language.PromptBinding.Value.init -> void
+Mamag.Language.PromptDefinition.Name.get -> string!
+Mamag.Language.PromptDefinition.Name.init -> void
+Mamag.Language.PromptDefinition.Parameters.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptParameter!>!
+Mamag.Language.PromptDefinition.Parameters.init -> void
+Mamag.Language.PromptDefinition.Messages.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptMessage!>!
+Mamag.Language.PromptDefinition.Messages.init -> void
+const Mamag.Language.PromptDefinition.SemanticDigestContract = "prompt-definition/v1" -> string!
+const Mamag.Language.PromptRenderer.RenderedDigestContract = "rendered-prompt/v1" -> string!
+Mamag.Language.PromptRenderer
+static Mamag.Language.PromptRenderer.GetRenderedDigest(System.Collections.Generic.IReadOnlyList<Mamag.Language.RenderedPromptMessage!>! messages) -> string!
+static Mamag.Language.PromptRenderer.Render(Mamag.Language.PromptDefinition! definition, System.Collections.Generic.IReadOnlyDictionary<string!, Mamag.Language.RuntimeValue!>! values) -> System.Collections.Generic.IReadOnlyList<Mamag.Language.RenderedPromptMessage!>!
+static Mamag.Language.PromptRenderer.RenderValue(Mamag.Language.RuntimeValue! value) -> string!
+Mamag.Language.PromptDefinition.GetSemanticDigest() -> string!
+static Mamag.Language.PromptDefinition.GetPlaceholders(string! template) -> System.Collections.Generic.IReadOnlyList<string!>!
+static Mamag.Language.PromptDefinition.ValidateDefinition(Mamag.Language.PromptDefinition! definition) -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.WorkflowPlan.CompilerSemanticVersion.get -> string!
+Mamag.Language.WorkflowPlan.CompilerSemanticVersion.init -> void
+Mamag.Language.WorkflowPlan.FingerprintVersion.get -> string!
+Mamag.Language.WorkflowPlan.FingerprintVersion.init -> void
+Mamag.Language.WorkflowPlan.InputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.WorkflowPlan.InputType.init -> void
+Mamag.Language.WorkflowPlan.IrVersion.get -> string!
+Mamag.Language.WorkflowPlan.IrVersion.init -> void
+Mamag.Language.WorkflowPlan.LanguageVersion.get -> string!
+Mamag.Language.WorkflowPlan.LanguageVersion.init -> void
+Mamag.Language.WorkflowPlan.Name.get -> string!
+Mamag.Language.WorkflowPlan.Name.init -> void
+Mamag.Language.WorkflowPlan.Nodes.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>!
+Mamag.Language.WorkflowPlan.Nodes.init -> void
+Mamag.Language.WorkflowPlan.OutputType.get -> Mamag.Language.FuwenType!
+Mamag.Language.WorkflowPlan.OutputType.init -> void
+Mamag.Language.WorkflowPlan.Revision.get -> string!
+Mamag.Language.WorkflowPlan.Revision.init -> void
+Mamag.Language.WorkflowPlan.RoutingPolicyRevision.get -> string!
+Mamag.Language.WorkflowPlan.RoutingPolicyRevision.init -> void
+Mamag.Language.WorkflowPlan.Schemas.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>!
+Mamag.Language.WorkflowPlan.Schemas.init -> void
+Mamag.Language.WorkflowPlan.WorkflowPlan(string! IrVersion, string! LanguageVersion, string! CompilerSemanticVersion, string! CanonicalJsonVersion, string! FingerprintVersion, string! Name, string! Revision, Mamag.Language.FuwenType! InputType, Mamag.Language.FuwenType! OutputType, string! RoutingPolicyRevision, System.Collections.Generic.IReadOnlyList<Mamag.Language.ResolvedSchemaDefinition!>! Schemas, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>! CatalogueBindings, Mamag.Language.CapabilityManifest! CapabilityManifest, System.Collections.Generic.IReadOnlyList<Mamag.Language.WorkflowNode!>! Nodes, Mamag.Language.WorkflowExecutionOrder? ExecutionOrder = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.PromptDefinition!>? Prompts = null) -> void
+Mamag.Language.WorkflowPlanIdentity
+Mamag.Language.WorkflowPlanValidator
+Mamag.Language.WorkflowSourceMap
+Mamag.Language.WorkflowSourceMap.Documents.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.SourceDocumentReference!>!
+Mamag.Language.WorkflowSourceMap.Documents.init -> void
+Mamag.Language.WorkflowSourceMap.Entries.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.SourceMapEntry!>!
+Mamag.Language.WorkflowSourceMap.Entries.init -> void
+Mamag.Language.WorkflowSourceMap.ExecutionFingerprint.get -> string!
+Mamag.Language.WorkflowSourceMap.ExecutionFingerprint.init -> void
+Mamag.Language.WorkflowSourceMap.SourceFingerprint.get -> Mamag.Language.ContentDigest!
+Mamag.Language.WorkflowSourceMap.SourceFingerprint.init -> void
+Mamag.Language.WorkflowSourceMap.WorkflowSourceMap(string! ExecutionFingerprint, Mamag.Language.ContentDigest! SourceFingerprint, System.Collections.Generic.IReadOnlyList<Mamag.Language.SourceDocumentReference!>! Documents, System.Collections.Generic.IReadOnlyList<Mamag.Language.SourceMapEntry!>! Entries) -> void
+Mamag.Language.WorkflowSourceMapValidator
+static Mamag.Language.CanonicalJson.Canonicalize(System.Text.Json.JsonElement element) -> byte[]!
+static Mamag.Language.CanonicalJson.Deserialize<T>(System.ReadOnlySpan<byte> utf8Json) -> T
+static Mamag.Language.CanonicalJson.Serialize<T>(T value) -> byte[]!
+static Mamag.Language.RuntimeNodeIdentity.CreateFanOutItem(string! fanOutStructuralPath, Mamag.Language.RuntimeIdentityKey! key, params string![]! descendantSegments) -> string!
+static Mamag.Language.RuntimeNodeIdentity.CreateIteration(string! loopStructuralPath, int iteration, params string![]! descendantSegments) -> string!
+static Mamag.Language.RuntimeNodeIdentity.GetCanonicalKeyBytes(Mamag.Language.RuntimeIdentityKey! key) -> byte[]!
+static Mamag.Language.RuntimeNodeIdentity.GetKeyPathSegment(Mamag.Language.RuntimeIdentityKey! key) -> string!
+static Mamag.Language.RuntimeNodeIdentity.ValidateUniqueKeys(System.Collections.Generic.IEnumerable<Mamag.Language.RuntimeIdentityKey!>! keys) -> void
+static Mamag.Language.RuntimeValue.FromArtifact(Mamag.Language.ArtifactReference! artifact) -> Mamag.Language.RuntimeValue!
+static Mamag.Language.RuntimeValue.FromJson(System.Text.Json.JsonElement value) -> Mamag.Language.RuntimeValue!
+static Mamag.Language.SourceIdentity.ComputeSourceFingerprint(string! formattedSource) -> string!
+static Mamag.Language.SourceIdentity.NormalizeFormattedSource(string! formattedSource) -> string!
+static Mamag.Language.StructuralNodeIdentity.Create(string! workflowName, params string![]! lexicalSegments) -> string!
+static Mamag.Language.StructuralNodeIdentity.ValidateSegment(string! segment) -> void
+static Mamag.Language.WorkflowDefinitionDocument.Create(Mamag.Language.WorkflowPlan! plan) -> Mamag.Language.WorkflowDefinitionDocument!
+static Mamag.Language.WorkflowDefinitionDocument.LoadVerified(string! executionFingerprint, System.ReadOnlySpan<byte> persistedBytes) -> Mamag.Language.WorkflowDefinitionDocument!
+static Mamag.Language.WorkflowGroupManifest.Create(System.Collections.Generic.IEnumerable<Mamag.Language.WorkflowGroupDefinition!>! groups, System.Collections.Generic.IEnumerable<Mamag.Language.WorkflowGroupMember!>! members) -> Mamag.Language.WorkflowGroupManifest!
+static Mamag.Language.WorkflowPlanIdentity.ComputeExecutionFingerprint(Mamag.Language.WorkflowPlan! plan) -> string!
+static Mamag.Language.WorkflowPlanIdentity.GetCanonicalBytes(Mamag.Language.WorkflowPlan! plan) -> byte[]!
+static Mamag.Language.WorkflowPlanIdentity.ValidateExecutionFingerprint(string! executionFingerprint) -> void
+static Mamag.Language.WorkflowPlanValidator.Validate(Mamag.Language.WorkflowPlan! plan) -> void
+static Mamag.Language.WorkflowSourceMapValidator.Validate(Mamag.Language.WorkflowSourceMap! sourceMap) -> void
+static Mamag.Language.WorkflowSourceMapValidator.ValidateForPlan(Mamag.Language.WorkflowSourceMap! sourceMap, Mamag.Language.WorkflowPlan! plan) -> void
+Mamag.Language.PlanRevisionDocument
+Mamag.Language.PlanRevisionDocument.CanonicalBytes.get -> System.ReadOnlyMemory<byte>
+Mamag.Language.PlanRevisionDocument.EnvelopeFingerprint.get -> string!
+Mamag.Language.PlanRevisionEnvelope
+Mamag.Language.PlanRevisionEnvelope.EnvelopeVersion.get -> string!
+Mamag.Language.PlanRevisionEnvelope.EnvelopeVersion.init -> void
+Mamag.Language.PlanRevisionEnvelope.ExecutionFingerprint.get -> string!
+Mamag.Language.PlanRevisionEnvelope.ExecutionFingerprint.init -> void
+Mamag.Language.PlanRevisionEnvelope.ParentRevisionId.get -> string?
+Mamag.Language.PlanRevisionEnvelope.ParentRevisionId.init -> void
+Mamag.Language.PlanRevisionEnvelope.PlanRevisionEnvelope(string! EnvelopeVersion, string! PlanRevisionId, string! ExecutionFingerprint, string? ParentRevisionId, Mamag.Language.PlanRevisionSemantics! Semantics, System.Collections.Generic.IReadOnlyList<Mamag.Language.PlanRevisionReference!>! References) -> void
+Mamag.Language.PlanRevisionEnvelope.PlanRevisionId.get -> string!
+Mamag.Language.PlanRevisionEnvelope.PlanRevisionId.init -> void
+Mamag.Language.PlanRevisionEnvelope.References.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PlanRevisionReference!>!
+Mamag.Language.PlanRevisionEnvelope.References.init -> void
+Mamag.Language.PlanRevisionEnvelope.Semantics.get -> Mamag.Language.PlanRevisionSemantics!
+Mamag.Language.PlanRevisionEnvelope.Semantics.init -> void
+Mamag.Language.PlanRevisionIntegrityException
+Mamag.Language.PlanRevisionIntegrityException.PlanRevisionIntegrityException(string! message) -> void
+Mamag.Language.PlanRevisionReference
+Mamag.Language.PlanRevisionReference.Artifact.get -> Mamag.Language.ArtifactReference!
+Mamag.Language.PlanRevisionReference.Artifact.init -> void
+Mamag.Language.PlanRevisionReference.Kind.get -> Mamag.Language.PlanRevisionReferenceKind
+Mamag.Language.PlanRevisionReference.Kind.init -> void
+Mamag.Language.PlanRevisionReference.PlanRevisionReference(Mamag.Language.PlanRevisionReferenceKind Kind, Mamag.Language.ArtifactReference! Artifact) -> void
+Mamag.Language.PlanRevisionReferenceKind
+Mamag.Language.PlanRevisionReferenceKind.Evidence = 2 -> Mamag.Language.PlanRevisionReferenceKind
+Mamag.Language.PlanRevisionReferenceKind.Proposal = 0 -> Mamag.Language.PlanRevisionReferenceKind
+Mamag.Language.PlanRevisionReferenceKind.Reason = 1 -> Mamag.Language.PlanRevisionReferenceKind
+Mamag.Language.PlanRevisionSemantics
+Mamag.Language.PlanRevisionSemantics.AcceptanceCriteria.get -> Mamag.Language.ContentDigest!
+Mamag.Language.PlanRevisionSemantics.AcceptanceCriteria.init -> void
+Mamag.Language.PlanRevisionSemantics.Objective.get -> Mamag.Language.ContentDigest!
+Mamag.Language.PlanRevisionSemantics.Objective.init -> void
+Mamag.Language.PlanRevisionSemantics.PlanRevisionSemantics(Mamag.Language.ContentDigest! Objective, Mamag.Language.ContentDigest! AcceptanceCriteria, Mamag.Language.ContentDigest! ValidationRequirements) -> void
+Mamag.Language.PlanRevisionSemantics.ValidationRequirements.get -> Mamag.Language.ContentDigest!
+Mamag.Language.PlanRevisionSemantics.ValidationRequirements.init -> void
+const Mamag.Language.PlanRevisionDocument.EnvelopeVersion = "fuwen-revision/v1" -> string!
+const Mamag.Language.PlanRevisionDocument.MaximumCanonicalBytes = 262144 -> int
+const Mamag.Language.PlanRevisionDocument.MaximumReferences = 64 -> int
+static Mamag.Language.PlanRevisionDocument.Create(Mamag.Language.WorkflowDefinitionDocument! definition, string! planRevisionId, string? parentRevisionId, Mamag.Language.PlanRevisionSemantics! semantics, System.Collections.Generic.IEnumerable<Mamag.Language.PlanRevisionReference!>? references = null) -> Mamag.Language.PlanRevisionDocument!
+static Mamag.Language.PlanRevisionDocument.LoadVerified(string! envelopeFingerprint, System.ReadOnlySpan<byte> persistedBytes) -> Mamag.Language.PlanRevisionDocument!
+static Mamag.Language.PlanRevisionDocument.ValidateEnvelopeFingerprint(string! envelopeFingerprint) -> void
+Mamag.Language.PlanRevisionDocument.ReadEnvelope() -> Mamag.Language.PlanRevisionEnvelope!
+Mamag.Language.IPlanRevisionStore
+Mamag.Language.IPlanRevisionStore.ReadAsync(string! planRevisionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.PlanRevisionDocument?>
+Mamag.Language.IPlanRevisionStore.StoreAsync(Mamag.Language.PlanRevisionDocument! revision, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.PlanRevisionWriteDisposition>
+Mamag.Language.InMemoryPlanRevisionStore
+Mamag.Language.InMemoryPlanRevisionStore.InMemoryPlanRevisionStore() -> void
+Mamag.Language.InMemoryPlanRevisionStore.ReadAsync(string! planRevisionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.PlanRevisionDocument?>
+Mamag.Language.InMemoryPlanRevisionStore.StoreAsync(Mamag.Language.PlanRevisionDocument! revision, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.PlanRevisionWriteDisposition>
+Mamag.Language.PlanRevisionConflictException
+Mamag.Language.PlanRevisionConflictException.PlanRevisionConflictException(string! planRevisionId) -> void
+Mamag.Language.PlanRevisionWriteDisposition
+Mamag.Language.PlanRevisionWriteDisposition.AlreadyExists = 1 -> Mamag.Language.PlanRevisionWriteDisposition
+Mamag.Language.PlanRevisionWriteDisposition.Created = 0 -> Mamag.Language.PlanRevisionWriteDisposition
+Mamag.Language.PlanChange
+Mamag.Language.PlanChange.Kind.get -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChange.Kind.init -> void
+Mamag.Language.PlanChange.PlanChange(string? StructuralPath, Mamag.Language.PlanChangeKind Kind) -> void
+Mamag.Language.PlanChange.StructuralPath.get -> string?
+Mamag.Language.PlanChange.StructuralPath.init -> void
+Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.AcceptanceCriteriaChanged = 6 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.Added = 1 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.Changed = 3 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.DependencyChanged = 4 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.ObjectiveChanged = 5 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.Removed = 2 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.Unchanged = 0 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanChangeKind.ValidationRequirementChanged = 7 -> Mamag.Language.PlanChangeKind
+Mamag.Language.PlanRevisionComparer
+Mamag.Language.PlanRevisionComparison
+Mamag.Language.PlanRevisionComparison.Changes.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.PlanChange!>!
+Mamag.Language.PlanRevisionComparison.ExecutionFingerprintEqual.get -> bool
+Mamag.Language.PlanRevisionComparison.PlanRevisionComparison(bool executionFingerprintEqual, System.Collections.Generic.IReadOnlyList<Mamag.Language.PlanChange!>! changes) -> void
+static Mamag.Language.PlanRevisionComparer.Compare(Mamag.Language.PlanRevisionDocument! beforeRevision, Mamag.Language.WorkflowDefinitionDocument! beforeDefinition, Mamag.Language.PlanRevisionDocument! afterRevision, Mamag.Language.WorkflowDefinitionDocument! afterDefinition) -> Mamag.Language.PlanRevisionComparison!
+Mamag.Language.ExecutionInvocation
+const Mamag.Language.ExecutionInvocation.MaximumPathUtf8Bytes = 1024 -> int
+const Mamag.Language.ExecutionInvocation.MaximumStepRevisionUtf8Bytes = 512 -> int
+const Mamag.Language.ExecutionInvocation.OperationKeyVersion = "fuwen-operation/v1" -> string!
+Mamag.Language.ExecutionInvocation.EffectiveRequestFingerprint.get -> string!
+Mamag.Language.ExecutionInvocation.ExecutionFingerprint.get -> string!
+Mamag.Language.ExecutionInvocation.OperationKey.get -> string!
+Mamag.Language.ExecutionInvocation.RuntimePath.get -> string!
+Mamag.Language.ExecutionInvocation.StepRevision.get -> string!
+Mamag.Language.ExecutionInvocation.StructuralPath.get -> string!
+Mamag.Language.RuntimeArgument
+const Mamag.Language.RuntimeArgument.MaximumNameUtf8Bytes = 256 -> int
+Mamag.Language.RuntimeArgument.RuntimeArgument(string! name, Mamag.Language.RuntimeValue! value) -> void
+Mamag.Language.RuntimeArgument.Name.get -> string!
+Mamag.Language.RuntimeArgument.Value.get -> Mamag.Language.RuntimeValue!
+Mamag.Language.ExecutionRequest
+const Mamag.Language.ExecutionRequest.MaximumArguments = 256 -> int
+Mamag.Language.ExecutionRequest.Arguments.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.RuntimeArgument!>!
+Mamag.Language.ExecutionRequest.Invocation.get -> Mamag.Language.ExecutionInvocation!
+Mamag.Language.ActivityExecutionRequest
+Mamag.Language.ActivityExecutionRequest.Activity.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.ContextExecutionRequest
+Mamag.Language.ContextExecutionRequest.Provider.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceContextInput
+const Mamag.Language.InferenceContextInput.MaximumNameUtf8Bytes = 256 -> int
+Mamag.Language.InferenceContextInput.ContextSnapshot.get -> Mamag.Language.ContextSnapshotReference!
+Mamag.Language.InferenceContextInput.Name.get -> string!
+Mamag.Language.InferenceContextInput.SnapshotReference.get -> Mamag.Language.ContextSnapshotReference!
+Mamag.Language.InferenceContextInput.Value.get -> Mamag.Language.RuntimeValue!
+Mamag.Language.InferenceExecutionRequest
+const Mamag.Language.InferenceExecutionRequest.MaximumContextInputs = 256 -> int
+Mamag.Language.InferenceExecutionRequest.Context.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceContextInput!>!
+Mamag.Language.InferenceExecutionRequest.ContextInputs.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceContextInput!>!
+Mamag.Language.InferenceExecutionRequest.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceExecutionRequest.PromptTemplate.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.InferenceExecutionRequest.Prompt.get -> Mamag.Language.PromptDefinition?
+Mamag.Language.InferenceExecutionRequest.RenderedPrompt.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.RenderedPromptMessage!>?
+Mamag.Language.RenderedPromptMessage
+Mamag.Language.RenderedPromptMessage.RenderedPromptMessage(Mamag.Language.PromptMessageRole Role, string! Text) -> void
+Mamag.Language.RenderedPromptMessage.Role.get -> Mamag.Language.PromptMessageRole
+Mamag.Language.RenderedPromptMessage.Role.init -> void
+Mamag.Language.RenderedPromptMessage.Text.get -> string!
+Mamag.Language.RenderedPromptMessage.Text.init -> void
+Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionRetryDisposition
+Mamag.Language.ExecutionRetryDisposition.InfrastructureOnly = 1 -> Mamag.Language.ExecutionRetryDisposition
+Mamag.Language.ExecutionRetryDisposition.Never = 0 -> Mamag.Language.ExecutionRetryDisposition
+Mamag.Language.ExecutionFailure
+const Mamag.Language.ExecutionFailure.MaximumMessageUtf8Bytes = 4096 -> int
+const Mamag.Language.ExecutionFailure.MaximumProviderCodeUtf8Bytes = 256 -> int
+Mamag.Language.ExecutionFailure.Kind.get -> Mamag.Language.ExecutionFailureKind
+Mamag.Language.ExecutionFailure.MayHaveCommittedEffect.get -> bool
+Mamag.Language.ExecutionFailure.Message.get -> string!
+Mamag.Language.ExecutionFailure.ProviderCode.get -> string?
+Mamag.Language.ExecutionFailure.RetryDisposition.get -> Mamag.Language.ExecutionRetryDisposition
+Mamag.Language.ExecutionObservationKind
+Mamag.Language.ExecutionObservationKind.Failed = 2 -> Mamag.Language.ExecutionObservationKind
+Mamag.Language.ExecutionObservationKind.Requested = 0 -> Mamag.Language.ExecutionObservationKind
+Mamag.Language.ExecutionObservationKind.Succeeded = 1 -> Mamag.Language.ExecutionObservationKind
+Mamag.Language.ExecutionObservation
+Mamag.Language.ExecutionObservation.ExecutionObservation(Mamag.Language.ExecutionInvocation! invocation, Mamag.Language.ExecutionObservationKind kind) -> void
+Mamag.Language.ExecutionObservation.Invocation.get -> Mamag.Language.ExecutionInvocation!
+Mamag.Language.ExecutionObservation.Kind.get -> Mamag.Language.ExecutionObservationKind
+Mamag.Language.ExecutionResult
+Mamag.Language.ExecutionResult.Failure.get -> Mamag.Language.ExecutionFailure?
+Mamag.Language.ExecutionResult.IsSuccess.get -> bool
+Mamag.Language.ExecutionResult.Output.get -> Mamag.Language.RuntimeValue?
+Mamag.Language.ExecutionResult.Publications.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>!
+Mamag.Language.ActivityExecutionResult
+Mamag.Language.ActivityExecutionResult.ActivityExecutionResult(Mamag.Language.ExecutionFailure! failure) -> void
+Mamag.Language.ActivityExecutionResult.ActivityExecutionResult(Mamag.Language.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>? publications = null) -> void
+static Mamag.Language.ActivityExecutionResult.Failed(Mamag.Language.ExecutionFailure! failure) -> Mamag.Language.ActivityExecutionResult!
+static Mamag.Language.ActivityExecutionResult.Succeeded(Mamag.Language.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>? publications = null) -> Mamag.Language.ActivityExecutionResult!
+Mamag.Language.ContextExecutionResult
+Mamag.Language.ContextExecutionResult.ContextExecutionResult(Mamag.Language.ExecutionFailure! failure) -> void
+Mamag.Language.ContextExecutionResult.ContextSnapshot.get -> Mamag.Language.ContextSnapshotReference?
+static Mamag.Language.ContextExecutionResult.Failed(Mamag.Language.ExecutionFailure! failure) -> Mamag.Language.ContextExecutionResult!
+Mamag.Language.InferenceExecutionResult
+Mamag.Language.IActivityExecutor
+Mamag.Language.IActivityExecutor.ExecuteAsync(Mamag.Language.ActivityExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.ActivityExecutionResult!>
+Mamag.Language.IContextProvider
+Mamag.Language.IContextProvider.ExecuteAsync(Mamag.Language.ContextExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.ContextExecutionResult!>
+Mamag.Language.IInferenceExecutor
+Mamag.Language.IInferenceExecutor.ExecuteAsync(Mamag.Language.InferenceExecutionRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceExecutionResult!>
+Mamag.Language.IInferenceExecutorPreflight
+Mamag.Language.IInferenceExecutorPreflight.Preflight(Mamag.Language.InferenceExecutionRequirement! requirement) -> Mamag.Language.ExecutionFailure?
+Mamag.Language.InferenceExecutionRequirement
+Mamag.Language.InferenceExecutionRequirement.InferenceExecutionRequirement(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, string? promptDigest, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? tools = null, bool hasContextInputs = false) -> void
+Mamag.Language.InferenceExecutionRequirement.HasContextInputs.get -> bool
+Mamag.Language.InferenceExecutionRequirement.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceExecutionRequirement.PromptTemplate.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.InferenceExecutionRequirement.PromptDigest.get -> string?
+Mamag.Language.InferenceExecutionRequirement.Tools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>!
+Mamag.Language.InferenceContextDeliveryEvidence
+Mamag.Language.InferenceContextDeliveryEvidence.InferenceContextDeliveryEvidence(string! name, Mamag.Language.ContextSnapshotReference! contextSnapshot) -> void
+Mamag.Language.InferenceContextDeliveryEvidence.ContextSnapshot.get -> Mamag.Language.ContextSnapshotReference!
+Mamag.Language.InferenceContextDeliveryEvidence.Name.get -> string!
+Mamag.Language.InferenceExecutionEvidence
+const Mamag.Language.InferenceExecutionEvidence.MaximumAttempts = 32 -> int
+const Mamag.Language.InferenceExecutionEvidence.MaximumDiagnosticUtf8Bytes = 1024 -> int
+const Mamag.Language.InferenceExecutionEvidence.MaximumIdentityUtf8Bytes = 256 -> int
+Mamag.Language.InferenceExecutionEvidence.InferenceExecutionEvidence(Mamag.Language.DescriptorReference! profile, Mamag.Language.DescriptorReference? promptTemplate, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceAttemptEvidence!>! attempts, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, bool wasRepaired = false, int repairAttempts = 0, string? repairStrategy = null, string? policyRevision = null, string? routingPolicyRevision = null, long? durationMilliseconds = null, Mamag.Language.InferenceModality modality = Mamag.Language.InferenceModality.StructuredText, Mamag.Language.InferenceCostEvidence? cost = null, string? promptDigest = null, string? renderedPromptDigest = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>? admittedTools = null, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceContextDeliveryEvidence!>? contextInputs = null, Mamag.Language.ContentDigest? contextPayloadDigest = null, int? contextPayloadUtf8Bytes = null, string? contextDeliveryPolicyRevision = null) -> void
+Mamag.Language.InferenceExecutionEvidence.AdmittedTools.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.DescriptorReference!>?
+Mamag.Language.InferenceExecutionEvidence.Attempts.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceAttemptEvidence!>!
+Mamag.Language.InferenceExecutionEvidence.CompletionTokens.get -> int?
+Mamag.Language.InferenceExecutionEvidence.ContextDeliveryPolicyRevision.get -> string?
+Mamag.Language.InferenceExecutionEvidence.ContextInputs.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceContextDeliveryEvidence!>!
+Mamag.Language.InferenceExecutionEvidence.ContextPayloadDigest.get -> Mamag.Language.ContentDigest?
+Mamag.Language.InferenceExecutionEvidence.ContextPayloadUtf8Bytes.get -> int?
+Mamag.Language.InferenceExecutionEvidence.Cost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceExecutionEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceExecutionEvidence.Modality.get -> Mamag.Language.InferenceModality
+Mamag.Language.InferenceExecutionEvidence.PolicyRevision.get -> string?
+Mamag.Language.InferenceExecutionEvidence.PromptTemplate.get -> Mamag.Language.DescriptorReference?
+Mamag.Language.InferenceExecutionEvidence.PromptDigest.get -> string?
+Mamag.Language.InferenceExecutionEvidence.RenderedPromptDigest.get -> string?
+Mamag.Language.InferenceExecutionEvidence.PromptTokens.get -> int?
+Mamag.Language.InferenceExecutionEvidence.Profile.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceExecutionEvidence.RepairAttempts.get -> int
+Mamag.Language.InferenceExecutionEvidence.RepairStrategy.get -> string?
+Mamag.Language.InferenceExecutionEvidence.RoutingPolicyRevision.get -> string?
+Mamag.Language.InferenceExecutionEvidence.TotalTokens.get -> int?
+Mamag.Language.InferenceExecutionEvidence.WasRepaired.get -> bool
+Mamag.Language.InferenceModality
+Mamag.Language.InferenceModality.Audio = 3 -> Mamag.Language.InferenceModality
+Mamag.Language.InferenceModality.Image = 1 -> Mamag.Language.InferenceModality
+Mamag.Language.InferenceModality.StructuredText = 0 -> Mamag.Language.InferenceModality
+Mamag.Language.InferenceModality.Video = 2 -> Mamag.Language.InferenceModality
+Mamag.Language.InferenceCostEvidence
+Mamag.Language.InferenceCostEvidence.InferenceCostEvidence(string! currencyCode, long amountMicrounits, bool isEstimated, string? pricingRevision = null) -> void
+Mamag.Language.InferenceCostEvidence.AmountMicrounits.get -> long
+Mamag.Language.InferenceCostEvidence.CurrencyCode.get -> string!
+Mamag.Language.InferenceCostEvidence.IsEstimated.get -> bool
+Mamag.Language.InferenceCostEvidence.PricingRevision.get -> string?
+Mamag.Language.InferenceAttemptEvidence
+Mamag.Language.InferenceAttemptEvidence.InferenceAttemptEvidence(int attempt, string! provider, string! model, string? endpointId, bool succeeded, string? failureCode = null, string? failureMessage = null, int? promptTokens = null, int? completionTokens = null, int? totalTokens = null, long? durationMilliseconds = null, Mamag.Language.InferenceCostEvidence? cost = null) -> void
+Mamag.Language.InferenceAttemptEvidence.Attempt.get -> int
+Mamag.Language.InferenceAttemptEvidence.EndpointId.get -> string?
+Mamag.Language.InferenceAttemptEvidence.FailureCode.get -> string?
+Mamag.Language.InferenceAttemptEvidence.FailureMessage.get -> string?
+Mamag.Language.InferenceAttemptEvidence.CompletionTokens.get -> int?
+Mamag.Language.InferenceAttemptEvidence.Cost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceAttemptEvidence.DurationMilliseconds.get -> long?
+Mamag.Language.InferenceAttemptEvidence.Model.get -> string!
+Mamag.Language.InferenceAttemptEvidence.Provider.get -> string!
+Mamag.Language.InferenceAttemptEvidence.PromptTokens.get -> int?
+Mamag.Language.InferenceAttemptEvidence.Succeeded.get -> bool
+Mamag.Language.InferenceAttemptEvidence.TotalTokens.get -> int?
+Mamag.Language.InferenceExecutionResult.InferenceExecutionResult(Mamag.Language.ExecutionFailure! failure, Mamag.Language.InferenceExecutionEvidence? evidence = null) -> void
+Mamag.Language.InferenceExecutionResult.InferenceExecutionResult(Mamag.Language.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>? publications = null, Mamag.Language.InferenceExecutionEvidence? evidence = null) -> void
+Mamag.Language.InferenceExecutionResult.Evidence.get -> Mamag.Language.InferenceExecutionEvidence?
+static Mamag.Language.InferenceExecutionResult.Failed(Mamag.Language.ExecutionFailure! failure, Mamag.Language.InferenceExecutionEvidence? evidence = null) -> Mamag.Language.InferenceExecutionResult!
+static Mamag.Language.InferenceExecutionResult.Succeeded(Mamag.Language.RuntimeValue! output, System.Collections.Generic.IReadOnlyList<Mamag.Language.ArtifactPublicationReceipt!>? publications = null, Mamag.Language.InferenceExecutionEvidence? evidence = null) -> Mamag.Language.InferenceExecutionResult!
+Mamag.Language.IExecutionObserver
+Mamag.Language.IExecutionObserver.ObserveAsync(Mamag.Language.ExecutionObservation! observation, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.IInferenceProtectedPayloadStore
+Mamag.Language.IInferenceProtectedPayloadStore.GetAsync(Mamag.Language.InferenceProtectedPayloadReadRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.ReadOnlyMemory<byte>?>
+Mamag.Language.IInferenceProtectedPayloadStore.PutAsync(Mamag.Language.InferenceProtectedPayloadWriteRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.ProtectedPayloadReference!>
+Mamag.Language.InferenceProtectedPayloadReadRequest
+Mamag.Language.InferenceProtectedPayloadReadRequest.InferenceProtectedPayloadReadRequest(string! interactionId, string! scope, Mamag.Language.DescriptorReference! tool, Mamag.Language.ProtectedPayloadReference! payload) -> void
+Mamag.Language.InferenceProtectedPayloadReadRequest.InteractionId.get -> string!
+Mamag.Language.InferenceProtectedPayloadReadRequest.Payload.get -> Mamag.Language.ProtectedPayloadReference!
+Mamag.Language.InferenceProtectedPayloadReadRequest.Scope.get -> string!
+Mamag.Language.InferenceProtectedPayloadReadRequest.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.InferenceProtectedPayloadWriteRequest
+Mamag.Language.InferenceProtectedPayloadWriteRequest.InferenceProtectedPayloadWriteRequest(string! interactionId, string! scope, Mamag.Language.DescriptorReference! tool, string! operationKey, System.ReadOnlyMemory<byte> content) -> void
+Mamag.Language.InferenceProtectedPayloadWriteRequest.Content.get -> System.ReadOnlyMemory<byte>
+Mamag.Language.InferenceProtectedPayloadWriteRequest.InteractionId.get -> string!
+Mamag.Language.InferenceProtectedPayloadWriteRequest.OperationKey.get -> string!
+Mamag.Language.InferenceProtectedPayloadWriteRequest.Scope.get -> string!
+Mamag.Language.InferenceProtectedPayloadWriteRequest.Tool.get -> Mamag.Language.DescriptorReference!
+Mamag.Language.IInferenceTurnBudgetAuthority
+Mamag.Language.IInferenceTurnBudgetAuthority.QuoteMaximumAsync(Mamag.Language.InferenceTurnRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.InferenceTurnBudgetQuote!>
+Mamag.Language.InferenceTurnBudgetQuote
+Mamag.Language.InferenceTurnBudgetQuote.BindingRevision.get -> string!
+Mamag.Language.InferenceTurnBudgetQuote.InferenceTurnBudgetQuote(string! bindingRevision, long? maximumPromptTokens, long? maximumCompletionTokens, long? maximumTotalTokens, Mamag.Language.InferenceCostEvidence? maximumCost = null) -> void
+Mamag.Language.InferenceTurnBudgetQuote.MaximumCompletionTokens.get -> long?
+Mamag.Language.InferenceTurnBudgetQuote.MaximumCost.get -> Mamag.Language.InferenceCostEvidence?
+Mamag.Language.InferenceTurnBudgetQuote.MaximumPromptTokens.get -> long?
+Mamag.Language.InferenceTurnBudgetQuote.MaximumTotalTokens.get -> long?
+Mamag.Language.InferenceTurnFailureException
+Mamag.Language.InferenceTurnFailureException.Failure.get -> Mamag.Language.ExecutionFailure!
+Mamag.Language.InferenceTurnFailureException.InferenceTurnFailureException(Mamag.Language.ExecutionFailure! failure) -> void
+Mamag.Language.InferenceTurnRequest.BudgetEnforcement.get -> Mamag.Language.InferenceBudgetEnforcement
+Mamag.Language.InferenceTurnRequest.InferenceTurnRequest(Mamag.Language.InferenceBudgetEnforcement budgetEnforcement, string! interactionId, int turnOrdinal, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceConversationMessage!>! conversation, System.Collections.Generic.IReadOnlyList<Mamag.Language.InferenceToolRequirement!>! visibleTools, Mamag.Language.InferenceLimitSet? remainingLimits = null, int? maximumNewToolCalls = null, int? maxCompletionTokens = null, int? timeoutSeconds = null) -> void
+const Mamag.Language.FuwenContracts.SelectionIrVersion = "fuwen-ir/v5-selection" -> string!
+Mamag.Language.FanOutNode.Selection.get -> Mamag.Language.FanOutSelection?
+Mamag.Language.FanOutNode.Selection.init -> void
+Mamag.Language.FanOutSelection
+Mamag.Language.FanOutSelection.Epoch.get -> Mamag.Language.Binding!
+Mamag.Language.FanOutSelection.Epoch.init -> void
+Mamag.Language.FanOutSelection.ReplacesEpoch.get -> Mamag.Language.Binding!
+Mamag.Language.FanOutSelection.ReplacesEpoch.init -> void
+Mamag.Language.FanOutSelection.MaximumEpochs.get -> int
+Mamag.Language.FanOutSelection.MaximumEpochs.init -> void
+Mamag.Language.FanOutSelection.FanOutSelection(Mamag.Language.Binding! Epoch, Mamag.Language.Binding! ReplacesEpoch, int MaximumEpochs) -> void
+const Mamag.Language.FuwenContracts.RunScopedDynamicsIrVersion = "fuwen-ir/v6-run-scoped-dynamics" -> string!
+Mamag.Language.WorkflowPlan.ExpandedGroupScopes.get -> bool
+Mamag.Language.WorkflowPlan.ExpandedGroupScopes.init -> void
+Mamag.Language.WorkflowPlan.UsesExpandedGroupScopes.get -> bool

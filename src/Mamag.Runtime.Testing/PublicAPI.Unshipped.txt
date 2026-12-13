@@ -1,0 +1,13 @@
+#nullable enable
+override Mamag.Runtime.Testing.TestTimeProvider.CreateTimer(System.Threading.TimerCallback! callback, object? state, System.TimeSpan dueTime, System.TimeSpan period) -> System.Threading.ITimer!
+override Mamag.Runtime.Testing.TestTimeProvider.GetTimestamp() -> long
+override Mamag.Runtime.Testing.TestTimeProvider.GetUtcNow() -> System.DateTimeOffset
+override Mamag.Runtime.Testing.TestTimeProvider.TimestampFrequency.get -> long
+Mamag.Runtime.Testing.TestTimeProvider
+Mamag.Runtime.Testing.TestTimeProvider.Advance(System.TimeSpan delta) -> void
+Mamag.Runtime.Testing.TestTimeProvider.TestTimeProvider(System.DateTimeOffset utcNow) -> void
+Mamag.Runtime.Testing.WorkflowConformanceCapability.IdempotentAdministration = 8 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Loops = 9 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.ZhinuTestHost.AdvanceToNextDurableTimerAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.TimeSpan?>!
+Mamag.Runtime.Testing.ZhinuTestHost.Clock.get -> Mamag.Runtime.Testing.TestTimeProvider?
+Mamag.Runtime.Testing.ZhinuTestHost.RunUntilBlockedAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.BlockedRun!>!

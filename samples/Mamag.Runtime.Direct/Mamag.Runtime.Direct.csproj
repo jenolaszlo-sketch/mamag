@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <IsPackable>false</IsPackable>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Mamag.Runtime/Mamag.Runtime.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+  </ItemGroup>
+</Project>

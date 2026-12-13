@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Language</PackageId>
+    <Title>Mamag Language</Title>
+    <Description>Provider-neutral typed contracts and immutable executable plans for artifact-driven AI workflows.</Description>
+    <PackageTags>workflow;dsl;compiler;artifacts;ai;automation;typed</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PublicApiAnalyzerEnabled>true</PublicApiAnalyzerEnabled>
+    <IsMamagLanguagePackage>true</IsMamagLanguagePackage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Mamag.Language.Tests" />
+    <InternalsVisibleTo Include="Mamag.Language.Compiler" />
+  </ItemGroup>
+
+</Project>

@@ -19,13 +19,13 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $packageIds = @(
-    'Penghou.Zhinu',
-    'Penghou.Zhinu.Agents',
-    'Penghou.Zhinu.Hosting',
-    'Penghou.Zhinu.Hosting.AspNetCore',
-    'Penghou.Zhinu.OpenTelemetry',
-    'Penghou.Zhinu.Sqlite',
-    'Penghou.Zhinu.Testing'
+    'Mamag.Runtime',
+    'Mamag.Runtime.Agents',
+    'Mamag.Runtime.Hosting',
+    'Mamag.Runtime.Hosting.AspNetCore',
+    'Mamag.Runtime.OpenTelemetry',
+    'Mamag.Runtime.Sqlite',
+    'Mamag.Runtime.Testing'
 )
 $neutralPackageId = 'Penghou.Workflow.Abstractions'
 $neutralPackageVersion = '1.0.0'
@@ -104,7 +104,7 @@ foreach ($packageId in $packageIds) {
     }
 
     $dependencies = @($metadata.SelectNodes(".//*[local-name()='dependency']"))
-    if ($packageId -ceq 'Penghou.Zhinu') {
+    if ($packageId -ceq 'Mamag.Runtime') {
         $neutralDependencies = @($dependencies | Where-Object { $_.GetAttribute('id') -ceq $neutralPackageId })
         if ($neutralDependencies.Count -eq 0) {
             throw "Core package '$packagePath' does not depend on $neutralPackageId."
@@ -121,7 +121,7 @@ foreach ($packageId in $packageIds) {
         if ($dependencyId -match '(?i)Penghou\.Hufu') {
             throw "Forbidden Hufu dependency '$dependencyId' found in '$packagePath'."
         }
-        if ($dependencyId.StartsWith('Penghou.Zhinu', [StringComparison]::Ordinal) -and
+        if ($dependencyId.StartsWith('Mamag.Runtime', [StringComparison]::Ordinal) -and
             (Get-ExactNuspecVersion $dependency.GetAttribute('version')) -cne $PackageVersion) {
             throw "Internal dependency '$dependencyId' in '$packagePath' does not match package version '$PackageVersion'."
         }
@@ -149,13 +149,13 @@ $nugetConfig = @"
   </packageSources>
   <packageSourceMapping>
     <packageSource key="zhinu-local">
-      <package pattern="Penghou.Zhinu" />
-      <package pattern="Penghou.Zhinu.Agents" />
-      <package pattern="Penghou.Zhinu.Hosting" />
-      <package pattern="Penghou.Zhinu.Hosting.AspNetCore" />
-      <package pattern="Penghou.Zhinu.OpenTelemetry" />
-      <package pattern="Penghou.Zhinu.Sqlite" />
-      <package pattern="Penghou.Zhinu.Testing" />
+      <package pattern="Mamag.Runtime" />
+      <package pattern="Mamag.Runtime.Agents" />
+      <package pattern="Mamag.Runtime.Hosting" />
+      <package pattern="Mamag.Runtime.Hosting.AspNetCore" />
+      <package pattern="Mamag.Runtime.OpenTelemetry" />
+      <package pattern="Mamag.Runtime.Sqlite" />
+      <package pattern="Mamag.Runtime.Testing" />
     </packageSource>
     <packageSource key="nuget.org">
       <package pattern="$neutralPackageId" />
@@ -175,7 +175,7 @@ Set-Content -LiteralPath $nugetConfigPath -Value $nugetConfig -Encoding utf8
 
 $projectReferenceLines = [System.Collections.Generic.List[string]]::new()
 foreach ($packageId in $packageIds) {
-    if ($packageId -ceq 'Penghou.Zhinu.Hosting.AspNetCore') {
+    if ($packageId -ceq 'Mamag.Runtime.Hosting.AspNetCore') {
         $projectReferenceLines.Add("    <PackageReference Include=`"$packageId`" Version=`"$PackageVersion`" Condition=`"'`$(TargetFramework)' == 'net10.0'`" />")
     }
     else {
@@ -208,8 +208,8 @@ if (Select-String -LiteralPath $projectPath -Pattern '<ProjectReference\b' -Quie
 
 $program = @'
 using Penghou.Workflow.Abstractions;
-using Penghou.Zhinu;
-using Penghou.Zhinu.Sqlite;
+using Mamag.Runtime;
+using Mamag.Runtime.Sqlite;
 
 var databasePath = Path.Combine(AppContext.BaseDirectory, "closure-consumer.db");
 if (File.Exists(databasePath)) File.Delete(databasePath);
@@ -664,7 +664,7 @@ if ($assetLibraryKeys | Where-Object { $_ -match '(?i)Penghou\.Hufu' }) {
 }
 foreach ($packageId in $packageIds) {
     $entry = @($assetLibraryKeys | Where-Object { $_ -ceq "$packageId/$PackageVersion" })
-    if ($packageId -ceq 'Penghou.Zhinu.Hosting.AspNetCore') {
+    if ($packageId -ceq 'Mamag.Runtime.Hosting.AspNetCore') {
         if (-not $entry.Count) {
             # This package is referenced only on net10; it must appear in the aggregate multi-target assets.
             throw "The ASP.NET Core package '$packageId/$PackageVersion' is missing from multi-target restore assets."

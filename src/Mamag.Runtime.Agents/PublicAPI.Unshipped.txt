@@ -1,0 +1,8 @@
+#nullable enable
+Mamag.Runtime.Agents.AgentRestartMode
+Mamag.Runtime.Agents.AgentRestartMode.Fresh = 1 -> Mamag.Runtime.Agents.AgentRestartMode
+Mamag.Runtime.Agents.AgentRestartMode.Resume = 0 -> Mamag.Runtime.Agents.AgentRestartMode
+Mamag.Runtime.Agents.AgentStepOptions
+Mamag.Runtime.Agents.AgentStepOptions.RestartMode.get -> Mamag.Runtime.Agents.AgentRestartMode
+Mamag.Runtime.Agents.AgentStepOptions.RestartMode.init -> void
+static Mamag.Runtime.Agents.WorkflowContextAgentExtensions.RunAgentWorkflowAsync<TInput, TOutput>(this Mamag.Runtime.WorkflowContext! context, string! stepKey, Microsoft.Agents.AI.Workflows.Workflow! workflow, TInput input, Microsoft.Agents.AI.Workflows.Checkpointing.ICheckpointStore<System.Text.Json.JsonElement>! checkpointStore, Mamag.Runtime.Agents.AgentStepOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<TOutput>!

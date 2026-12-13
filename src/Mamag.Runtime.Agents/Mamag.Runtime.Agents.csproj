@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Runtime.Agents</PackageId>
+    <Title>Mamag Runtime Agents</Title>
+    <Authors>Mamag contributors</Authors>
+    <Description>Microsoft Agent Framework (MAF) integration for Mamag.Runtime: durable SQLite checkpoint storage and MAF graph workflows as durable Mamag steps.</Description>
+    <PackageTags>workflow;durable;agent;maf;checkpoint;sqlite</PackageTags>
+    <RepositoryUrl>https://github.com/jenolaszlo-sketch/mamag</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/jenolaszlo-sketch/mamag</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Runtime/Mamag.Runtime.csproj" />
+    <ProjectReference Include="../Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.17.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.9" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" Condition="'$(TargetFramework)' == 'net8.0'" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.401" PrivateAssets="all" Condition="'$(CI)' == 'true'" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

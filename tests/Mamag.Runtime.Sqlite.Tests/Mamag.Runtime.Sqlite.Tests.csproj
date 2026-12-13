@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="1.*" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0-pre.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.*" />
+    <PackageReference Include="FluentAssertions" Version="7.*" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.10" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Testing/Mamag.Runtime.Testing.csproj" />
+    <ProjectReference Include="../../src/Mamag.Runtime.Cli/Mamag.Runtime.Cli.csproj" />
+    <ProjectReference Include="../Mamag.Runtime.Sqlite.ProcessProbe/Mamag.Runtime.Sqlite.ProcessProbe.csproj"
+                      ReferenceOutputAssembly="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Compile Include="..\Mamag.Runtime.Sqlite.ProcessProbe\GroupForkWorkflow.cs" Link="GroupForkWorkflow.cs" />
+    <Compile Include="..\Mamag.Runtime.Sqlite.ProcessProbe\GroupNestedWorkflow.cs" Link="GroupNestedWorkflow.cs" />
+    <Compile Include="..\Mamag.Runtime.Sqlite.ProcessProbe\GroupSelectionWorkflow.cs" Link="GroupSelectionWorkflow.cs" />
+    <Compile Include="..\Mamag.Runtime.Sqlite.ProcessProbe\GroupBranchWorkflow.cs" Link="GroupBranchWorkflow.cs" />
+    <Compile Include="..\Mamag.Runtime.Sqlite.ProcessProbe\GroupChildWorkflow.cs" Link="GroupChildWorkflow.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Fixtures\zhinu-schema-v5.sql" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <PackageId>Mamag.Language.Compiler</PackageId>
+    <Title>Mamag Language Compiler</Title>
+    <Description>Resource-bounded validation and compilation for the Mamag workflow language.</Description>
+    <PackageTags>workflow;dsl;compiler;artifacts;ai;automation;typed</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <IsMamagLanguagePackage>true</IsMamagLanguagePackage>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Mamag.Language/Mamag.Language.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Mamag.Language.Compiler.Tests" />
+  </ItemGroup>
+
+</Project>

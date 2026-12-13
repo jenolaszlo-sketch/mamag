@@ -1,0 +1,42 @@
+#nullable enable
+override Mamag.Runtime.Testing.WorkflowStoreConformanceReport.ToString() -> string!
+Mamag.Runtime.Testing.IWorkflowStoreFixture
+Mamag.Runtime.Testing.IWorkflowStoreFixture.CreatePeerStore() -> Mamag.Runtime.IWorkflowStore!
+Mamag.Runtime.Testing.IWorkflowStoreFixture.Store.get -> Mamag.Runtime.IWorkflowStore!
+Mamag.Runtime.Testing.IWorkflowStoreFixture.TimeProvider.get -> System.TimeProvider!
+Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Artifacts = 5 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Children = 6 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Concurrency = 1 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Core = 0 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Fencing = 2 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Recovery = 3 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Signals = 4 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceCapability.Transactions = 7 -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Capability.get -> Mamag.Runtime.Testing.WorkflowConformanceCapability
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Capability.init -> void
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Error.get -> System.Exception?
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Error.init -> void
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Passed.get -> bool
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.Passed.init -> void
+Mamag.Runtime.Testing.WorkflowConformanceGroupResult.WorkflowConformanceGroupResult(Mamag.Runtime.Testing.WorkflowConformanceCapability Capability, bool Passed, System.Exception? Error) -> void
+Mamag.Runtime.Testing.WorkflowStoreConformance
+Mamag.Runtime.Testing.WorkflowStoreConformanceReport
+Mamag.Runtime.Testing.WorkflowStoreConformanceReport.AllPassed.get -> bool
+Mamag.Runtime.Testing.WorkflowStoreConformanceReport.FailedGroups.get -> System.Collections.Generic.IEnumerable<Mamag.Runtime.Testing.WorkflowConformanceGroupResult!>!
+Mamag.Runtime.Testing.WorkflowStoreConformanceReport.Groups.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.Testing.WorkflowConformanceGroupResult!>!
+Mamag.Runtime.Testing.WorkflowStoreConformanceReport.Groups.init -> void
+Mamag.Runtime.Testing.WorkflowStoreConformanceSuite
+Mamag.Runtime.Testing.ZhinuTestHost
+Mamag.Runtime.Testing.ZhinuTestHost.CrashAndReopen(Mamag.Runtime.WorkflowRegistry! registry) -> Mamag.Runtime.WorkflowEngine!
+Mamag.Runtime.Testing.ZhinuTestHost.DisposeAsync() -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.Testing.ZhinuTestHost.Engine.get -> Mamag.Runtime.WorkflowEngine!
+Mamag.Runtime.Testing.ZhinuTestHost.RunUntilIdleAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.Testing.ZhinuTestHost.Store.get -> Mamag.Runtime.Sqlite.SqliteWorkflowStore!
+Mamag.Runtime.Testing.ZhinuTestHost.TimeProvider.get -> System.TimeProvider!
+Mamag.Runtime.Testing.ZhinuTestHost.WaitForStateAsync(System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<bool>>! condition, System.TimeSpan timeout, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.Testing.ZhinuTestHost.ZhinuTestHost(Mamag.Runtime.WorkflowRegistry! registry, System.Action<Mamag.Runtime.ZhinuOptions!>? configure = null, System.TimeProvider? timeProvider = null) -> void
+static Mamag.Runtime.Testing.WorkflowStoreConformance.VerifyArtifactRoundTripAsync(Mamag.Runtime.IWorkflowStore! store, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Mamag.Runtime.Testing.WorkflowStoreConformance.VerifyRunRoundTripAsync(Mamag.Runtime.IWorkflowStore! store, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Mamag.Runtime.Testing.WorkflowStoreConformanceSuite.VerifyAsync(Mamag.Runtime.Testing.IWorkflowStoreFixture! fixture, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.Testing.WorkflowStoreConformanceReport!>!

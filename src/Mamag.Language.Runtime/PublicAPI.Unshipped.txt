@@ -1,0 +1,138 @@
+#nullable enable
+Mamag.Language.Runtime.FuwenZhinuWorkflowFactory.CreateGroupedAsync(string! name, string! version, Mamag.Language.Compiler.GroupedWorkflowAdmissionResult! admission, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration!>
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.GroupedDefinition.get -> Mamag.Language.GroupedWorkflowDefinitionDocument?
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.SqliteInferenceBudgetLedger(string! databasePath) -> void
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.ReserveAsync(Mamag.Language.Runtime.InferenceBudgetReservationRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Runtime.InferenceBudgetReservationDecision>
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.SettleAsync(string! interactionId, string! operationId, Mamag.Language.InferenceTurnUsage! actual, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.StoreIdentity.get -> string!
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.RetainUncertainAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.ReleaseProvenUnusedAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.SqliteInferenceBudgetLedger.FinalizeAsync(string! interactionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.FuwenZhinuAdapterException
+Mamag.Language.Runtime.FuwenZhinuAdapterException.FuwenZhinuAdapterException(string! message) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionException
+Mamag.Language.Runtime.FuwenZhinuExecutionException.Failure.get -> Mamag.Language.ExecutionFailure?
+Mamag.Language.Runtime.FuwenZhinuExecutionException.FuwenZhinuExecutionException(Mamag.Language.ExecutionFailure! failure) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionException.FuwenZhinuExecutionException(string! message) -> void
+Mamag.Language.Runtime.FuwenZhinuAdmissionException
+Mamag.Language.Runtime.FuwenZhinuAdmissionException.FuwenZhinuAdmissionException(string! message) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.EvidenceSink.get -> Mamag.Language.IInferenceEvidenceSink?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Mamag.Language.IActivityExecutor! activityExecutor, Mamag.Language.IContextProvider! contextProvider, Mamag.Language.IInferenceExecutor! inferenceExecutor, Mamag.Language.IExecutionObserver? observer, Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options! options, Mamag.Language.IInferenceTurnExecutor? turnExecutor = null, Mamag.Language.IInferenceReadToolExecutor? readToolExecutor = null, Mamag.Language.InferenceLimitSet? inferenceHostCeilings = null, Mamag.Language.IInferenceEvidenceSink? evidenceSink = null) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Mamag.Language.IActivityExecutor! activityExecutor, Mamag.Language.IContextProvider! contextProvider, Mamag.Language.IInferenceExecutor! inferenceExecutor, Mamag.Language.IExecutionObserver? observer, Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options! options, Mamag.Language.IInferenceTurnExecutor? turnExecutor, Mamag.Language.IInferenceReadToolExecutor? readToolExecutor, Mamag.Language.InferenceLimitSet? inferenceHostCeilings, Mamag.Language.IInferenceEvidenceSink? evidenceSink, Mamag.Language.IInferenceProtectedPayloadStore? protectedPayloadStore) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.ProtectedPayloadStore.get -> Mamag.Language.IInferenceProtectedPayloadStore?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.InferenceHostCeilings.get -> Mamag.Language.InferenceLimitSet?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.ReadToolExecutor.get -> Mamag.Language.IInferenceReadToolExecutor?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.TurnExecutor.get -> Mamag.Language.IInferenceTurnExecutor?
+Mamag.Language.Runtime.FuwenZhinuProviderRuntimeIdentity
+Mamag.Language.Runtime.FuwenZhinuProviderRuntimeIdentity.CatalogueSnapshotRevision.get -> string!
+Mamag.Language.Runtime.FuwenZhinuProviderRuntimeIdentity.FuwenZhinuProviderRuntimeIdentity(string! catalogueSnapshotRevision, string! resolvedDescriptorSetFingerprint) -> void
+Mamag.Language.Runtime.FuwenZhinuProviderRuntimeIdentity.ResolvedDescriptorSetFingerprint.get -> string!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.ActivityExecutor.get -> Mamag.Language.IActivityExecutor!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.ContextProvider.get -> Mamag.Language.IContextProvider!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Mamag.Language.IActivityExecutor! activityExecutor, Mamag.Language.IContextProvider! contextProvider, Mamag.Language.IInferenceExecutor! inferenceExecutor) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.FuwenZhinuExecutionPorts(Mamag.Language.IActivityExecutor! activityExecutor, Mamag.Language.IContextProvider! contextProvider, Mamag.Language.IInferenceExecutor! inferenceExecutor, Mamag.Language.IExecutionObserver? observer) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.InferenceExecutor.get -> Mamag.Language.IInferenceExecutor!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Observer.get -> Mamag.Language.IExecutionObserver?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.PriorExecutionFingerprints.get -> System.Collections.Generic.IReadOnlySet<string!>!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.PriorExecutionFingerprints.init -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.ExecutionOptions.get -> Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options
+const Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options.MaximumAllowedInfrastructureAttempts = 8 -> int
+const Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options.MaximumAllowedFanOutConcurrency = 256 -> int
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options.Options(int maximumInfrastructureAttempts = 1, int maximumFanOutConcurrency = 32) -> void
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options.MaximumInfrastructureAttempts.get -> int
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.Options.MaximumFanOutConcurrency.get -> int
+Mamag.Language.Runtime.FuwenZhinuWorkflowFactory
+Mamag.Language.Runtime.FuwenZhinuWorkflowFactory.CreateAsync(string! name, string! version, Mamag.Language.Compiler.WorkflowAdmissionResult! admission, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration!>
+Mamag.Language.Runtime.FuwenZhinuWorkflowFactory.FuwenZhinuWorkflowFactory(Mamag.Language.IWorkflowDefinitionStore! definitionStore, Mamag.Language.Runtime.IFuwenZhinuProviderRuntimeIdentity! providerRuntimeIdentity) -> void
+Mamag.Language.Runtime.FuwenZhinuWorkflowFactory.FuwenZhinuWorkflowFactory(Mamag.Language.IWorkflowDefinitionStore! definitionStore, Mamag.Language.Runtime.IFuwenZhinuProviderRuntimeIdentity! providerRuntimeIdentity, Mamag.Language.Runtime.FuwenZhinuExecutionPorts! executionPorts) -> void
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.Definition.get -> Mamag.Language.WorkflowDefinitionDocument!
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.ExecutionPorts.get -> Mamag.Language.Runtime.FuwenZhinuExecutionPorts?
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.Name.get -> string!
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.Register(Mamag.Runtime.WorkflowRegistry! registry) -> Mamag.Runtime.WorkflowRegistry!
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.Version.get -> string!
+Mamag.Language.Runtime.FuwenZhinuWorkflowRegistration.ZhinuRegistration.get -> Mamag.Runtime.WorkflowRegistration<System.Text.Json.JsonElement, System.Text.Json.JsonElement>!
+Mamag.Language.Runtime.IFuwenZhinuProviderRuntimeIdentity
+Mamag.Language.Runtime.IFuwenZhinuProviderRuntimeIdentity.CatalogueSnapshotRevision.get -> string!
+Mamag.Language.Runtime.IFuwenZhinuProviderRuntimeIdentity.ResolvedDescriptorSetFingerprint.get -> string!
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.BudgetLedger.get -> Mamag.Language.Runtime.IInferenceBudgetLedger?
+Mamag.Language.Runtime.FuwenZhinuExecutionPorts.BudgetLedger.init -> void
+Mamag.Language.Runtime.IInferenceBudgetLedger
+Mamag.Language.Runtime.IInferenceBudgetLedger.StoreIdentity.get -> string!
+Mamag.Language.Runtime.IInferenceBudgetLedger.FinalizeAsync(string! interactionId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.IInferenceBudgetLedger.ReleaseProvenUnusedAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.IInferenceBudgetLedger.ReserveAsync(Mamag.Language.Runtime.InferenceBudgetReservationRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Language.Runtime.InferenceBudgetReservationDecision>
+Mamag.Language.Runtime.IInferenceBudgetLedger.RetainUncertainAsync(string! interactionId, string! operationId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.IInferenceBudgetLedger.SettleAsync(string! interactionId, string! operationId, Mamag.Language.InferenceTurnUsage! actual, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Language.Runtime.InferenceBudgetReservationDecision
+Mamag.Language.Runtime.InferenceBudgetReservationDecision.Reserved = 0 -> Mamag.Language.Runtime.InferenceBudgetReservationDecision
+Mamag.Language.Runtime.InferenceBudgetReservationDecision.Existing = 1 -> Mamag.Language.Runtime.InferenceBudgetReservationDecision
+Mamag.Language.Runtime.InferenceBudgetReservationDecision.ExceedsCeiling = 2 -> Mamag.Language.Runtime.InferenceBudgetReservationDecision
+Mamag.Language.Runtime.InferenceBudgetReservationRequest
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.InferenceBudgetReservationRequest(string! interactionId, string! operationId, string! requestDigest, Mamag.Language.InferenceLimitSet! effectiveLimits, Mamag.Language.InferenceTurnBudgetQuote! quote) -> void
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.InteractionId.get -> string!
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.OperationId.get -> string!
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.RequestDigest.get -> string!
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.EffectiveLimits.get -> Mamag.Language.InferenceLimitSet!
+Mamag.Language.Runtime.InferenceBudgetReservationRequest.Quote.get -> Mamag.Language.InferenceTurnBudgetQuote!
+Mamag.Language.Runtime.FuwenZhinuStepOrigin
+Mamag.Language.Runtime.FuwenZhinuStepOrigin.Declared = 0 -> Mamag.Language.Runtime.FuwenZhinuStepOrigin
+Mamag.Language.Runtime.FuwenZhinuStepOrigin.Synthetic = 1 -> Mamag.Language.Runtime.FuwenZhinuStepOrigin
+Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Activity = 0 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Context = 1 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Inference = 2 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Checkpoint = 3 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Wait = 4 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Return = 5 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.Condition = 6 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.ConditionalMerge = 7 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.InferenceFallback = 8 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.FanOutAggregate = 9 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.FanOutItem = 10 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.LoopControl = 11 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.InferenceProtocol = 12 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepScopeKind
+Mamag.Language.Runtime.FuwenZhinuStepScopeKind.Loop = 0 -> Mamag.Language.Runtime.FuwenZhinuStepScopeKind
+Mamag.Language.Runtime.FuwenZhinuStepScopeKind.FanOutItem = 1 -> Mamag.Language.Runtime.FuwenZhinuStepScopeKind
+Mamag.Language.Runtime.FuwenZhinuStepScope
+Mamag.Language.Runtime.FuwenZhinuStepScope.FuwenZhinuStepScope(Mamag.Language.Runtime.FuwenZhinuStepScopeKind kind, string! name, int? iteration = null, string? itemToken = null) -> void
+Mamag.Language.Runtime.FuwenZhinuStepScope.Kind.get -> Mamag.Language.Runtime.FuwenZhinuStepScopeKind
+Mamag.Language.Runtime.FuwenZhinuStepScope.Name.get -> string!
+Mamag.Language.Runtime.FuwenZhinuStepScope.Iteration.get -> int?
+Mamag.Language.Runtime.FuwenZhinuStepScope.ItemToken.get -> string?
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.FuwenZhinuStepDescriptor(string? declaredNodePath, System.Collections.Generic.IReadOnlyList<string!>! coveredDeclaredNodePaths, Mamag.Language.Runtime.FuwenZhinuStepOrigin origin, Mamag.Language.Runtime.FuwenZhinuStepKind kind, string? exactStepKey, System.Collections.Generic.IReadOnlyList<string!>! loopNames, string? bodyStepName, string? fanOutNodePath) -> void
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.DeclaredNodePath.get -> string?
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.CoveredDeclaredNodePaths.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.Origin.get -> Mamag.Language.Runtime.FuwenZhinuStepOrigin
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.Kind.get -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.ExactStepKey.get -> string?
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.LoopNames.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.BodyStepName.get -> string?
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.FanOutNodePath.get -> string?
+Mamag.Language.Runtime.FuwenZhinuStepMatch
+Mamag.Language.Runtime.FuwenZhinuStepMatch.FuwenZhinuStepMatch(Mamag.Language.Runtime.FuwenZhinuStepDescriptor! descriptor, System.Collections.Generic.IReadOnlyList<Mamag.Language.Runtime.FuwenZhinuStepScope!>! scope) -> void
+Mamag.Language.Runtime.FuwenZhinuStepMatch.Descriptor.get -> Mamag.Language.Runtime.FuwenZhinuStepDescriptor!
+Mamag.Language.Runtime.FuwenZhinuStepMatch.Scope.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Runtime.FuwenZhinuStepScope!>!
+Mamag.Language.Runtime.FuwenZhinuStepMap
+Mamag.Language.Runtime.FuwenZhinuStepMap.FuwenZhinuStepMap(string! schemaVersion, string! planRevision, string! executionFingerprint, System.Collections.Generic.IReadOnlyList<Mamag.Language.Runtime.FuwenZhinuStepDescriptor!>! steps) -> void
+Mamag.Language.Runtime.FuwenZhinuStepMap.SchemaVersion.get -> string!
+Mamag.Language.Runtime.FuwenZhinuStepMap.PlanRevision.get -> string!
+Mamag.Language.Runtime.FuwenZhinuStepMap.ExecutionFingerprint.get -> string!
+Mamag.Language.Runtime.FuwenZhinuStepMap.Steps.get -> System.Collections.Generic.IReadOnlyList<Mamag.Language.Runtime.FuwenZhinuStepDescriptor!>!
+Mamag.Language.Runtime.FuwenZhinuStepMapper
+const Mamag.Language.Runtime.FuwenZhinuStepMapper.CurrentSchemaVersion = "fuwen-zhinu-step-map-v1" -> string!
+static Mamag.Language.Runtime.FuwenZhinuStepMapper.Map(Mamag.Language.WorkflowPlan! plan) -> Mamag.Language.Runtime.FuwenZhinuStepMap!
+static Mamag.Language.Runtime.FuwenZhinuStepMapper.TryMatchStepKey(Mamag.Language.Runtime.FuwenZhinuStepMap! map, string! stepKey, out Mamag.Language.Runtime.FuwenZhinuStepMatch! match) -> bool
+static Mamag.Language.Runtime.FuwenZhinuStepMapper.ResolveStepKey(Mamag.Language.Runtime.FuwenZhinuStepDescriptor! descriptor, System.Collections.Generic.IReadOnlyList<Mamag.Language.Runtime.FuwenZhinuStepScope!>! scope) -> string!
+
+Mamag.Language.Runtime.FuwenZhinuStepKind.FanOutSelection = 13 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+Mamag.Language.Runtime.FuwenZhinuStepKind.FanOutItemCompletion = 14 -> Mamag.Language.Runtime.FuwenZhinuStepKind
+const Mamag.Language.Runtime.FuwenZhinuStepMapper.SelectionSchemaVersion = "fuwen-zhinu-step-map-v2-selection" -> string!
+Mamag.Language.Runtime.FuwenZhinuStepScopeKind.SelectionEpoch = 2 -> Mamag.Language.Runtime.FuwenZhinuStepScopeKind
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.MaximumSelectionEpochs.get -> int?
+Mamag.Language.Runtime.FuwenZhinuStepDescriptor.MaximumSelectionEpochs.init -> void

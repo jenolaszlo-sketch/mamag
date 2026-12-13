@@ -1,0 +1,1000 @@
+#nullable enable
+const Mamag.Runtime.WorkflowEventTypes.ArtifactPublished = "artifact-published" -> string!
+const Mamag.Runtime.WorkflowEventTypes.ArtifactInvalidated = "artifact-invalidated" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepCompletionRefused = "step-completion-refused" -> string!
+const Mamag.Runtime.WorkflowEventTypes.CompensationCompleted = "compensation-completed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.CompensationFailed = "compensation-failed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.CompensationStarted = "compensation-started" -> string!
+const Mamag.Runtime.WorkflowEventTypes.DelayScheduled = "delay-scheduled" -> string!
+const Mamag.Runtime.WorkflowEventTypes.LeaseRecovered = "lease-recovered" -> string!
+const Mamag.Runtime.WorkflowEventTypes.Progress = "progress" -> string!
+const Mamag.Runtime.WorkflowEventTypes.RetryScheduled = "retry-scheduled" -> string!
+const Mamag.Runtime.WorkflowEventTypes.RunForked = "run-forked" -> string!
+const Mamag.Runtime.WorkflowEventTypes.SignalDelivered = "signal-delivered" -> string!
+const Mamag.Runtime.WorkflowEventTypes.SignalSent = "signal-sent" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepCompleted = "step-completed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepFailed = "step-failed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepRestarted = "step-restarted" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepReused = "step-reused" -> string!
+const Mamag.Runtime.WorkflowEventTypes.StepStarted = "step-started" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowCancelled = "workflow-cancelled" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowCompensated = "workflow-compensated" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowCompleted = "workflow-completed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowFailed = "workflow-failed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowRestarted = "workflow-restarted" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowResumed = "workflow-resumed" -> string!
+const Mamag.Runtime.WorkflowEventTypes.WorkflowStarted = "workflow-started" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.ArtifactPublish = "zhinu.artifact.publish" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.ChildExecute = "zhinu.child.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.CompensationExecute = "zhinu.compensation.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.DelayWait = "zhinu.delay.wait" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.LeaseRecover = "zhinu.lease.recover" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.OperationExecute = "zhinu.operation.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.RollbackExecute = "zhinu.rollback.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.SignalWait = "zhinu.signal.wait" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.StepExecute = "zhinu.step.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Activities.WorkflowExecute = "zhinu.workflow.execute" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.ActivitySourceName = "Mamag.Runtime" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ArtifactCreated = "zhinu.artifact.created" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ArtifactId = "zhinu.artifact.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ArtifactName = "zhinu.artifact.name" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ArtifactRevision = "zhinu.artifact.revision" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ArtifactType = "zhinu.artifact.type" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ErrorType = "error.type" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ExecutionDisposition = "zhinu.execution.disposition" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.LeaseGeneration = "zhinu.lease.generation" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.OperationId = "zhinu.operation.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.OperationType = "zhinu.operation.type" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.ParentRunId = "zhinu.workflow.parent_run.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.RetryScheduled = "zhinu.retry.scheduled" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.SourceRunId = "zhinu.workflow.source_run.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.StepAttempt = "zhinu.step.attempt" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.StepId = "zhinu.step.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.StepKey = "zhinu.step.key" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.StepRevision = "zhinu.step.revision" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.WorkflowName = "zhinu.workflow.name" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.WorkflowRunId = "zhinu.workflow.run.id" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.WorkflowStatus = "zhinu.workflow.status" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Attributes.WorkflowVersion = "zhinu.workflow.version" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.MeterName = "Mamag.Runtime" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.ArtifactsPublished = "zhinu.artifacts.published" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.ClaimLatency = "zhinu.claim.latency" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.CompensationsExecuted = "zhinu.compensations.executed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.CompensationsFailed = "zhinu.compensations.failed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.FencingRejections = "zhinu.fencing.rejections" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.LeasesExpired = "zhinu.leases.expired" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.LeasesRecovered = "zhinu.leases.recovered" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RollbacksCompleted = "zhinu.rollbacks.completed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunDuration = "zhinu.run.duration" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunsActive = "zhinu.runs.active" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunsCancelled = "zhinu.runs.cancelled" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunsCompleted = "zhinu.runs.completed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunsFailed = "zhinu.runs.failed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.RunsStarted = "zhinu.runs.started" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.SignalsBuffered = "zhinu.signals.buffered" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.SignalsDelivered = "zhinu.signals.delivered" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepDuration = "zhinu.step.duration" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepsClaimed = "zhinu.steps.claimed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepsExecuted = "zhinu.steps.executed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepsFailed = "zhinu.steps.failed" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepsRetried = "zhinu.steps.retried" -> string!
+const Mamag.Runtime.ZhinuDiagnostics.Metrics.StepsReused = "zhinu.steps.reused" -> string!
+Mamag.Runtime.ArtifactPublicationRequest
+Mamag.Runtime.ArtifactPublicationRequest.Artifact.get -> Mamag.Runtime.WorkflowArtifactDescriptor!
+Mamag.Runtime.ArtifactPublicationRequest.Artifact.init -> void
+Mamag.Runtime.ArtifactPublicationRequest.Now.get -> System.DateTimeOffset
+Mamag.Runtime.ArtifactPublicationRequest.Now.init -> void
+Mamag.Runtime.ArtifactPublicationRequest.ProducerStepKey.get -> string?
+Mamag.Runtime.ArtifactPublicationRequest.ProducerStepKey.init -> void
+Mamag.Runtime.ArtifactPublicationRequest.ProducerStepRevision.get -> int?
+Mamag.Runtime.ArtifactPublicationRequest.ProducerStepRevision.init -> void
+Mamag.Runtime.ArtifactPublicationRequest.StepExecutionId.get -> System.Guid?
+Mamag.Runtime.ArtifactPublicationRequest.StepExecutionId.init -> void
+Mamag.Runtime.ArtifactPublicationRequest.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.ArtifactPublicationRequest.WorkflowRunId.init -> void
+Mamag.Runtime.ArtifactPublicationResult
+Mamag.Runtime.ArtifactPublicationResult.Artifact.get -> Mamag.Runtime.WorkflowArtifactReference!
+Mamag.Runtime.ArtifactPublicationResult.Artifact.init -> void
+Mamag.Runtime.ArtifactPublicationResult.Created.get -> bool
+Mamag.Runtime.ArtifactPublicationResult.Created.init -> void
+Mamag.Runtime.ArtifactPublicationResult.Event.get -> Mamag.Runtime.WorkflowEvent?
+Mamag.Runtime.ArtifactPublicationResult.Event.init -> void
+Mamag.Runtime.ArtifactInvalidation
+Mamag.Runtime.ArtifactInvalidation.Actor.get -> string?
+Mamag.Runtime.ArtifactInvalidation.Actor.init -> void
+Mamag.Runtime.ArtifactInvalidation.ArtifactId.get -> System.Guid
+Mamag.Runtime.ArtifactInvalidation.ArtifactId.init -> void
+Mamag.Runtime.ArtifactInvalidation.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.ArtifactInvalidation.CreatedAt.init -> void
+Mamag.Runtime.ArtifactInvalidation.InvalidationId.get -> System.Guid
+Mamag.Runtime.ArtifactInvalidation.InvalidationId.init -> void
+Mamag.Runtime.ArtifactInvalidation.Kind.get -> Mamag.Runtime.ArtifactInvalidationKind
+Mamag.Runtime.ArtifactInvalidation.Kind.init -> void
+Mamag.Runtime.ArtifactInvalidation.Reason.get -> string?
+Mamag.Runtime.ArtifactInvalidation.Reason.init -> void
+Mamag.Runtime.ArtifactInvalidationKind
+Mamag.Runtime.ArtifactInvalidationKind.Artifact = 0 -> Mamag.Runtime.ArtifactInvalidationKind
+Mamag.Runtime.ArtifactInvalidationKind.Evidence = 1 -> Mamag.Runtime.ArtifactInvalidationKind
+Mamag.Runtime.ArtifactQuery
+Mamag.Runtime.ArtifactQuery.AfterId.get -> System.Guid?
+Mamag.Runtime.ArtifactQuery.AfterId.init -> void
+Mamag.Runtime.ArtifactQuery.ArtifactType.get -> string?
+Mamag.Runtime.ArtifactQuery.ArtifactType.init -> void
+Mamag.Runtime.ArtifactQuery.Limit.get -> int
+Mamag.Runtime.ArtifactQuery.Limit.init -> void
+Mamag.Runtime.ArtifactQuery.Name.get -> string?
+Mamag.Runtime.ArtifactQuery.Name.init -> void
+Mamag.Runtime.ArtifactQuery.Offset.get -> int
+Mamag.Runtime.ArtifactQuery.Offset.init -> void
+Mamag.Runtime.ArtifactQuery.ProducerStepKey.get -> string?
+Mamag.Runtime.ArtifactQuery.ProducerStepKey.init -> void
+Mamag.Runtime.ArtifactQuery.Validate() -> void
+Mamag.Runtime.ArtifactValidationContext
+Mamag.Runtime.ArtifactValidationContext.ProducerStepKey.get -> string?
+Mamag.Runtime.ArtifactValidationContext.ProducerStepKey.init -> void
+Mamag.Runtime.ArtifactValidationContext.ProducerStepRevision.get -> int?
+Mamag.Runtime.ArtifactValidationContext.ProducerStepRevision.init -> void
+Mamag.Runtime.ArtifactValidationContext.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.ArtifactValidationContext.WorkflowRunId.init -> void
+Mamag.Runtime.BulkOperationFailure
+Mamag.Runtime.BulkOperationFailure.Error.get -> string!
+Mamag.Runtime.BulkOperationFailure.Error.init -> void
+Mamag.Runtime.BulkOperationFailure.ItemId.get -> System.Guid
+Mamag.Runtime.BulkOperationFailure.ItemId.init -> void
+Mamag.Runtime.BulkOperationResult
+Mamag.Runtime.BulkOperationResult.AllSucceeded.get -> bool
+Mamag.Runtime.BulkOperationResult.Failed.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.BulkOperationFailure!>!
+Mamag.Runtime.BulkOperationResult.Failed.init -> void
+Mamag.Runtime.BulkOperationResult.FailedCount.get -> int
+Mamag.Runtime.BulkOperationResult.Succeeded.get -> int
+Mamag.Runtime.BulkOperationResult.Succeeded.init -> void
+Mamag.Runtime.ChildRunOptions
+Mamag.Runtime.ChildRunOptions.Deadline.get -> System.DateTimeOffset?
+Mamag.Runtime.ChildRunOptions.Deadline.init -> void
+Mamag.Runtime.ChildRunOptions.InheritMetadata.get -> bool
+Mamag.Runtime.ChildRunOptions.InheritMetadata.init -> void
+Mamag.Runtime.ChildRunOptions.Metadata.get -> object?
+Mamag.Runtime.ChildRunOptions.Metadata.init -> void
+Mamag.Runtime.CompensationMetadata
+Mamag.Runtime.CompensationMetadata.CompensationMetadata(string! Name, string! RetryPolicyJson, System.TimeSpan? ExecutionTimeout) -> void
+Mamag.Runtime.CompensationMetadata.ExecutionTimeout.get -> System.TimeSpan?
+Mamag.Runtime.CompensationMetadata.ExecutionTimeout.init -> void
+Mamag.Runtime.CompensationMetadata.Name.get -> string!
+Mamag.Runtime.CompensationMetadata.Name.init -> void
+Mamag.Runtime.CompensationMetadata.RetryPolicyJson.get -> string!
+Mamag.Runtime.CompensationMetadata.RetryPolicyJson.init -> void
+Mamag.Runtime.CompensationStatus
+Mamag.Runtime.CompensationStatus.Completed = 2 -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.CompensationStatus.Failed = 3 -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.CompensationStatus.Pending = 0 -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.CompensationStatus.Running = 1 -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.CompensationStatus.Skipped = 4 -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.ForkPlan
+Mamag.Runtime.ForkPlan.ForkPlan(System.Guid SourceWorkflowRunId, string! TargetStepKey, Mamag.Runtime.StepRestartMode Mode, System.Collections.Generic.IReadOnlyList<string!>! StepsToReuse, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.ForkPlanStep!>! StepsToReexecute) -> void
+Mamag.Runtime.ForkPlan.Mode.get -> Mamag.Runtime.StepRestartMode
+Mamag.Runtime.ForkPlan.Mode.init -> void
+Mamag.Runtime.ForkPlan.SourceWorkflowRunId.get -> System.Guid
+Mamag.Runtime.ForkPlan.SourceWorkflowRunId.init -> void
+Mamag.Runtime.ForkPlan.StepsToReexecute.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.ForkPlanStep!>!
+Mamag.Runtime.ForkPlan.StepsToReexecute.init -> void
+Mamag.Runtime.ForkPlan.StepsToReuse.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Runtime.ForkPlan.StepsToReuse.init -> void
+Mamag.Runtime.ForkPlan.TargetStepKey.get -> string!
+Mamag.Runtime.ForkPlan.TargetStepKey.init -> void
+Mamag.Runtime.ForkPlanStep
+Mamag.Runtime.ForkPlanStep.ForkPlanStep(string! StepKey, Mamag.Runtime.ForkStepReason Reason) -> void
+Mamag.Runtime.ForkPlanStep.Reason.get -> Mamag.Runtime.ForkStepReason
+Mamag.Runtime.ForkPlanStep.Reason.init -> void
+Mamag.Runtime.ForkPlanStep.StepKey.get -> string!
+Mamag.Runtime.ForkPlanStep.StepKey.init -> void
+Mamag.Runtime.ForkRunOptions
+Mamag.Runtime.ForkRunOptions.Actor.get -> string?
+Mamag.Runtime.ForkRunOptions.Actor.init -> void
+Mamag.Runtime.ForkRunOptions.Deadline.get -> System.DateTimeOffset?
+Mamag.Runtime.ForkRunOptions.Deadline.init -> void
+Mamag.Runtime.ForkRunOptions.ForkRunOptions() -> void
+Mamag.Runtime.ForkRunOptions.Mode.get -> Mamag.Runtime.StepRestartMode
+Mamag.Runtime.ForkRunOptions.Mode.init -> void
+Mamag.Runtime.ForkRunOptions.Reason.get -> string?
+Mamag.Runtime.ForkRunOptions.Reason.init -> void
+Mamag.Runtime.ForkRunOptions.WorkflowRunId.get -> System.Guid?
+Mamag.Runtime.ForkRunOptions.WorkflowRunId.init -> void
+Mamag.Runtime.ForkStepReason
+Mamag.Runtime.ForkStepReason.Dependent = 1 -> Mamag.Runtime.ForkStepReason
+Mamag.Runtime.ForkStepReason.NotCompleted = 2 -> Mamag.Runtime.ForkStepReason
+Mamag.Runtime.ForkStepReason.Requested = 0 -> Mamag.Runtime.ForkStepReason
+Mamag.Runtime.IArtifactProducingOutput
+Mamag.Runtime.IArtifactProducingOutput.Artifacts.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!
+Mamag.Runtime.IWorkflow<TInput, TOutput>
+Mamag.Runtime.IWorkflow<TInput, TOutput>.RunAsync(Mamag.Runtime.WorkflowContext! context, TInput input, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.IWorkflowArtifactRepository
+Mamag.Runtime.IWorkflowArtifactRepository.GetArtifactAsync(System.Guid artifactId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowArtifactReference?>
+Mamag.Runtime.IWorkflowArtifactRepository.GetArtifactsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>
+Mamag.Runtime.IWorkflowArtifactRepository.GetInvalidationsAsync(System.Guid artifactId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.ArtifactInvalidation!>!>
+Mamag.Runtime.IWorkflowArtifactRepository.GetLatestArtifactAsync(System.Guid workflowRunId, string! name, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowArtifactReference?>
+Mamag.Runtime.IWorkflowArtifactRepository.InvalidateArtifactAsync(System.Guid artifactId, Mamag.Runtime.ArtifactInvalidationKind kind, string? reason, string? actor, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.ArtifactInvalidation!>
+Mamag.Runtime.IWorkflowArtifactRepository.PublishArtifactAsync(Mamag.Runtime.ArtifactPublicationRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.ArtifactPublicationResult!>
+Mamag.Runtime.IWorkflowArtifactRepository.QueryArtifactsAsync(System.Guid workflowRunId, Mamag.Runtime.ArtifactQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>
+Mamag.Runtime.IWorkflowArtifactValidator
+Mamag.Runtime.IWorkflowArtifactValidator.ValidateAsync(Mamag.Runtime.WorkflowArtifactDescriptor! artifact, Mamag.Runtime.ArtifactValidationContext! context, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowEventPublisher
+Mamag.Runtime.IWorkflowEventPublisher.PublishAsync(Mamag.Runtime.WorkflowEvent! event, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.IWorkflowForkRepository
+Mamag.Runtime.IWorkflowForkRepository.ForkRunAsync(System.Guid sourceWorkflowRunId, Mamag.Runtime.WorkflowRun! newRun, string! targetStepKey, Mamag.Runtime.StepRestartMode mode, string? actor, string? reason, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.ForkPlan!>
+Mamag.Runtime.IWorkflowForkRepository.PlanForkAsync(System.Guid sourceWorkflowRunId, string! targetStepKey, Mamag.Runtime.StepRestartMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.ForkPlan!>
+Mamag.Runtime.IWorkflowLeaseRepository
+Mamag.Runtime.IWorkflowLeaseRepository.GetRunnableRunIdsAsync(System.DateTimeOffset now, int limit, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<System.Guid>!>
+Mamag.Runtime.IWorkflowLeaseRepository.RecoverExpiredLeasesAsync(System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+Mamag.Runtime.IWorkflowLeaseRepository.ReleaseRunLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowLeaseRepository.RenewRunLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowLeaseRepository.TryClaimRunAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<long?>
+Mamag.Runtime.IWorkflowRegistration
+Mamag.Runtime.IWorkflowRegistration.Definition.get -> Mamag.Runtime.WorkflowDefinition!
+Mamag.Runtime.IWorkflowRegistration.ExecuteAsync(Mamag.Runtime.WorkflowContext! context, string! inputJson, System.Text.Json.JsonSerializerOptions! options, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<string?>!
+Mamag.Runtime.IWorkflowRegistration.InputType.get -> System.Type!
+Mamag.Runtime.IWorkflowRegistration.OutputType.get -> System.Type!
+Mamag.Runtime.IWorkflowRegistration.SerializeInput(object? input, System.Text.Json.JsonSerializerOptions! options) -> string!
+Mamag.Runtime.IWorkflowRegistry
+Mamag.Runtime.IWorkflowRegistry.Get(string! name, string! version) -> Mamag.Runtime.IWorkflowRegistration!
+Mamag.Runtime.IWorkflowRegistry.TryGet(string! name, string! version, out Mamag.Runtime.IWorkflowRegistration? registration) -> bool
+Mamag.Runtime.IWorkflowRepository
+Mamag.Runtime.IWorkflowRepository.AppendEventAsync(System.Guid workflowRunId, string! eventType, string? dataJson, string? stepKey = null, int? attempt = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowEvent!>
+Mamag.Runtime.IWorkflowRepository.CancelRunAsync(System.Guid workflowRunId, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowRepository.CompleteRunAsync(System.Guid workflowRunId, string! ownerId, string? outputJson, string! outputType, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowRepository.CreateRunAsync(Mamag.Runtime.WorkflowRun! run, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowRepository.FailRunAsync(System.Guid workflowRunId, string! ownerId, Mamag.Runtime.WorkflowError! error, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowRepository.GetEventsAsync(System.Guid workflowRunId, long afterSequence, int limit, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowEvent!>!>
+Mamag.Runtime.IWorkflowRepository.GetRunAsync(System.Guid id, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowRun?>
+Mamag.Runtime.IWorkflowRepository.GetRunsAsync(Mamag.Runtime.RunQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowRun!>!>
+Mamag.Runtime.IWorkflowRepository.GetRunSubtreeAsync(System.Guid workflowRunId, int maxDepth, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowRun!>!>
+Mamag.Runtime.IWorkflowRepository.InitializeAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowRepository.PurgeRunsAsync(System.DateTimeOffset olderThan, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStatus>? statuses = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+Mamag.Runtime.IWorkflowRepository.UpdateRunMetadataAsync(System.Guid workflowRunId, string? metadataJson, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowRun?>
+Mamag.Runtime.IWorkflowSignalRepository
+Mamag.Runtime.IWorkflowSignalRepository.ListSignalsAsync(System.Guid workflowRunId, Mamag.Runtime.SignalQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowSignalRecord!>!>
+Mamag.Runtime.IWorkflowSignalRepository.PurgeSignalsAsync(System.Guid workflowRunId, Mamag.Runtime.SignalPurgeOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<int>
+Mamag.Runtime.IWorkflowSignalRepository.SendSignalAsync(System.Guid workflowRunId, string! signalName, string? dataJson, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository
+Mamag.Runtime.IWorkflowStepRepository.ClaimCompensationAsync(System.Guid workflowRunId, string! stepKey, string! ownerId, long generation, System.DateTimeOffset now, System.DateTimeOffset leaseExpiresAt, string? actor, string? reason, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowStepCompensation?>
+Mamag.Runtime.IWorkflowStepRepository.ClaimRollbackAndRestartAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<long?>
+Mamag.Runtime.IWorkflowStepRepository.ClaimRollbackAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<long?>
+Mamag.Runtime.IWorkflowStepRepository.ClaimStepAsync(Mamag.Runtime.StepClaimRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.StepClaimResult!>
+Mamag.Runtime.IWorkflowStepRepository.CompleteCompensationAsync(System.Guid compensationId, string! ownerId, string? outputJson, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.CompleteRollbackAndRestartAsync(System.Guid workflowRunId, string! ownerId, long generation, System.Guid operationId, System.Collections.Generic.IReadOnlyList<string!>! invalidateStepKeys, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStepRepository.CompleteRollbackAsync(System.Guid workflowRunId, string! ownerId, long generation, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStepRepository.CompleteStepAsync(System.Guid stepId, string! ownerId, string? outputJson, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.CompleteStepWithEventsAsync(System.Guid stepId, string! ownerId, string? outputJson, System.DateTimeOffset now, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.PendingWorkflowEvent!>? events, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowEvent!>!>
+Mamag.Runtime.IWorkflowStepRepository.CreateOperationAsync(Mamag.Runtime.WorkflowRunOperation! operation, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.FailCompensationAsync(System.Guid compensationId, string! ownerId, Mamag.Runtime.WorkflowError! error, System.DateTimeOffset? retryAt, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.FailRollbackAndRestartAsync(System.Guid workflowRunId, string! ownerId, long generation, System.Guid operationId, Mamag.Runtime.WorkflowError! error, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.FailRollbackAsync(System.Guid workflowRunId, string! ownerId, long generation, Mamag.Runtime.WorkflowError! error, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.FailStepAsync(System.Guid stepId, string! ownerId, Mamag.Runtime.WorkflowError! error, System.DateTimeOffset? retryAt, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.GetActiveOperationAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowRunOperation?>
+Mamag.Runtime.IWorkflowStepRepository.GetCompensationsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepCompensation!>!>
+Mamag.Runtime.IWorkflowStepRepository.GetStepDependenciesAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.StepDependency!>!>
+Mamag.Runtime.IWorkflowStepRepository.GetStepsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepRun!>!>
+Mamag.Runtime.IWorkflowStepRepository.PlanRestartAsync(System.Guid workflowRunId, string! stepKey, Mamag.Runtime.StepRestartMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.RestartPlan!>
+Mamag.Runtime.IWorkflowStepRepository.PlanRollbackAsync(System.Guid workflowRunId, string? targetStepKey, Mamag.Runtime.RollbackBoundary boundary, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.RollbackPlan!>
+Mamag.Runtime.IWorkflowStepRepository.ReleaseRollbackAndRestartLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.ReleaseRollbackLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowStepRepository.RenewRollbackAndRestartLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStepRepository.RenewRollbackLeaseAsync(System.Guid workflowRunId, string! ownerId, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStepRepository.RenewStepLeaseAsync(System.Guid stepId, string! ownerId, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStepRepository.RestartStepAsync(System.Guid workflowRunId, string! stepKey, Mamag.Runtime.StepRestartMode mode, string? actor, string? reason, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.RestartPlan!>
+Mamag.Runtime.IWorkflowStepRepository.TryCreateAndClaimRollbackAndRestartAsync(Mamag.Runtime.WorkflowRunOperation! operation, string! ownerId, System.DateTimeOffset now, System.DateTimeOffset leaseExpiresAt, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<long?>
+Mamag.Runtime.IWorkflowStepRepository.UpdateOperationStatusAsync(System.Guid operationId, Mamag.Runtime.WorkflowOperationStatus status, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Mamag.Runtime.IWorkflowStore
+Mamag.Runtime.IWorkflowTimerRepository
+Mamag.Runtime.IWorkflowTimerRepository.CompleteDelayAsync(System.Guid stepId, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.IWorkflowTimerRepository.ScheduleDelayAsync(System.Guid stepId, string! ownerId, System.DateTimeOffset availableAt, System.DateTimeOffset now, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.LeaseLostException
+Mamag.Runtime.LeaseLostException.LeaseLostException(string! message) -> void
+Mamag.Runtime.PendingWorkflowEvent
+Mamag.Runtime.PendingWorkflowEvent.DataJson.get -> string?
+Mamag.Runtime.PendingWorkflowEvent.DataJson.init -> void
+Mamag.Runtime.PendingWorkflowEvent.EventType.get -> string!
+Mamag.Runtime.PendingWorkflowEvent.EventType.init -> void
+Mamag.Runtime.PendingWorkflowEvent.PendingWorkflowEvent(string! EventType, string? DataJson) -> void
+Mamag.Runtime.RestartPlan
+Mamag.Runtime.RestartPlan.RestartPlan(System.Guid WorkflowRunId, string! TargetStepKey, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.RestartPlanStep!>! StepsToInvalidate) -> void
+Mamag.Runtime.RestartPlan.StepsToInvalidate.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.RestartPlanStep!>!
+Mamag.Runtime.RestartPlan.StepsToInvalidate.init -> void
+Mamag.Runtime.RestartPlan.TargetStepKey.get -> string!
+Mamag.Runtime.RestartPlan.TargetStepKey.init -> void
+Mamag.Runtime.RestartPlan.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.RestartPlan.WorkflowRunId.init -> void
+Mamag.Runtime.RestartPlanStep
+Mamag.Runtime.RestartPlanStep.Reason.get -> Mamag.Runtime.RestartReason
+Mamag.Runtime.RestartPlanStep.Reason.init -> void
+Mamag.Runtime.RestartPlanStep.RestartPlanStep(string! StepKey, Mamag.Runtime.RestartReason Reason) -> void
+Mamag.Runtime.RestartPlanStep.StepKey.get -> string!
+Mamag.Runtime.RestartPlanStep.StepKey.init -> void
+Mamag.Runtime.RestartReason
+Mamag.Runtime.RestartReason.Dependent = 1 -> Mamag.Runtime.RestartReason
+Mamag.Runtime.RestartReason.Requested = 0 -> Mamag.Runtime.RestartReason
+Mamag.Runtime.RestartStepOptions
+Mamag.Runtime.RestartStepOptions.Actor.get -> string?
+Mamag.Runtime.RestartStepOptions.Actor.init -> void
+Mamag.Runtime.RestartStepOptions.Mode.get -> Mamag.Runtime.StepRestartMode
+Mamag.Runtime.RestartStepOptions.Mode.init -> void
+Mamag.Runtime.RestartStepOptions.Reason.get -> string?
+Mamag.Runtime.RestartStepOptions.Reason.init -> void
+Mamag.Runtime.RestartStepOptions.RestartStepOptions() -> void
+Mamag.Runtime.RetryPolicy
+Mamag.Runtime.RetryPolicy.BackoffCoefficient.get -> double
+Mamag.Runtime.RetryPolicy.BackoffCoefficient.init -> void
+Mamag.Runtime.RetryPolicy.InitialDelay.get -> System.TimeSpan
+Mamag.Runtime.RetryPolicy.InitialDelay.init -> void
+Mamag.Runtime.RetryPolicy.IsRetryable(System.Exception! exception) -> bool
+Mamag.Runtime.RetryPolicy.JitterFactor.get -> double
+Mamag.Runtime.RetryPolicy.JitterFactor.init -> void
+Mamag.Runtime.RetryPolicy.MaxAttempts.get -> int
+Mamag.Runtime.RetryPolicy.MaxAttempts.init -> void
+Mamag.Runtime.RetryPolicy.MaximumDelay.get -> System.TimeSpan?
+Mamag.Runtime.RetryPolicy.MaximumDelay.init -> void
+Mamag.Runtime.RetryPolicy.NonRetryableErrorTypes.get -> System.Collections.Generic.IReadOnlyList<string!>?
+Mamag.Runtime.RetryPolicy.NonRetryableErrorTypes.init -> void
+Mamag.Runtime.RollbackAction
+Mamag.Runtime.RollbackAction.Compensate = 0 -> Mamag.Runtime.RollbackAction
+Mamag.Runtime.RollbackAction.Preserve = 1 -> Mamag.Runtime.RollbackAction
+Mamag.Runtime.RollbackBoundary
+Mamag.Runtime.RollbackBoundary.AfterStep = 1 -> Mamag.Runtime.RollbackBoundary
+Mamag.Runtime.RollbackBoundary.BeforeStep = 0 -> Mamag.Runtime.RollbackBoundary
+Mamag.Runtime.RollbackFailedException
+Mamag.Runtime.RollbackFailedException.RollbackFailedException(string! message) -> void
+Mamag.Runtime.RollbackFailedException.RollbackFailedException(string! message, System.Exception! innerException) -> void
+Mamag.Runtime.RollbackOptions
+Mamag.Runtime.RollbackOptions.Boundary.get -> Mamag.Runtime.RollbackBoundary
+Mamag.Runtime.RollbackOptions.Boundary.init -> void
+Mamag.Runtime.RollbackOptions.RollbackOptions(Mamag.Runtime.RollbackBoundary Boundary) -> void
+Mamag.Runtime.RollbackPlan
+Mamag.Runtime.RollbackPlan.Boundary.get -> Mamag.Runtime.RollbackBoundary
+Mamag.Runtime.RollbackPlan.Boundary.init -> void
+Mamag.Runtime.RollbackPlan.CompensatedSteps.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.RollbackPlanStep!>!
+Mamag.Runtime.RollbackPlan.RollbackPlan(System.Guid WorkflowRunId, string? TargetStepKey, Mamag.Runtime.RollbackBoundary Boundary, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.RollbackPlanStep!>! Steps) -> void
+Mamag.Runtime.RollbackPlan.Steps.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.RollbackPlanStep!>!
+Mamag.Runtime.RollbackPlan.Steps.init -> void
+Mamag.Runtime.RollbackPlan.TargetStepKey.get -> string?
+Mamag.Runtime.RollbackPlan.TargetStepKey.init -> void
+Mamag.Runtime.RollbackPlan.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.RollbackPlan.WorkflowRunId.init -> void
+Mamag.Runtime.RollbackPlanStep
+Mamag.Runtime.RollbackPlanStep.Action.get -> Mamag.Runtime.RollbackAction
+Mamag.Runtime.RollbackPlanStep.Action.init -> void
+Mamag.Runtime.RollbackPlanStep.Reason.get -> Mamag.Runtime.RollbackReason
+Mamag.Runtime.RollbackPlanStep.Reason.init -> void
+Mamag.Runtime.RollbackPlanStep.RollbackPlanStep(string! StepKey, Mamag.Runtime.RollbackAction Action, Mamag.Runtime.RollbackReason Reason) -> void
+Mamag.Runtime.RollbackPlanStep.StepKey.get -> string!
+Mamag.Runtime.RollbackPlanStep.StepKey.init -> void
+Mamag.Runtime.RollbackReason
+Mamag.Runtime.RollbackReason.Ancestor = 3 -> Mamag.Runtime.RollbackReason
+Mamag.Runtime.RollbackReason.Boundary = 0 -> Mamag.Runtime.RollbackReason
+Mamag.Runtime.RollbackReason.Dependent = 1 -> Mamag.Runtime.RollbackReason
+Mamag.Runtime.RollbackReason.IndependentBranch = 2 -> Mamag.Runtime.RollbackReason
+Mamag.Runtime.RunDiagnosis
+Mamag.Runtime.RunDiagnosis.BlockingStepKeys.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Runtime.RunDiagnosis.BlockingStepKeys.init -> void
+Mamag.Runtime.RunDiagnosis.Code.get -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosis.Code.init -> void
+Mamag.Runtime.RunDiagnosis.LeaseOwner.get -> string?
+Mamag.Runtime.RunDiagnosis.LeaseOwner.init -> void
+Mamag.Runtime.RunDiagnosis.Operation.get -> Mamag.Runtime.WorkflowRunOperation?
+Mamag.Runtime.RunDiagnosis.Operation.init -> void
+Mamag.Runtime.RunDiagnosis.StepKey.get -> string?
+Mamag.Runtime.RunDiagnosis.StepKey.init -> void
+Mamag.Runtime.RunDiagnosis.Summary.get -> string!
+Mamag.Runtime.RunDiagnosis.Summary.init -> void
+Mamag.Runtime.RunDiagnosis.Until.get -> System.DateTimeOffset?
+Mamag.Runtime.RunDiagnosis.Until.init -> void
+Mamag.Runtime.RunDiagnosis.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.RunDiagnosis.WorkflowRunId.init -> void
+Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.ActiveOperation = 9 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.AwaitingWorker = 12 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.BlockedByDependencies = 6 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.DeadlineExceeded = 11 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.Executing = 2 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.ExpiredLeaseAwaitingRecovery = 7 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.MissingWorkflowRegistration = 10 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.PermanentlyFailedStep = 8 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.ReadyToExecute = 1 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.Terminal = 0 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.WaitingForDelay = 4 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.WaitingForRetry = 3 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunDiagnosisCode.WaitingForSignal = 5 -> Mamag.Runtime.RunDiagnosisCode
+Mamag.Runtime.RunProgressOptions
+Mamag.Runtime.RunProgressOptions.EventsLimit.get -> int
+Mamag.Runtime.RunProgressOptions.EventsLimit.init -> void
+Mamag.Runtime.RunProgressOptions.IncludeActiveOperation.get -> bool
+Mamag.Runtime.RunProgressOptions.IncludeActiveOperation.init -> void
+Mamag.Runtime.RunProgressOptions.IncludeArtifacts.get -> bool
+Mamag.Runtime.RunProgressOptions.IncludeArtifacts.init -> void
+Mamag.Runtime.RunProgressOptions.IncludeDiagnosis.get -> bool
+Mamag.Runtime.RunProgressOptions.IncludeDiagnosis.init -> void
+Mamag.Runtime.RunProgressOptions.IncludeEvents.get -> bool
+Mamag.Runtime.RunProgressOptions.IncludeEvents.init -> void
+Mamag.Runtime.RunProgressOptions.IncludeSourceLineage.get -> bool
+Mamag.Runtime.RunProgressOptions.IncludeSourceLineage.init -> void
+Mamag.Runtime.RunProgressOptions.MaxDepth.get -> int
+Mamag.Runtime.RunProgressOptions.MaxDepth.init -> void
+Mamag.Runtime.RunProgressOptions.SourceLineageMaxDepth.get -> int
+Mamag.Runtime.RunProgressOptions.SourceLineageMaxDepth.init -> void
+Mamag.Runtime.RunProgressOptions.Validate() -> void
+Mamag.Runtime.RunQuery
+Mamag.Runtime.RunQuery.AfterId.get -> System.Guid?
+Mamag.Runtime.RunQuery.AfterId.init -> void
+Mamag.Runtime.RunQuery.CreatedAfter.get -> System.DateTimeOffset?
+Mamag.Runtime.RunQuery.CreatedAfter.init -> void
+Mamag.Runtime.RunQuery.CreatedBefore.get -> System.DateTimeOffset?
+Mamag.Runtime.RunQuery.CreatedBefore.init -> void
+Mamag.Runtime.RunQuery.Limit.get -> int
+Mamag.Runtime.RunQuery.Limit.init -> void
+Mamag.Runtime.RunQuery.Statuses.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStatus>?
+Mamag.Runtime.RunQuery.Statuses.init -> void
+Mamag.Runtime.RunQuery.Validate() -> void
+Mamag.Runtime.RunQuery.WorkflowName.get -> string?
+Mamag.Runtime.RunQuery.WorkflowName.init -> void
+Mamag.Runtime.RunQuery.WorkflowVersion.get -> string?
+Mamag.Runtime.RunQuery.WorkflowVersion.init -> void
+Mamag.Runtime.SignalDefinition<TPayload>
+Mamag.Runtime.SignalDefinition<TPayload>.Name.get -> string!
+Mamag.Runtime.SignalDefinition<TPayload>.SignalDefinition(string! name) -> void
+Mamag.Runtime.SignalDelivery
+Mamag.Runtime.SignalDelivery.DataJson.get -> string?
+Mamag.Runtime.SignalDelivery.DataJson.init -> void
+Mamag.Runtime.SignalDelivery.SignalDelivery() -> void
+Mamag.Runtime.SignalDelivery.SignalDelivery(string? DataJson) -> void
+Mamag.Runtime.SignalPurgeOptions
+Mamag.Runtime.SignalPurgeOptions.Limit.get -> int?
+Mamag.Runtime.SignalPurgeOptions.Limit.init -> void
+Mamag.Runtime.SignalPurgeOptions.OlderThan.get -> System.DateTimeOffset?
+Mamag.Runtime.SignalPurgeOptions.OlderThan.init -> void
+Mamag.Runtime.SignalPurgeOptions.Status.get -> Mamag.Runtime.SignalStatus?
+Mamag.Runtime.SignalPurgeOptions.Status.init -> void
+Mamag.Runtime.SignalPurgeOptions.Validate() -> void
+Mamag.Runtime.SignalQuery
+Mamag.Runtime.SignalQuery.AfterId.get -> System.Guid?
+Mamag.Runtime.SignalQuery.AfterId.init -> void
+Mamag.Runtime.SignalQuery.Limit.get -> int
+Mamag.Runtime.SignalQuery.Limit.init -> void
+Mamag.Runtime.SignalQuery.SignalName.get -> string?
+Mamag.Runtime.SignalQuery.SignalName.init -> void
+Mamag.Runtime.SignalQuery.Status.get -> Mamag.Runtime.SignalStatus?
+Mamag.Runtime.SignalQuery.Status.init -> void
+Mamag.Runtime.SignalQuery.Validate() -> void
+Mamag.Runtime.SignalStatus
+Mamag.Runtime.SignalStatus.Buffered = 0 -> Mamag.Runtime.SignalStatus
+Mamag.Runtime.SignalStatus.Consumed = 1 -> Mamag.Runtime.SignalStatus
+Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Acquired = 0 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Busy = 3 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Cancelled = 5 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Deferred = 6 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Failed = 4 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Reused = 1 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Superseded = 7 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimDisposition.Waiting = 2 -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimRequest
+Mamag.Runtime.StepClaimRequest.Compensation.get -> Mamag.Runtime.CompensationMetadata?
+Mamag.Runtime.StepClaimRequest.Compensation.init -> void
+Mamag.Runtime.StepClaimRequest.DependsOn.get -> System.Collections.Generic.IReadOnlyCollection<string!>?
+Mamag.Runtime.StepClaimRequest.DependsOn.init -> void
+Mamag.Runtime.StepClaimRequest.InputHash.get -> string?
+Mamag.Runtime.StepClaimRequest.InputHash.init -> void
+Mamag.Runtime.StepClaimRequest.InputJson.get -> string?
+Mamag.Runtime.StepClaimRequest.InputJson.init -> void
+Mamag.Runtime.StepClaimRequest.InputType.get -> string?
+Mamag.Runtime.StepClaimRequest.InputType.init -> void
+Mamag.Runtime.StepClaimRequest.LeaseExpiresAt.get -> System.DateTimeOffset
+Mamag.Runtime.StepClaimRequest.LeaseExpiresAt.init -> void
+Mamag.Runtime.StepClaimRequest.LeaseGeneration.get -> long
+Mamag.Runtime.StepClaimRequest.LeaseGeneration.init -> void
+Mamag.Runtime.StepClaimRequest.Now.get -> System.DateTimeOffset
+Mamag.Runtime.StepClaimRequest.Now.init -> void
+Mamag.Runtime.StepClaimRequest.OutputType.get -> string!
+Mamag.Runtime.StepClaimRequest.OutputType.init -> void
+Mamag.Runtime.StepClaimRequest.OwnerId.get -> string!
+Mamag.Runtime.StepClaimRequest.OwnerId.init -> void
+Mamag.Runtime.StepClaimRequest.StepKey.get -> string!
+Mamag.Runtime.StepClaimRequest.StepKey.init -> void
+Mamag.Runtime.StepClaimRequest.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.StepClaimRequest.WorkflowRunId.init -> void
+Mamag.Runtime.StepClaimResult
+Mamag.Runtime.StepClaimResult.Disposition.get -> Mamag.Runtime.StepClaimDisposition
+Mamag.Runtime.StepClaimResult.Disposition.init -> void
+Mamag.Runtime.StepClaimResult.Step.get -> Mamag.Runtime.WorkflowStepRun!
+Mamag.Runtime.StepClaimResult.Step.init -> void
+Mamag.Runtime.StepClaimResult.StepClaimResult(Mamag.Runtime.StepClaimDisposition Disposition, Mamag.Runtime.WorkflowStepRun! Step) -> void
+Mamag.Runtime.StepDependency
+Mamag.Runtime.StepDependency.DependsOnStepKey.get -> string!
+Mamag.Runtime.StepDependency.DependsOnStepKey.init -> void
+Mamag.Runtime.StepDependency.StepDependency(string! StepKey, string! DependsOnStepKey) -> void
+Mamag.Runtime.StepDependency.StepKey.get -> string!
+Mamag.Runtime.StepDependency.StepKey.init -> void
+Mamag.Runtime.StepOptions
+Mamag.Runtime.StepOptions.DependsOn.get -> System.Collections.Generic.IReadOnlyCollection<string!>?
+Mamag.Runtime.StepOptions.DependsOn.init -> void
+Mamag.Runtime.StepOptions.ExecutionTimeout.get -> System.TimeSpan?
+Mamag.Runtime.StepOptions.ExecutionTimeout.init -> void
+Mamag.Runtime.StepOptions.Retry.get -> Mamag.Runtime.RetryPolicy!
+Mamag.Runtime.StepOptions.Retry.init -> void
+Mamag.Runtime.StepRestartMode
+Mamag.Runtime.StepRestartMode.Dependents = 0 -> Mamag.Runtime.StepRestartMode
+Mamag.Runtime.StepRestartMode.StepOnly = 1 -> Mamag.Runtime.StepRestartMode
+Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Cancelled = 5 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Completed = 2 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Failed = 3 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Pending = 0 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Running = 1 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.StepStatus.Waiting = 4 -> Mamag.Runtime.StepStatus
+Mamag.Runtime.WorkflowArtifactDescriptor
+Mamag.Runtime.WorkflowArtifactDescriptor.ArtifactType.get -> string!
+Mamag.Runtime.WorkflowArtifactDescriptor.ArtifactType.init -> void
+Mamag.Runtime.WorkflowArtifactDescriptor.ArtifactVersion.get -> string?
+Mamag.Runtime.WorkflowArtifactDescriptor.ArtifactVersion.init -> void
+Mamag.Runtime.WorkflowArtifactDescriptor.ContentHash.get -> string?
+Mamag.Runtime.WorkflowArtifactDescriptor.ContentHash.init -> void
+Mamag.Runtime.WorkflowArtifactDescriptor.Location.get -> string!
+Mamag.Runtime.WorkflowArtifactDescriptor.Location.init -> void
+Mamag.Runtime.WorkflowArtifactDescriptor.Metadata.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>?
+Mamag.Runtime.WorkflowArtifactDescriptor.Metadata.init -> void
+Mamag.Runtime.WorkflowArtifactDescriptor.Name.get -> string!
+Mamag.Runtime.WorkflowArtifactDescriptor.Name.init -> void
+Mamag.Runtime.WorkflowArtifactReference
+Mamag.Runtime.WorkflowArtifactReference.ArtifactType.get -> string!
+Mamag.Runtime.WorkflowArtifactReference.ArtifactType.init -> void
+Mamag.Runtime.WorkflowArtifactReference.ArtifactVersion.get -> string?
+Mamag.Runtime.WorkflowArtifactReference.ArtifactVersion.init -> void
+Mamag.Runtime.WorkflowArtifactReference.ContentHash.get -> string?
+Mamag.Runtime.WorkflowArtifactReference.ContentHash.init -> void
+Mamag.Runtime.WorkflowArtifactReference.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowArtifactReference.CreatedAt.init -> void
+Mamag.Runtime.WorkflowArtifactReference.EffectiveInputsHash.get -> string?
+Mamag.Runtime.WorkflowArtifactReference.EffectiveInputsHash.init -> void
+Mamag.Runtime.WorkflowArtifactReference.Id.get -> System.Guid
+Mamag.Runtime.WorkflowArtifactReference.Id.init -> void
+Mamag.Runtime.WorkflowArtifactReference.Location.get -> string!
+Mamag.Runtime.WorkflowArtifactReference.Location.init -> void
+Mamag.Runtime.WorkflowArtifactReference.Metadata.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>?
+Mamag.Runtime.WorkflowArtifactReference.Metadata.init -> void
+Mamag.Runtime.WorkflowArtifactReference.Name.get -> string!
+Mamag.Runtime.WorkflowArtifactReference.Name.init -> void
+Mamag.Runtime.WorkflowArtifactReference.ProducerStepKey.get -> string?
+Mamag.Runtime.WorkflowArtifactReference.ProducerStepKey.init -> void
+Mamag.Runtime.WorkflowArtifactReference.ProducerStepRevision.get -> int?
+Mamag.Runtime.WorkflowArtifactReference.ProducerStepRevision.init -> void
+Mamag.Runtime.WorkflowArtifactReference.ProducerSemantics.get -> string?
+Mamag.Runtime.WorkflowArtifactReference.ProducerSemantics.init -> void
+Mamag.Runtime.WorkflowArtifactReference.Revision.get -> int
+Mamag.Runtime.WorkflowArtifactReference.Revision.init -> void
+Mamag.Runtime.WorkflowArtifactReference.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowArtifactReference.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowConcurrencyException
+Mamag.Runtime.WorkflowConcurrencyException.WorkflowConcurrencyException(string! message) -> void
+Mamag.Runtime.WorkflowConfigurationException
+Mamag.Runtime.WorkflowConfigurationException.WorkflowConfigurationException(string! message) -> void
+Mamag.Runtime.WorkflowContext
+Mamag.Runtime.WorkflowContext.DelayAsync(string! stepKey, System.TimeSpan delay, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowContext.DependsOn(params string![]! stepKeys) -> System.IDisposable!
+Mamag.Runtime.WorkflowContext.EmitAsync<TData>(string! eventType, TData? data = default(TData?), System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowContext.FanOutAsync<TInput, TOutput>(string! stepKeyPrefix, System.Collections.Generic.IReadOnlyList<TInput>! inputs, System.Func<TInput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task<TOutput>!>! operation, Mamag.Runtime.StepOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<TOutput>!>!
+Mamag.Runtime.WorkflowContext.PublishArtifactAsync(Mamag.Runtime.WorkflowArtifactDescriptor! artifact, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowArtifactReference!>!
+Mamag.Runtime.WorkflowContext.StartChildAsync<TInput, TOutput>(string! stepKey, string! workflowName, string! workflowVersion, TInput input, Mamag.Runtime.ChildRunOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.StartChildAsync<TInput, TOutput>(string! stepKey, string! workflowName, string! workflowVersion, TInput input, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.StepAsync<TInput, TOutput>(string! stepKey, TInput input, System.Func<TInput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task<TOutput>!>! operation, Mamag.Runtime.StepOptions? stepOptions = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken), System.Func<TOutput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>? compensation = null) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.StepAsync<TInput, TOutput>(string! stepKey, TInput input, System.Func<TInput, System.Threading.CancellationToken, System.Threading.Tasks.Task<TOutput>!>! operation, Mamag.Runtime.StepOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken), System.Func<TOutput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>? compensation = null) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.StepAsync<TOutput>(string! stepKey, System.Func<Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task<TOutput>!>! operation, Mamag.Runtime.StepOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken), System.Func<TOutput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>? compensation = null) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.StepAsync<TOutput>(string! stepKey, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.Task<TOutput>!>! operation, Mamag.Runtime.RetryPolicy? retry = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken), System.Func<TOutput, Mamag.Runtime.WorkflowStepContext!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>? compensation = null) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowContext.WaitForSignalAsync<T>(string! stepKey, Mamag.Runtime.SignalDefinition<T>! signal, System.TimeSpan? timeout = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<T>!
+Mamag.Runtime.WorkflowContext.WaitForSignalAsync<T>(string! stepKey, string! signalName, System.TimeSpan? timeout = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<T>!
+Mamag.Runtime.WorkflowContext.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowDefinition
+Mamag.Runtime.WorkflowDefinition.Name.get -> string!
+Mamag.Runtime.WorkflowDefinition.Name.init -> void
+Mamag.Runtime.WorkflowDefinition.Version.get -> string!
+Mamag.Runtime.WorkflowDefinition.Version.init -> void
+Mamag.Runtime.WorkflowDefinitionException
+Mamag.Runtime.WorkflowDefinitionException.WorkflowDefinitionException(string! message) -> void
+Mamag.Runtime.WorkflowDefinitionUnavailableException
+Mamag.Runtime.WorkflowDefinitionUnavailableException.WorkflowDefinitionUnavailableException(string! name, string! version) -> void
+Mamag.Runtime.WorkflowEngine
+Mamag.Runtime.WorkflowEngine.AdmitAvailableAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Mamag.Runtime.WorkflowEngine.CancelAsync(System.Guid workflowRunId, string? actor, string? reason, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.CancelAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.CancelManyAsync(Mamag.Runtime.RunQuery! query, string? actor = null, string? reason = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.BulkOperationResult!>!
+Mamag.Runtime.WorkflowEngine.DiagnoseAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RunDiagnosis?>!
+Mamag.Runtime.WorkflowEngine.DisposeAsync() -> System.Threading.Tasks.ValueTask
+Mamag.Runtime.WorkflowEngine.DrainAdmittedAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.EnumerateArtifactsAsync(System.Guid workflowRunId, Mamag.Runtime.ArtifactQuery? query = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Collections.Generic.IAsyncEnumerable<Mamag.Runtime.WorkflowArtifactReference!>!
+Mamag.Runtime.WorkflowEngine.EnumerateEventsAsync(System.Guid workflowRunId, long afterSequence = 0, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Collections.Generic.IAsyncEnumerable<Mamag.Runtime.WorkflowEvent!>!
+Mamag.Runtime.WorkflowEngine.EnumerateRunsAsync(Mamag.Runtime.RunQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Collections.Generic.IAsyncEnumerable<Mamag.Runtime.WorkflowRun!>!
+Mamag.Runtime.WorkflowEngine.ExecuteAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.ForkAsync(System.Guid sourceWorkflowRunId, string! targetStepKey, Mamag.Runtime.ForkRunOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Guid>!
+Mamag.Runtime.WorkflowEngine.ForkHandleAsync<TOutput>(System.Guid sourceWorkflowRunId, string! targetStepKey, Mamag.Runtime.ForkRunOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowHandle<TOutput>!>!
+Mamag.Runtime.WorkflowEngine.GetArtifactAsync(System.Guid artifactId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowArtifactReference?>!
+Mamag.Runtime.WorkflowEngine.GetArtifactsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>!
+Mamag.Runtime.WorkflowEngine.GetCompensationsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepCompensation!>!>!
+Mamag.Runtime.WorkflowEngine.GetDependencyGraphAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.StepDependency!>!>!
+Mamag.Runtime.WorkflowEngine.GetEventsAsync(System.Guid workflowRunId, long afterSequence = 0, int limit = 100, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowEvent!>!>!
+Mamag.Runtime.WorkflowEngine.GetHandle<TOutput>(System.Guid workflowRunId) -> Mamag.Runtime.WorkflowHandle<TOutput>!
+Mamag.Runtime.WorkflowEngine.GetLatestArtifactAsync(System.Guid workflowRunId, string! name, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowArtifactReference?>!
+Mamag.Runtime.WorkflowEngine.GetResultAsync<TOutput>(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowResult<TOutput>!>!
+Mamag.Runtime.WorkflowEngine.GetRunAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRun?>!
+Mamag.Runtime.WorkflowEngine.GetRunProgressAsync(System.Guid workflowRunId, Mamag.Runtime.RunProgressOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRunProgress?>!
+Mamag.Runtime.WorkflowEngine.GetRunsAsync(Mamag.Runtime.RunQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowRun!>!>!
+Mamag.Runtime.WorkflowEngine.GetSignalsAsync(System.Guid workflowRunId, Mamag.Runtime.SignalQuery? query = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowSignalRecord!>!>!
+Mamag.Runtime.WorkflowEngine.GetStepsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepRun!>!>!
+Mamag.Runtime.WorkflowEngine.GetWaitsAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowWait!>!>!
+Mamag.Runtime.WorkflowEngine.PlanForkAsync(System.Guid sourceWorkflowRunId, string! targetStepKey, Mamag.Runtime.StepRestartMode mode = Mamag.Runtime.StepRestartMode.Dependents, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.ForkPlan!>!
+Mamag.Runtime.WorkflowEngine.PlanRestartAsync(System.Guid workflowRunId, string! stepKey, Mamag.Runtime.StepRestartMode mode = Mamag.Runtime.StepRestartMode.Dependents, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RestartPlan!>!
+Mamag.Runtime.WorkflowEngine.PlanRollbackAsync(System.Guid workflowRunId, string! targetStepKey, Mamag.Runtime.RollbackOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RollbackPlan!>!
+Mamag.Runtime.WorkflowEngine.PlanRollbackAsync(System.Guid workflowRunId, string! targetStepKey, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RollbackPlan!>!
+Mamag.Runtime.WorkflowEngine.PlanRollbackAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RollbackPlan!>!
+Mamag.Runtime.WorkflowEngine.PurgeRunsAsync(System.DateTimeOffset olderThan, System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStatus>? statuses = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Mamag.Runtime.WorkflowEngine.PurgeSignalsAsync(System.Guid workflowRunId, Mamag.Runtime.SignalPurgeOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Mamag.Runtime.WorkflowEngine.QueryArtifactsAsync(System.Guid workflowRunId, Mamag.Runtime.ArtifactQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>!
+Mamag.Runtime.WorkflowEngine.RestartStepAsync(System.Guid workflowRunId, string! stepKey, Mamag.Runtime.RestartStepOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RestartPlan!>!
+Mamag.Runtime.WorkflowEngine.RestartStepAsync(System.Guid workflowRunId, string! stepKey, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RestartPlan!>!
+Mamag.Runtime.WorkflowEngine.RollbackAndRestartAsync(System.Guid workflowRunId, string? actor = null, string? reason = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.RollbackAsync(System.Guid workflowRunId, string? actor = null, string? reason = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.RollbackToStepAsync(System.Guid workflowRunId, string! stepKey, Mamag.Runtime.RollbackBoundary boundary, string? actor = null, string? reason = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.RunAvailableAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Mamag.Runtime.WorkflowEngine.SendSignalAsync(System.Guid workflowRunId, string! signalName, object? data = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.SendSignalAsync<TPayload>(System.Guid workflowRunId, Mamag.Runtime.SignalDefinition<TPayload>! signal, TPayload? data = default(TPayload?), System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowEngine.SubscribeAsync(System.Guid workflowRunId, long afterSequence = 0, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Collections.Generic.IAsyncEnumerable<Mamag.Runtime.WorkflowEvent!>!
+Mamag.Runtime.WorkflowEngine.UpdateRunMetadataAsync(System.Guid workflowRunId, object? metadata, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRun?>!
+Mamag.Runtime.WorkflowEngine.WaitForCompletionAsync<TOutput>(System.Guid workflowRunId, System.DateTimeOffset? deadline = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowEngine.WaitUntilBlockedAsync(System.Guid workflowRunId, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.BlockedRun!>!
+Mamag.Runtime.WorkflowEngine.WorkflowEngine(Mamag.Runtime.IWorkflowStore! store, Mamag.Runtime.IWorkflowRegistry! registry, Mamag.Runtime.ZhinuOptions? options = null, System.Text.Json.JsonSerializerOptions? serializerOptions = null, System.TimeProvider? timeProvider = null, Microsoft.Extensions.Logging.ILogger<Mamag.Runtime.WorkflowEngine!>? logger = null, Mamag.Runtime.IWorkflowEventPublisher? eventPublisher = null) -> void
+Mamag.Runtime.WorkflowEngineBuilder
+Mamag.Runtime.WorkflowEngineBuilder.Build() -> Mamag.Runtime.WorkflowEngine!
+Mamag.Runtime.WorkflowEngineBuilder.WithEventPublisher(Mamag.Runtime.IWorkflowEventPublisher! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithLogger(Microsoft.Extensions.Logging.ILogger<Mamag.Runtime.WorkflowEngine!>! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithOptions(Mamag.Runtime.ZhinuOptions! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithOptions(System.Action<Mamag.Runtime.ZhinuOptions!>! configure) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithRegistry(Mamag.Runtime.IWorkflowRegistry! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithSerializerOptions(System.Text.Json.JsonSerializerOptions! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithStore(Mamag.Runtime.IWorkflowStore! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WithTimeProvider(System.TimeProvider! value) -> Mamag.Runtime.WorkflowEngineBuilder!
+Mamag.Runtime.WorkflowEngineBuilder.WorkflowEngineBuilder() -> void
+Mamag.Runtime.WorkflowError
+Mamag.Runtime.WorkflowError.Attempt.get -> int?
+Mamag.Runtime.WorkflowError.Attempt.init -> void
+Mamag.Runtime.WorkflowError.Message.get -> string!
+Mamag.Runtime.WorkflowError.Message.init -> void
+Mamag.Runtime.WorkflowError.StackTrace.get -> string?
+Mamag.Runtime.WorkflowError.StackTrace.init -> void
+Mamag.Runtime.WorkflowError.Timestamp.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowError.Timestamp.init -> void
+Mamag.Runtime.WorkflowError.Type.get -> string!
+Mamag.Runtime.WorkflowError.Type.init -> void
+Mamag.Runtime.WorkflowEvent
+Mamag.Runtime.WorkflowEvent.Attempt.get -> int?
+Mamag.Runtime.WorkflowEvent.Attempt.init -> void
+Mamag.Runtime.WorkflowEvent.DataJson.get -> string?
+Mamag.Runtime.WorkflowEvent.DataJson.init -> void
+Mamag.Runtime.WorkflowEvent.EventType.get -> string!
+Mamag.Runtime.WorkflowEvent.EventType.init -> void
+Mamag.Runtime.WorkflowEvent.Sequence.get -> long
+Mamag.Runtime.WorkflowEvent.Sequence.init -> void
+Mamag.Runtime.WorkflowEvent.StepKey.get -> string?
+Mamag.Runtime.WorkflowEvent.StepKey.init -> void
+Mamag.Runtime.WorkflowEvent.Timestamp.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowEvent.Timestamp.init -> void
+Mamag.Runtime.WorkflowEvent.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowEvent.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowEventPublisherException
+Mamag.Runtime.WorkflowEventPublisherException.WorkflowEventPublisherException(string! message, System.Exception! innerException) -> void
+Mamag.Runtime.WorkflowEventTypes
+Mamag.Runtime.WorkflowExecutionFailedException
+Mamag.Runtime.WorkflowExecutionFailedException.Error.get -> Mamag.Runtime.WorkflowError!
+Mamag.Runtime.WorkflowExecutionFailedException.WorkflowExecutionFailedException(System.Guid workflowRunId, Mamag.Runtime.WorkflowError! error) -> void
+Mamag.Runtime.WorkflowExecutionFailedException.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowHandle<TOutput>
+Mamag.Runtime.WorkflowHandle<TOutput>.CancelAsync(string? actor, string? reason, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowHandle<TOutput>.CancelAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowHandle<TOutput>.DiagnoseAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.RunDiagnosis?>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetArtifactsAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetEventsAsync(long afterSequence = 0, int limit = 100, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowEvent!>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetLatestArtifactAsync(string! name, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowArtifactReference?>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetResultAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowResult<TOutput>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetRunAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRun?>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetRunProgressAsync(Mamag.Runtime.RunProgressOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRunProgress?>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetSignalsAsync(Mamag.Runtime.SignalQuery? query = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowSignalRecord!>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.GetStepsAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepRun!>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.PurgeSignalsAsync(Mamag.Runtime.SignalPurgeOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Mamag.Runtime.WorkflowHandle<TOutput>.QueryArtifactsAsync(Mamag.Runtime.ArtifactQuery! query, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.SendSignalAsync(string! signalName, object? data = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowHandle<TOutput>.SendSignalAsync<TPayload>(Mamag.Runtime.SignalDefinition<TPayload>! signal, TPayload? data = default(TPayload?), System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Mamag.Runtime.WorkflowHandle<TOutput>.SubscribeAsync(long afterSequence = 0, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Collections.Generic.IAsyncEnumerable<Mamag.Runtime.WorkflowEvent!>!
+Mamag.Runtime.WorkflowHandle<TOutput>.UpdateRunMetadataAsync(object? metadata, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Mamag.Runtime.WorkflowRun?>!
+Mamag.Runtime.WorkflowHandle<TOutput>.WaitAsync(System.DateTimeOffset? deadline = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<TOutput>!
+Mamag.Runtime.WorkflowHandle<TOutput>.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowLeaseException
+Mamag.Runtime.WorkflowLeaseException.WorkflowLeaseException(string! message) -> void
+Mamag.Runtime.WorkflowNotFoundException
+Mamag.Runtime.WorkflowNotFoundException.WorkflowNotFoundException(string! message) -> void
+Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Compensating = 1 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Completed = 4 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Failed = 5 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Requested = 0 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Restarting = 3 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowOperationStatus.Rewinding = 2 -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowPersistenceException
+Mamag.Runtime.WorkflowPersistenceException.WorkflowPersistenceException(string! message, System.Exception! innerException) -> void
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.Definition.get -> Mamag.Runtime.WorkflowDefinition!
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.ExecuteAsync(Mamag.Runtime.WorkflowContext! context, string! inputJson, System.Text.Json.JsonSerializerOptions! options, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<string?>!
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.InputType.get -> System.Type!
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.OutputType.get -> System.Type!
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.SerializeInput(object? input, System.Text.Json.JsonSerializerOptions! options) -> string!
+Mamag.Runtime.WorkflowRegistration<TInput, TOutput>.WorkflowRegistration(Mamag.Runtime.WorkflowDefinition! definition, System.Func<Mamag.Runtime.IWorkflow<TInput, TOutput>!>! workflowFactory) -> void
+Mamag.Runtime.WorkflowRegistry
+Mamag.Runtime.WorkflowRegistry.Get(string! name, string! version) -> Mamag.Runtime.IWorkflowRegistration!
+Mamag.Runtime.WorkflowRegistry.Register(Mamag.Runtime.IWorkflowRegistration! registration) -> Mamag.Runtime.WorkflowRegistry!
+Mamag.Runtime.WorkflowRegistry.Register<TInput, TOutput>(string! name, string! version, Mamag.Runtime.IWorkflow<TInput, TOutput>! workflow) -> Mamag.Runtime.WorkflowRegistry!
+Mamag.Runtime.WorkflowRegistry.TryGet(string! name, string! version, out Mamag.Runtime.IWorkflowRegistration? registration) -> bool
+Mamag.Runtime.WorkflowRegistry.WorkflowRegistry() -> void
+Mamag.Runtime.WorkflowResult<T>
+Mamag.Runtime.WorkflowResult<T>.Error.get -> Mamag.Runtime.WorkflowError?
+Mamag.Runtime.WorkflowResult<T>.Error.init -> void
+Mamag.Runtime.WorkflowResult<T>.IsTerminal.get -> bool
+Mamag.Runtime.WorkflowResult<T>.Status.get -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowResult<T>.Status.init -> void
+Mamag.Runtime.WorkflowResult<T>.Value.get -> T?
+Mamag.Runtime.WorkflowResult<T>.Value.init -> void
+Mamag.Runtime.WorkflowResult<T>.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowResult<T>.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowRun
+Mamag.Runtime.WorkflowRun.CompletedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowRun.CompletedAt.init -> void
+Mamag.Runtime.WorkflowRun.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowRun.CreatedAt.init -> void
+Mamag.Runtime.WorkflowRun.Deadline.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowRun.Deadline.init -> void
+Mamag.Runtime.WorkflowRun.Error.get -> Mamag.Runtime.WorkflowError?
+Mamag.Runtime.WorkflowRun.Error.init -> void
+Mamag.Runtime.WorkflowRun.Id.get -> System.Guid
+Mamag.Runtime.WorkflowRun.Id.init -> void
+Mamag.Runtime.WorkflowRun.InputJson.get -> string?
+Mamag.Runtime.WorkflowRun.InputJson.init -> void
+Mamag.Runtime.WorkflowRun.InputType.get -> string?
+Mamag.Runtime.WorkflowRun.InputType.init -> void
+Mamag.Runtime.WorkflowRun.LeaseExpiresAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowRun.LeaseExpiresAt.init -> void
+Mamag.Runtime.WorkflowRun.LeaseGeneration.get -> long
+Mamag.Runtime.WorkflowRun.LeaseGeneration.init -> void
+Mamag.Runtime.WorkflowRun.LeaseOwner.get -> string?
+Mamag.Runtime.WorkflowRun.LeaseOwner.init -> void
+Mamag.Runtime.WorkflowRun.MetadataJson.get -> string?
+Mamag.Runtime.WorkflowRun.MetadataJson.init -> void
+Mamag.Runtime.WorkflowRun.OutputJson.get -> string?
+Mamag.Runtime.WorkflowRun.OutputJson.init -> void
+Mamag.Runtime.WorkflowRun.OutputType.get -> string?
+Mamag.Runtime.WorkflowRun.OutputType.init -> void
+Mamag.Runtime.WorkflowRun.ParentRunId.get -> System.Guid?
+Mamag.Runtime.WorkflowRun.ParentRunId.init -> void
+Mamag.Runtime.WorkflowRun.SourceRunId.get -> System.Guid?
+Mamag.Runtime.WorkflowRun.SourceRunId.init -> void
+Mamag.Runtime.WorkflowRun.Status.get -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowRun.Status.init -> void
+Mamag.Runtime.WorkflowRun.TraceId.get -> string?
+Mamag.Runtime.WorkflowRun.TraceId.init -> void
+Mamag.Runtime.WorkflowRun.UpdatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowRun.UpdatedAt.init -> void
+Mamag.Runtime.WorkflowRun.WorkflowName.get -> string!
+Mamag.Runtime.WorkflowRun.WorkflowName.init -> void
+Mamag.Runtime.WorkflowRun.WorkflowVersion.get -> string!
+Mamag.Runtime.WorkflowRun.WorkflowVersion.init -> void
+Mamag.Runtime.WorkflowRunOperation
+Mamag.Runtime.WorkflowRunOperation.CompletedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowRunOperation.CompletedAt.init -> void
+Mamag.Runtime.WorkflowRunOperation.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowRunOperation.CreatedAt.init -> void
+Mamag.Runtime.WorkflowRunOperation.OperationId.get -> System.Guid
+Mamag.Runtime.WorkflowRunOperation.OperationId.init -> void
+Mamag.Runtime.WorkflowRunOperation.OperationType.get -> string!
+Mamag.Runtime.WorkflowRunOperation.OperationType.init -> void
+Mamag.Runtime.WorkflowRunOperation.PayloadJson.get -> string?
+Mamag.Runtime.WorkflowRunOperation.PayloadJson.init -> void
+Mamag.Runtime.WorkflowRunOperation.Status.get -> Mamag.Runtime.WorkflowOperationStatus
+Mamag.Runtime.WorkflowRunOperation.Status.init -> void
+Mamag.Runtime.WorkflowRunOperation.UpdatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowRunOperation.UpdatedAt.init -> void
+Mamag.Runtime.WorkflowRunOperation.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowRunOperation.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowRunProgress
+Mamag.Runtime.WorkflowRunProgress.ActiveOperation.get -> Mamag.Runtime.WorkflowRunOperation?
+Mamag.Runtime.WorkflowRunProgress.ActiveOperation.init -> void
+Mamag.Runtime.WorkflowRunProgress.Artifacts.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowArtifactReference!>!
+Mamag.Runtime.WorkflowRunProgress.Artifacts.init -> void
+Mamag.Runtime.WorkflowRunProgress.Children.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowRunProgress!>!
+Mamag.Runtime.WorkflowRunProgress.Children.init -> void
+Mamag.Runtime.WorkflowRunProgress.CompletedSteps.get -> int
+Mamag.Runtime.WorkflowRunProgress.Diagnosis.get -> Mamag.Runtime.RunDiagnosis?
+Mamag.Runtime.WorkflowRunProgress.Diagnosis.init -> void
+Mamag.Runtime.WorkflowRunProgress.Events.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowEvent!>!
+Mamag.Runtime.WorkflowRunProgress.Events.init -> void
+Mamag.Runtime.WorkflowRunProgress.ExecutedStepKeys.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Mamag.Runtime.WorkflowRunProgress.FailedSteps.get -> int
+Mamag.Runtime.WorkflowRunProgress.Run.get -> Mamag.Runtime.WorkflowRun!
+Mamag.Runtime.WorkflowRunProgress.Run.init -> void
+Mamag.Runtime.WorkflowRunProgress.RunningSteps.get -> int
+Mamag.Runtime.WorkflowRunProgress.SourceLineage.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowRun!>!
+Mamag.Runtime.WorkflowRunProgress.SourceLineage.init -> void
+Mamag.Runtime.WorkflowRunProgress.SourceRun.get -> Mamag.Runtime.WorkflowRun?
+Mamag.Runtime.WorkflowRunProgress.SourceRun.init -> void
+Mamag.Runtime.WorkflowRunProgress.Steps.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.WorkflowStepRun!>!
+Mamag.Runtime.WorkflowRunProgress.Steps.init -> void
+Mamag.Runtime.WorkflowRunProgress.WaitingSteps.get -> int
+Mamag.Runtime.WorkflowSerializationException
+Mamag.Runtime.WorkflowSerializationException.WorkflowSerializationException(string! message, System.Exception? innerException = null) -> void
+Mamag.Runtime.WorkflowSignalRecord
+Mamag.Runtime.WorkflowSignalRecord.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowSignalRecord.CreatedAt.init -> void
+Mamag.Runtime.WorkflowSignalRecord.DataJson.get -> string?
+Mamag.Runtime.WorkflowSignalRecord.DataJson.init -> void
+Mamag.Runtime.WorkflowSignalRecord.DeliveredStepId.get -> System.Guid?
+Mamag.Runtime.WorkflowSignalRecord.DeliveredStepId.init -> void
+Mamag.Runtime.WorkflowSignalRecord.Id.get -> System.Guid
+Mamag.Runtime.WorkflowSignalRecord.Id.init -> void
+Mamag.Runtime.WorkflowSignalRecord.SignalName.get -> string!
+Mamag.Runtime.WorkflowSignalRecord.SignalName.init -> void
+Mamag.Runtime.WorkflowSignalRecord.Status.get -> Mamag.Runtime.SignalStatus
+Mamag.Runtime.WorkflowSignalRecord.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowSignalRecord.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowStateException
+Mamag.Runtime.WorkflowStateException.WorkflowStateException(string! message) -> void
+Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Cancelled = 4 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Compensated = 5 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Completed = 2 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Failed = 3 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Pending = 0 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.RollingBack = 6 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStatus.Running = 1 -> Mamag.Runtime.WorkflowStatus
+Mamag.Runtime.WorkflowStepCompensation
+Mamag.Runtime.WorkflowStepCompensation.Actor.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.Actor.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Attempt.get -> int
+Mamag.Runtime.WorkflowStepCompensation.Attempt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.AvailableAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepCompensation.AvailableAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.CompensationName.get -> string!
+Mamag.Runtime.WorkflowStepCompensation.CompensationName.init -> void
+Mamag.Runtime.WorkflowStepCompensation.CompletedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepCompensation.CompletedAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowStepCompensation.CreatedAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Error.get -> Mamag.Runtime.WorkflowError?
+Mamag.Runtime.WorkflowStepCompensation.Error.init -> void
+Mamag.Runtime.WorkflowStepCompensation.ExecutionTimeout.get -> System.TimeSpan?
+Mamag.Runtime.WorkflowStepCompensation.ExecutionTimeout.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Id.get -> System.Guid
+Mamag.Runtime.WorkflowStepCompensation.Id.init -> void
+Mamag.Runtime.WorkflowStepCompensation.IdempotencyKey.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.IdempotencyKey.init -> void
+Mamag.Runtime.WorkflowStepCompensation.InputJson.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.InputJson.init -> void
+Mamag.Runtime.WorkflowStepCompensation.InputType.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.InputType.init -> void
+Mamag.Runtime.WorkflowStepCompensation.LeaseExpiresAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepCompensation.LeaseExpiresAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.LeaseGeneration.get -> long
+Mamag.Runtime.WorkflowStepCompensation.LeaseGeneration.init -> void
+Mamag.Runtime.WorkflowStepCompensation.LeaseOwner.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.LeaseOwner.init -> void
+Mamag.Runtime.WorkflowStepCompensation.OutputJson.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.OutputJson.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Reason.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.Reason.init -> void
+Mamag.Runtime.WorkflowStepCompensation.RetryPolicyJson.get -> string?
+Mamag.Runtime.WorkflowStepCompensation.RetryPolicyJson.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Revision.get -> int
+Mamag.Runtime.WorkflowStepCompensation.Revision.init -> void
+Mamag.Runtime.WorkflowStepCompensation.StartedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepCompensation.StartedAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.Status.get -> Mamag.Runtime.CompensationStatus
+Mamag.Runtime.WorkflowStepCompensation.Status.init -> void
+Mamag.Runtime.WorkflowStepCompensation.StepKey.get -> string!
+Mamag.Runtime.WorkflowStepCompensation.StepKey.init -> void
+Mamag.Runtime.WorkflowStepCompensation.TimeoutAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepCompensation.TimeoutAt.init -> void
+Mamag.Runtime.WorkflowStepCompensation.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowStepCompensation.WorkflowRunId.init -> void
+Mamag.Runtime.WorkflowStepContext
+Mamag.Runtime.WorkflowStepContext.Attempt.get -> int
+Mamag.Runtime.WorkflowStepContext.IdempotencyKey.get -> string!
+Mamag.Runtime.WorkflowStepContext.IsCompensation.get -> bool
+Mamag.Runtime.WorkflowStepContext.PublishArtifactAsync(Mamag.Runtime.WorkflowArtifactDescriptor! artifact, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Mamag.Runtime.WorkflowArtifactReference!>
+Mamag.Runtime.WorkflowStepContext.Revision.get -> int
+Mamag.Runtime.WorkflowStepContext.StepExecutionId.get -> System.Guid
+Mamag.Runtime.WorkflowStepContext.StepKey.get -> string!
+Mamag.Runtime.WorkflowStepContext.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowStepContext.WorkflowStepContext(System.Guid workflowRunId, System.Guid stepExecutionId, string! stepKey, int attempt, int revision, bool isCompensation = false) -> void
+Mamag.Runtime.WorkflowStepFailedException
+Mamag.Runtime.WorkflowStepFailedException.Error.get -> Mamag.Runtime.WorkflowError!
+Mamag.Runtime.WorkflowStepFailedException.StepKey.get -> string!
+Mamag.Runtime.WorkflowStepFailedException.WorkflowStepFailedException(string! stepKey, Mamag.Runtime.WorkflowError! error, System.Exception? innerException = null) -> void
+Mamag.Runtime.WorkflowStepRun
+Mamag.Runtime.WorkflowStepRun.Attempt.get -> int
+Mamag.Runtime.WorkflowStepRun.Attempt.init -> void
+Mamag.Runtime.WorkflowStepRun.AvailableAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepRun.AvailableAt.init -> void
+Mamag.Runtime.WorkflowStepRun.CompletedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepRun.CompletedAt.init -> void
+Mamag.Runtime.WorkflowStepRun.CreatedAt.get -> System.DateTimeOffset
+Mamag.Runtime.WorkflowStepRun.CreatedAt.init -> void
+Mamag.Runtime.WorkflowStepRun.Error.get -> Mamag.Runtime.WorkflowError?
+Mamag.Runtime.WorkflowStepRun.Error.init -> void
+Mamag.Runtime.WorkflowStepRun.Id.get -> System.Guid
+Mamag.Runtime.WorkflowStepRun.Id.init -> void
+Mamag.Runtime.WorkflowStepRun.InputHash.get -> string?
+Mamag.Runtime.WorkflowStepRun.InputHash.init -> void
+Mamag.Runtime.WorkflowStepRun.InputJson.get -> string?
+Mamag.Runtime.WorkflowStepRun.InputJson.init -> void
+Mamag.Runtime.WorkflowStepRun.InputType.get -> string?
+Mamag.Runtime.WorkflowStepRun.InputType.init -> void
+Mamag.Runtime.WorkflowStepRun.LeaseExpiresAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepRun.LeaseExpiresAt.init -> void
+Mamag.Runtime.WorkflowStepRun.LeaseGeneration.get -> long
+Mamag.Runtime.WorkflowStepRun.LeaseGeneration.init -> void
+Mamag.Runtime.WorkflowStepRun.LeaseOwner.get -> string?
+Mamag.Runtime.WorkflowStepRun.LeaseOwner.init -> void
+Mamag.Runtime.WorkflowStepRun.OutputJson.get -> string?
+Mamag.Runtime.WorkflowStepRun.OutputJson.init -> void
+Mamag.Runtime.WorkflowStepRun.OutputType.get -> string?
+Mamag.Runtime.WorkflowStepRun.OutputType.init -> void
+Mamag.Runtime.WorkflowStepRun.Revision.get -> int
+Mamag.Runtime.WorkflowStepRun.Revision.init -> void
+Mamag.Runtime.WorkflowStepRun.SignalName.get -> string?
+Mamag.Runtime.WorkflowStepRun.SignalName.init -> void
+Mamag.Runtime.WorkflowStepRun.StartedAt.get -> System.DateTimeOffset?
+Mamag.Runtime.WorkflowStepRun.StartedAt.init -> void
+Mamag.Runtime.WorkflowStepRun.Status.get -> Mamag.Runtime.StepStatus
+Mamag.Runtime.WorkflowStepRun.Status.init -> void
+Mamag.Runtime.WorkflowStepRun.StepKey.get -> string!
+Mamag.Runtime.WorkflowStepRun.StepKey.init -> void
+Mamag.Runtime.WorkflowStepRun.WorkflowRunId.get -> System.Guid
+Mamag.Runtime.WorkflowStepRun.WorkflowRunId.init -> void
+Mamag.Runtime.ZhinuDiagnostics
+Mamag.Runtime.ZhinuDiagnostics.Activities
+Mamag.Runtime.ZhinuDiagnostics.Attributes
+Mamag.Runtime.ZhinuDiagnostics.Metrics
+Mamag.Runtime.ZhinuException
+Mamag.Runtime.ZhinuException.ZhinuException(string! message) -> void
+Mamag.Runtime.ZhinuException.ZhinuException(string! message, System.Exception? innerException) -> void
+Mamag.Runtime.ZhinuJsonDefaults
+Mamag.Runtime.ZhinuLogEvents
+Mamag.Runtime.ZhinuOptions
+Mamag.Runtime.ZhinuOptions.AddArtifactValidator(Mamag.Runtime.IWorkflowArtifactValidator! validator) -> Mamag.Runtime.ZhinuOptions!
+Mamag.Runtime.ZhinuOptions.ArtifactValidators.get -> System.Collections.Generic.IReadOnlyList<Mamag.Runtime.IWorkflowArtifactValidator!>!
+Mamag.Runtime.ZhinuOptions.LeaseDuration.get -> System.TimeSpan
+Mamag.Runtime.ZhinuOptions.LeaseDuration.set -> void
+Mamag.Runtime.ZhinuOptions.LeaseRecoveryInterval.get -> System.TimeSpan
+Mamag.Runtime.ZhinuOptions.LeaseRecoveryInterval.set -> void
+Mamag.Runtime.ZhinuOptions.LeaseRenewalInterval.get -> System.TimeSpan
+Mamag.Runtime.ZhinuOptions.LeaseRenewalInterval.set -> void
+Mamag.Runtime.ZhinuOptions.MaxConcurrentWorkflows.get -> int
+Mamag.Runtime.ZhinuOptions.MaxConcurrentWorkflows.set -> void
+Mamag.Runtime.ZhinuOptions.MaxNestingDepth.get -> int
+Mamag.Runtime.ZhinuOptions.MaxNestingDepth.set -> void
+Mamag.Runtime.ZhinuOptions.PollInterval.get -> System.TimeSpan
+Mamag.Runtime.ZhinuOptions.PollInterval.set -> void
+Mamag.Runtime.ZhinuOptions.ScanBatchSize.get -> int
+Mamag.Runtime.ZhinuOptions.ScanBatchSize.set -> void
+Mamag.Runtime.ZhinuOptions.Validate() -> void
+Mamag.Runtime.ZhinuOptions.ZhinuOptions() -> void
+static Mamag.Runtime.ZhinuJsonDefaults.CloneAndFreeze(System.Text.Json.JsonSerializerOptions! source) -> System.Text.Json.JsonSerializerOptions!
+static Mamag.Runtime.ZhinuJsonDefaults.CreateDefault() -> System.Text.Json.JsonSerializerOptions!
+static readonly Mamag.Runtime.ZhinuLogEvents.RunCancelled -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunCompensated -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunCompleted -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunCreated -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunExecuting -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunFailed -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.RunRolledBackAndRestarted -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.SignalBuffered -> Microsoft.Extensions.Logging.EventId
+static readonly Mamag.Runtime.ZhinuLogEvents.StepRestarted -> Microsoft.Extensions.Logging.EventId
