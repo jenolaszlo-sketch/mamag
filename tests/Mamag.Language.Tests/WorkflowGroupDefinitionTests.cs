@@ -7,6 +7,8 @@ namespace Mamag.Language.Tests;
 public sealed class WorkflowGroupDefinitionTests
 {
     public static bool IsWindows => OperatingSystem.IsWindows();
+    public static bool HasNonLinkableVolume => OperatingSystem.IsLinux() &&
+        !string.IsNullOrEmpty(Environment.GetEnvironmentVariable("MAMAG_TEST_VFAT_STORE"));
 
     [Fact]
     public void Manifest_is_canonical_and_detached_from_input_collections()
@@ -249,6 +251,24 @@ public sealed class WorkflowGroupDefinitionTests
         {
             Directory.Delete(directory, recursive: true);
         }
+    }
+
+    [Fact(Skip = "Requires the isolated hosted VFAT filesystem.", SkipUnless = nameof(HasNonLinkableVolume))]
+    public async Task Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links()
+    {
+        var root = Environment.GetEnvironmentVariable("MAMAG_TEST_VFAT_STORE")!;
+        var directory = Directory.CreateDirectory(Path.Combine(root, Guid.NewGuid().ToString("N"))).FullName;
+        var grouped = CreateGroupedDefinition();
+        var store = new DirectoryWorkflowDefinitionStore(directory);
+        var token = TestContext.Current.CancellationToken;
+        var marker = Path.Combine(directory, "existing.txt");
+        await File.WriteAllTextAsync(marker, "preserve", token);
+
+        var publish = () => store.StoreGroupedAsync(grouped, token).AsTask();
+        await publish.Should().ThrowAsync<IOException>().WithMessage("*Could not atomically publish definition*");
+        (await store.ReadGroupedAsync(grouped.Fingerprint, token)).Should().BeNull();
+        Directory.GetFiles(directory).Should().Equal(marker);
+        (await File.ReadAllTextAsync(marker, token)).Should().Be("preserve");
     }
 
     private static WorkflowGroupDefinition[] Definitions(int sourceOffset = 10) =>

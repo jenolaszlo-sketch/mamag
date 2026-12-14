@@ -28,6 +28,7 @@ jobs:
     if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
@@ -46,9 +47,39 @@ jobs:
           $temporary = Join-Path $env:RUNNER_TEMP 'mamag-databases'
           New-Item -ItemType Directory -Path $temporary | Out-Null
           foreach ($name in 'TEMP', 'TMP', 'TMPDIR') { "$name=$temporary" >> $env:GITHUB_ENV }
+      - name: Mount a disposable filesystem without hard-link support
+        if: matrix.os == 'ubuntu-latest'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v mkfs.vfat >/dev/null; then
+            sudo -n apt-get update -qq
+            sudo -n apt-get install -y --no-install-recommends dosfstools
+          fi
+          fixture=$(mktemp -d "$RUNNER_TEMP/mamag-vfat.XXXXXXXX")
+          image="$fixture/definition-store.img"
+          mount_point="$fixture/store"
+          mkdir -- "$mount_point"
+          truncate -s 16M -- "$image"
+          mkfs.vfat "$image"
+          sudo -n mount -o "loop,nosuid,nodev,noexec,uid=$(id -u),gid=$(id -g)" "$image" "$mount_point"
+          printf 'MAMAG_TEST_VFAT_STORE=%s\n' "$mount_point" >> "$GITHUB_ENV"
+          test "$(findmnt -rn -o FSTYPE --target "$mount_point")" = vfat
+          findmnt -rn -o FSTYPE,OPTIONS --target "$mount_point" > "$RUNNER_TEMP/mamag-filesystem-probe.txt"
       - name: Restore, test, pack and verify Mamag
         run: |
           ./eng/Invoke-MamagQualification.ps1 -Stage Build -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'mamag')
+      - name: Unmount the owned qualification filesystem
+        if: always() && matrix.os == 'ubuntu-latest'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -n "${MAMAG_TEST_VFAT_STORE:-}" ]]; then
+            case "$MAMAG_TEST_VFAT_STORE" in
+              "$RUNNER_TEMP"/mamag-vfat.*/store) sudo -n umount -- "$MAMAG_TEST_VFAT_STORE" ;;
+              *) echo 'Unexpected filesystem fixture path.' >&2; exit 1 ;;
+            esac
+          fi
       - name: Retain the package closure
         uses: actions/upload-artifact@v6
         with:
@@ -68,6 +99,7 @@ jobs:
             ${{ runner.temp }}/mamag/build/source-assets/*.json
             ${{ runner.temp }}/mamag/build/assembly-loads/*.jsonl
             ${{ runner.temp }}/mamag/build/dotnet-info.txt
+            ${{ runner.temp }}/mamag-filesystem-probe.txt
             ${{ runner.temp }}/mamag/build/*.json
             ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/qualification.json
             ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/logs/*.log
@@ -78,6 +110,7 @@ jobs:
     needs: build
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
@@ -119,6 +152,7 @@ jobs:
     needs: build
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
@@ -180,6 +214,7 @@ jobs:
     if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}

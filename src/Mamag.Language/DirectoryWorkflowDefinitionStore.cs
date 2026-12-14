@@ -67,7 +67,8 @@ public sealed class DirectoryWorkflowDefinitionStore : IWorkflowDefinitionStore,
         cancellationToken.ThrowIfCancellationRequested();
         try
         {
-            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read, 4096, useAsync: true);
+            // A Windows no-replace publisher can hold delete access while discovering the existing file.
+            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete, 4096, useAsync: true);
             if (stream.Length > maximum) throw new WorkflowDefinitionIntegrityException("Stored definition exceeds its byte budget.");
             var bytes = new byte[checked((int)stream.Length)];
             await stream.ReadExactlyAsync(bytes, cancellationToken).ConfigureAwait(false);

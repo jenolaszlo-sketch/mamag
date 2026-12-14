@@ -160,6 +160,7 @@ public sealed class SqliteDatabase : IZhinuSqliteDatabase, IZhinuSqliteDatabaseR
                 ActivityKind.Client)
             : null;
         var started = Stopwatch.GetTimestamp();
+        var handedOff = false;
         try
         {
             await connection.OpenAsync(cancellationToken).ConfigureAwait(false);
@@ -171,6 +172,7 @@ public sealed class SqliteDatabase : IZhinuSqliteDatabase, IZhinuSqliteDatabaseR
                 $"PRAGMA busy_timeout = {(long)Options.BusyTimeout.TotalMilliseconds};",
                 cancellationToken).ConfigureAwait(false);
             activity?.SetStatus(ActivityStatusCode.Ok);
+            handedOff = true;
             return connection;
         }
         catch (SqliteException exception)
@@ -179,11 +181,12 @@ public sealed class SqliteDatabase : IZhinuSqliteDatabase, IZhinuSqliteDatabaseR
             if (exception.SqliteErrorCode is 5 or 6)
                 ZhinuSqliteDiagnostics.ConnectionBusy.Add(1);
             activity?.SetStatus(ActivityStatusCode.Error);
-            await connection.DisposeAsync().ConfigureAwait(false);
             throw;
         }
         finally
         {
+            if (!handedOff)
+                await connection.DisposeAsync().ConfigureAwait(false);
             ZhinuSqliteDiagnostics.OpenDuration.Record(
                 Stopwatch.GetElapsedTime(started).TotalSeconds);
         }
