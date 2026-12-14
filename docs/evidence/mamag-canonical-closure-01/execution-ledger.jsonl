@@ -5,3 +5,6 @@
 {"status":"exact remote ref verified","commit":"4389e150072c318d7b395270e67129908d7403bc","kind":"release-verifier-checkpoint","seq":5}
 {"status":"failed as expected","run":49373175507,"job":151951268592,"seq":6,"confirmed":["Windows CLR 8 definition DELETE sharing","Windows CLR 10 definition DELETE sharing","Windows CLR 8 cancelled SQLite open leaks ownership","Windows CLR 10 cancelled SQLite open leaks ownership"],"kind":"before-fix-defect-witness","commit":"0d54b8ecd7bd6e147042bfe123b47210d5c6217e"}
 {"run":49374359115,"status":"submitted","seq":7,"runner":"xUnit 2.6.6; adapter 2.5.6; SDK 17.8.0","kind":"qualified-runner-baseline","commit":"4673211f3b792dc7539dc79fc2c45505c84e155a"}
+{"commit":"9cc6b32431220663bcaf5a44cfc7f30be49df512","seq":8,"status":"exact remote ref verified","kind":"residual-remediation","beforeRun":49373175507}
+{"commit":"c0bee6f9777538f16bdf8ab909b43e2eb10fefad","seq":9,"status":"exact remote ref verified","kind":"release-verification-correction"}
+{"seq":10,"controls":"reconciled, seals verified, missing mutants rejected","status":"passed","run":49374359115,"runtime":{"survived":1,"noCoverage":44,"raw":6099,"killed":6},"kind":"qualified-runner-baseline-result","commit":"4673211f3b792dc7539dc79fc2c45505c84e155a","language":{"survived":20,"noCoverage":28,"raw":4994,"killed":19},"artifact":16802355349}

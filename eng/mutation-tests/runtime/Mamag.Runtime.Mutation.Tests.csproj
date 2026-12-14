@@ -12,6 +12,7 @@
     <PackageReference Include="FluentAssertions" Version="7.2.2" />
     <ProjectReference Include="../../../src/Mamag.Runtime/Mamag.Runtime.csproj" />
     <Compile Include="../../../tests/Mamag.Runtime.Tests/ContractTypeIdentityTests.cs" Link="ContractTypeIdentityTests.cs" />
+    <Compile Include="../../../tests/Mamag.Runtime.Tests/RetryPolicyBoundaryTests.cs" Link="RetryPolicyBoundaryTests.cs" />
     <Using Include="Xunit" />
   </ItemGroup>
 </Project>

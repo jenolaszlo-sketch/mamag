@@ -30,6 +30,39 @@ public sealed class DirectoryStoreMutationTests
         Assert.Empty(Directory.GetFileSystemEntries(fixture.DirectoryPath));
     }
 
+    [Fact]
+    public async Task Conflicting_bytes_are_never_replaced_by_a_duplicate_writer()
+    {
+        using var fixture = new StoreFixture();
+        Assert.Equal(WorkflowDefinitionWriteDisposition.Created, await fixture.Store.StoreAsync(fixture.Definition));
+        var file = Assert.Single(Directory.GetFiles(fixture.DirectoryPath));
+        var corrupted = new byte[fixture.Definition.CanonicalBytes.Length];
+        await File.WriteAllBytesAsync(file, corrupted);
+
+        await Assert.ThrowsAsync<WorkflowDefinitionConflictException>(() => fixture.Store.StoreAsync(fixture.Definition).AsTask());
+        await Assert.ThrowsAsync<WorkflowDefinitionIntegrityException>(() => fixture.Store.ReadAsync(fixture.Definition.ExecutionFingerprint).AsTask());
+        Assert.Equal(corrupted, await File.ReadAllBytesAsync(file));
+        Assert.Equal(file, Assert.Single(Directory.GetFiles(fixture.DirectoryPath)));
+    }
+
+    [Fact]
+    public async Task Grouped_publications_are_idempotent_and_reject_invalid_fingerprints()
+    {
+        using var fixture = new StoreFixture();
+        var definition = fixture.Grouped;
+        Assert.Null(await fixture.Store.ReadGroupedAsync(definition.Fingerprint));
+        Assert.Equal(WorkflowDefinitionWriteDisposition.Created, await fixture.Store.StoreGroupedAsync(definition));
+        Assert.Equal(WorkflowDefinitionWriteDisposition.AlreadyExists, await fixture.Store.StoreGroupedAsync(definition));
+        var reopened = new DirectoryWorkflowDefinitionStore(fixture.DirectoryPath);
+        var stored = await reopened.ReadGroupedAsync(definition.Fingerprint);
+        Assert.NotNull(stored);
+        Assert.Equal(definition.CanonicalBytes.ToArray(), stored!.CanonicalBytes.ToArray());
+
+        await Assert.ThrowsAsync<ArgumentException>(() => reopened.ReadGroupedAsync("../foreign.json").AsTask());
+        await Assert.ThrowsAsync<ArgumentException>(() => reopened.ReadGroupedAsync(definition.Fingerprint[..^1] + "G").AsTask());
+        Assert.Single(Directory.GetFiles(fixture.DirectoryPath));
+    }
+
     private sealed class StoreFixture : IDisposable
     {
         public StoreFixture()
@@ -43,11 +76,15 @@ public sealed class DirectoryStoreMutationTests
                 "routing/1", [], [], new CapabilityManifest([]), [new ReturnNode("return_result", step, new InputBinding([]))],
                 new WorkflowExecutionOrder([new WorkflowExecutionRegion("echo", [new WorkflowExecutionPhase([step])])]));
             Definition = WorkflowDefinitionDocument.Create(plan);
+            Grouped = GroupedWorkflowDefinitionDocument.Create(Definition, WorkflowGroupManifest.Create(
+                [new WorkflowGroupDefinition("phase", null, WorkflowGroupKind.Logical, "Phase", 0)],
+                [new WorkflowGroupMember(step, "phase")]));
         }
 
         public string DirectoryPath { get; }
         public DirectoryWorkflowDefinitionStore Store { get; }
         public WorkflowDefinitionDocument Definition { get; }
+        public GroupedWorkflowDefinitionDocument Grouped { get; }
 
         public void Dispose() => Directory.Delete(DirectoryPath, recursive: true);
     }
