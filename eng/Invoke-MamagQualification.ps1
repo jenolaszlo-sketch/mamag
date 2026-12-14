@@ -81,6 +81,12 @@ try {
         if ($LASTEXITCODE) { throw 'Identity controls failed.' }
         python eng/verify-product-identity.py --packages $archives --commit $commit --receipt "$build/package-identity.json"
         if ($LASTEXITCODE) { throw 'Package identity and provenance validation failed.' }
+        & "$PSScriptRoot/Verify-PackageSourceLink.ps1" -PackageDirectory $archives -Commit $commit `
+            -OutputPath "$build/package-sourcelink.json"
+        $repack = Join-Path $build 'repack'
+        Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $repack "-p:RepositoryCommit=$commit"
+        python eng/verify-package-reproducibility.py $archives $repack "$build/package-reproducibility.json"
+        if ($LASTEXITCODE) { throw 'Package payloads failed repeated packing verification.' }
         & "$PSScriptRoot/Verify-WorkflowPackageClosure.ps1" -ArtifactsDirectory $archives -PackageVersion $version `
             -OutputDirectory "$build/runtime-package-qualification"
     }

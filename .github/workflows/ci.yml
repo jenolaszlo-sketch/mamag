@@ -163,3 +163,29 @@ jobs:
             ${{ runner.temp }}/mamag/migration/net*/**/*.db
             ${{ runner.temp }}/mamag/migration/net*/**/provider-effects.txt
           if-no-files-found: ignore
+
+  pilandok-baseline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Verify the independent published Pilandok package closure
+        run: ./eng/Verify-PilandokBaseline.ps1 -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'mamag-pilandok')
+      - name: Retain published Pilandok runtime evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-pilandok-${{ matrix.os }}
+          path: ${{ runner.temp }}/mamag-pilandok/*.json
+          if-no-files-found: ignore
