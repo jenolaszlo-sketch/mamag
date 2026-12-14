@@ -34,8 +34,10 @@ var plan = mode == "resume"
     : CreatePlan(mode == "reject" ? "changed_return" : "original_return");
 var admission = await admissionService.AdmitAsync(plan, cancellationToken: ct);
 Require(admission.Succeeded && admission.Receipt is not null, "plan admission failed");
+var noProviders = new UnexpectedProvider();
 var factory = new FuwenZhinuWorkflowFactory(new InMemoryWorkflowDefinitionStore(), new FuwenZhinuProviderRuntimeIdentity(
-    admission.Receipt!.CatalogueSnapshotRevision, admission.Receipt.ResolvedDescriptorSetFingerprint));
+    admission.Receipt!.CatalogueSnapshotRevision, admission.Receipt.ResolvedDescriptorSetFingerprint),
+    new FuwenZhinuExecutionPorts(noProviders, noProviders, noProviders));
 var registration = await factory.CreateAsync("migration-compiled", "1", admission, ct);
 var registry = registration.Register(new WorkflowRegistry().Register("migration-native", "1", new NativeFixture(effects)));
 var store = new SqliteWorkflowStore(new ZhinuSqliteOptions { DatabasePath = database, Pooling = false });
@@ -119,6 +121,18 @@ static void Require(bool condition, string message)
 }
 
 sealed record RecoverySeed(Guid NativeRun, Guid CompiledRun, Guid CommittedStep, string NativeInputType, string CompiledFingerprint);
+
+sealed class UnexpectedProvider : IActivityExecutor, IContextProvider, IInferenceExecutor
+{
+    public ValueTask<ActivityExecutionResult> ExecuteAsync(ActivityExecutionRequest request, CancellationToken cancellationToken) =>
+        throw new InvalidOperationException("The recovery echo plan does not invoke an activity provider.");
+
+    public ValueTask<ContextExecutionResult> ExecuteAsync(ContextExecutionRequest request, CancellationToken cancellationToken) =>
+        throw new InvalidOperationException("The recovery echo plan does not invoke a context provider.");
+
+    public ValueTask<InferenceExecutionResult> ExecuteAsync(InferenceExecutionRequest request, CancellationToken cancellationToken) =>
+        throw new InvalidOperationException("The recovery echo plan does not invoke an inference provider.");
+}
 
 sealed class NativeFixture(string effects) : IWorkflow<List<WorkflowDefinition>, string>
 {
