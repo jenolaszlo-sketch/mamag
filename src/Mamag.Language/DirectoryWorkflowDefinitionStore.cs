@@ -1,3 +1,6 @@
+using System.ComponentModel;
+using System.Runtime.InteropServices;
+
 namespace Mamag.Language;
 
 /// <summary>Optional storage of the entire pinned group expansion alongside ordinary IR.</summary>
@@ -10,6 +13,7 @@ public interface IGroupedWorkflowDefinitionStore
 }
 
 /// <summary>Atomic content-addressed file storage for expanded definitions and hierarchy companions.</summary>
+/// <remarks>On Unix, the definition directory must support hard links for atomic publication.</remarks>
 public sealed class DirectoryWorkflowDefinitionStore : IWorkflowDefinitionStore, IGroupedWorkflowDefinitionStore
 {
     private readonly string directory;
@@ -79,14 +83,48 @@ public sealed class DirectoryWorkflowDefinitionStore : IWorkflowDefinitionStore,
         {
             await File.WriteAllBytesAsync(staged, bytes, cancellationToken).ConfigureAwait(false);
             cancellationToken.ThrowIfCancellationRequested();
-            try { File.Move(staged, path, overwrite: false); return WorkflowDefinitionWriteDisposition.Created; }
-            catch (IOException) when (File.Exists(path))
-            {
-                var existing = await ReadBytesAsync(path, bytes.Length, cancellationToken).ConfigureAwait(false);
-                if (existing is null || !existing.AsSpan().SequenceEqual(bytes)) throw new WorkflowDefinitionConflictException(Path.GetFileName(path));
-                return WorkflowDefinitionWriteDisposition.AlreadyExists;
-            }
+            if (TryPublish(staged, path))
+                return WorkflowDefinitionWriteDisposition.Created;
+
+            var existing = await ReadBytesAsync(path, bytes.Length, cancellationToken).ConfigureAwait(false);
+            if (existing is null || !existing.AsSpan().SequenceEqual(bytes))
+                throw new WorkflowDefinitionConflictException(Path.GetFileName(path));
+            return WorkflowDefinitionWriteDisposition.AlreadyExists;
         }
         finally { if (File.Exists(staged)) File.Delete(staged); }
     }
+
+    private static bool TryPublish(string staged, string path)
+    {
+        if (OperatingSystem.IsWindows())
+        {
+            try
+            {
+                File.Move(staged, path, overwrite: false);
+                return true;
+            }
+            catch (IOException) when (File.Exists(path))
+            {
+                return false;
+            }
+        }
+
+        // Unix File.Move can check for absence before a replacing rename.
+        // Link publishes the completed file only if the destination is absent.
+        if (CreateUnixHardLink(staged, path) == 0)
+            return true;
+
+        const int alreadyExists = 17;
+        var error = Marshal.GetLastPInvokeError();
+        if (error == alreadyExists)
+            return false;
+
+        var cause = new Win32Exception(error);
+        throw new IOException($"Could not atomically publish definition '{Path.GetFileName(path)}': {cause.Message}", cause);
+    }
+
+    [DllImport("libc", EntryPoint = "link", SetLastError = true)]
+    private static extern int CreateUnixHardLink(
+        [MarshalAs(UnmanagedType.LPUTF8Str)] string staged,
+        [MarshalAs(UnmanagedType.LPUTF8Str)] string path);
 }

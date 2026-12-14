@@ -150,8 +150,10 @@ public sealed class WorkflowGroupDefinitionTests
 
             results.Count(result => result == WorkflowDefinitionWriteDisposition.Created).Should().Be(1);
             results.Count(result => result == WorkflowDefinitionWriteDisposition.AlreadyExists).Should().Be(7);
-            (await stores[0].ReadGroupedAsync(grouped.Fingerprint, TestContext.Current.CancellationToken))
-                .Should().NotBeNull();
+            var stored = await stores[0].ReadGroupedAsync(grouped.Fingerprint, TestContext.Current.CancellationToken);
+            stored.Should().NotBeNull();
+            stored!.CanonicalBytes.ToArray().Should().Equal(grouped.CanonicalBytes.ToArray());
+            Directory.EnumerateFiles(directory, "*.tmp").Should().BeEmpty();
         }
         finally
         {
