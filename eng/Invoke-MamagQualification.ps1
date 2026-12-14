@@ -76,6 +76,19 @@ try {
         $commit = git rev-parse HEAD
         if ($LASTEXITCODE -or $commit -notmatch '^[0-9a-f]{40}$') { throw 'Could not identify source revision.' }
         if ($env:GITHUB_ACTIONS -eq 'true' -and $env:GITHUB_SHA -cne $commit) { throw 'Workflow checkout differs.' }
+        $products = Get-Content -Raw -LiteralPath 'eng/release-package-contract.json' | ConvertFrom-Json -AsHashtable
+        $qualified = [ordered]@{}
+        foreach ($id in $products.Keys | Sort-Object) {
+            foreach ($target in 'net8.0', 'net10.0') {
+                foreach ($extension in 'dll', 'pdb') {
+                    $path = "src/$id/bin/Release/$target/$id.$extension"
+                    $qualified["$id/lib/$target/$id.$extension"] = (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant()
+                }
+            }
+        }
+        [ordered]@{ schemaVersion = 1; commit = $commit; run = [long]$env:GITHUB_RUN_ID;
+            attempt = [int]$env:GITHUB_RUN_ATTEMPT; files = $qualified } |
+            ConvertTo-Json -Depth 4 | Set-Content -LiteralPath "$build/qualified-assemblies.json"
         $rawPack = Join-Path $build 'raw-packages'
         Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $rawPack "-p:RepositoryCommit=$commit"
         python -B eng/normalize-package-zip.py $rawPack $archives

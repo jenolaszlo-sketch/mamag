@@ -23,7 +23,10 @@ var database = Path.Combine(directory, "workflows.db");
 var effects = Path.Combine(directory, "provider-effects.txt");
 var planFile = Path.Combine(directory, "plan.json");
 var receiptFile = Path.Combine(directory, "predecessor.json");
+var retryFile = Path.Combine(directory, "retry-policy.json");
 var seed = mode == "seed" ? null : JsonSerializer.Deserialize<RecoverySeed>(await File.ReadAllTextAsync(receiptFile, ct))!;
+var recoveredAfterCancellation = false;
+var concurrentDefinitionWrites = 0;
 
 var catalogue = new InMemoryTrustedCatalogue([]);
 var admissionService = new WorkflowAdmissionService(new WorkflowCompiler(
@@ -46,6 +49,9 @@ await using var engine = new WorkflowEngine(store, registry);
 if (seed is null)
 {
     await File.WriteAllBytesAsync(planFile, registration.Definition.CanonicalBytes.ToArray(), ct);
+    var predecessorRetry = new RetryPolicy { MaxAttempts = 3, NonRetryableErrorTypes = [typeof(WorkflowStateException).FullName!] };
+    Require(!predecessorRetry.IsRetryable(new WorkflowStateException("historical state failure")), "historical retry decision changed during seeding");
+    await File.WriteAllTextAsync(retryFile, JsonSerializer.Serialize(predecessorRetry), ct);
     var native = await engine.StartAsync("migration-native", "1", new List<WorkflowDefinition>
     {
         new() { Name = "original-input", Version = "1" }
@@ -78,11 +84,42 @@ else if (mode == "reject")
 }
 else
 {
+    var retry = JsonSerializer.Deserialize<RetryPolicy>(await File.ReadAllTextAsync(retryFile, ct))!;
+    Require(retry.MaxAttempts == 3 && retry.NonRetryableErrorTypes is ["Penghou.Zhinu.WorkflowStateException"] &&
+            !retry.IsRetryable(new WorkflowStateException("historical state failure")) && retry.IsRetryable(new IOException("ordinary failure")),
+        "historical retry policy did not preserve its filtered and unfiltered outcomes");
     var native = (await engine.GetRunAsync(seed.NativeRun, ct))!;
     Require(native.InputType == seed.NativeInputType && native.InputType!.Contains("Penghou.Zhinu.WorkflowDefinition", StringComparison.Ordinal),
         "the predecessor's persisted CLR token changed");
     Require((await store.GetWaitAsync(seed.NativeRun, "wait", ct))?.Status == WaitStatus.Parked,
         "candidate did not recover the parked predecessor wait");
+#if !PREDECESSOR
+    using (var cancellation = new CancellationTokenSource())
+    {
+        cancellation.Cancel();
+        try
+        {
+            await store.GetWaitAsync(seed.NativeRun, "wait", cancellation.Token);
+            throw new InvalidOperationException("Historical-state access ignored its cancellation token.");
+        }
+        catch (OperationCanceledException error) when (error.CancellationToken == cancellation.Token)
+        {
+            recoveredAfterCancellation = (await store.GetWaitAsync(seed.NativeRun, "wait", ct))?.Status == WaitStatus.Parked;
+            Require(recoveredAfterCancellation, "Historical wait did not reopen after cancellation.");
+        }
+    }
+    var definitions = Path.Combine(directory, "definitions");
+    var original = WorkflowDefinitionDocument.LoadVerified(seed.CompiledFingerprint, originalBytes);
+    var writes = await Task.WhenAll(Enumerable.Range(0, 8).Select(_ =>
+        new DirectoryWorkflowDefinitionStore(definitions).StoreAsync(original, ct).AsTask()));
+    Require(writes.Count(write => write == WorkflowDefinitionWriteDisposition.Created) == 1 &&
+            writes.Count(write => write == WorkflowDefinitionWriteDisposition.AlreadyExists) == 7,
+        "concurrent publication did not preserve the single-winner invariant for the predecessor plan");
+    var published = await new DirectoryWorkflowDefinitionStore(definitions).ReadAsync(seed.CompiledFingerprint, ct);
+    Require(published is not null && published.CanonicalBytes.Span.SequenceEqual(originalBytes) &&
+            Directory.GetFiles(definitions).Length == 1, "concurrent publication left modified bytes or temporary files");
+    concurrentDefinitionWrites = writes.Length;
+#endif
     await engine.SendSignalAsync(seed.NativeRun, "release", "continued", ct);
     await engine.ExecuteAsync(seed.NativeRun, ct);
     var nativeResult = await engine.WaitForCompletionAsync<string>(seed.NativeRun, cancellationToken: ct);
@@ -101,7 +138,8 @@ else
 Console.WriteLine(JsonSerializer.Serialize(new
 {
     Mode = mode, Status = "passed", Runtime = typeof(WorkflowEngine).Assembly.FullName,
-    Language = typeof(WorkflowPlan).Assembly.FullName, EffectCount = File.ReadAllLines(effects).Length
+    Language = typeof(WorkflowPlan).Assembly.FullName, EffectCount = File.ReadAllLines(effects).Length,
+    RecoveredAfterCancellation = recoveredAfterCancellation, ConcurrentDefinitionWrites = concurrentDefinitionWrites
 }));
 
 static WorkflowPlan CreatePlan(string step)

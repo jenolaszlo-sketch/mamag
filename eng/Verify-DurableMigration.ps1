@@ -104,10 +104,11 @@ foreach ($tfm in 'net8.0', 'net10.0') {
         if (Test-Path -LiteralPath "$baseline/$sidecar") { throw "Predecessor database retained $sidecar." }
     }
     $baselineHash = (Get-FileHash -LiteralPath "$baseline/workflows.db" -Algorithm SHA256).Hash
+    $files = 'workflows.db', 'plan.json', 'predecessor.json', 'provider-effects.txt', 'retry-policy.json'
     foreach ($copy in 'successor', 'incompatible', 'rollback') {
         $directory = Join-Path $cell $copy
         New-Item -ItemType Directory -Path $directory | Out-Null
-        foreach ($file in 'workflows.db', 'plan.json', 'predecessor.json', 'provider-effects.txt') {
+        foreach ($file in $files) {
             Copy-Item -LiteralPath "$baseline/$file" -Destination $directory
         }
         if ((Get-FileHash -LiteralPath "$directory/workflows.db" -Algorithm SHA256).Hash -cne $baselineHash) {
@@ -116,7 +117,22 @@ foreach ($tfm in 'net8.0', 'net10.0') {
     }
     Invoke-Fixture $new resume "$cell/successor" "$cell/02-resume.log"
     Invoke-Fixture $new reject "$cell/incompatible" "$cell/03-reject.log"
-    Invoke-Fixture $old resume "$cell/rollback" "$cell/04-rollback.log"
+    $cellRoot = (Resolve-Path -LiteralPath $cell).Path
+    $rollback = Join-Path $cellRoot 'rollback'
+    $advanced = Join-Path $cellRoot 'rollback-before-restore'
+    Invoke-Fixture $new resume $rollback "$cell/04-before-restore.log"
+    $advancedHash = (Get-FileHash -LiteralPath "$rollback/workflows.db" -Algorithm SHA256).Hash
+    if ($advancedHash -ceq $baselineHash -or (Test-Path -LiteralPath "$rollback/workflows.db-wal") -or
+        (Test-Path -LiteralPath "$rollback/workflows.db-shm") -or
+        (Resolve-Path -LiteralPath $rollback).Path -cne $rollback -or (Test-Path -LiteralPath $advanced)) {
+        throw 'Rollback trial did not produce cold advanced state in the owned fixture path.'
+    }
+    Move-Item -LiteralPath $rollback -Destination $advanced
+    New-Item -ItemType Directory -Path $rollback | Out-Null
+    foreach ($file in $files) { Copy-Item -LiteralPath "$baseline/$file" -Destination $rollback }
+    $restoredHash = (Get-FileHash -LiteralPath "$rollback/workflows.db" -Algorithm SHA256).Hash
+    if ($restoredHash -cne $baselineHash) { throw 'The verified cold checkpoint was not restored.' }
+    Invoke-Fixture $old resume $rollback "$cell/05-rollback.log"
     if ((Get-FileHash -LiteralPath "$baseline/workflows.db" -Algorithm SHA256).Hash -cne $baselineHash) {
         throw 'The retained recovery copy changed.'
     }
@@ -125,7 +141,10 @@ foreach ($tfm in 'net8.0', 'net10.0') {
         baselineCommit = $admission.commit
         baselineRun = $admission.run
         baselineDatabaseSha256 = $baselineHash
+        databaseBeforeRestoreSha256 = $advancedHash
+        restoredDatabaseSha256 = $restoredHash
         preservedPlanSha256 = (Get-FileHash -LiteralPath "$baseline/plan.json").Hash
+        historicalRetryPolicySha256 = (Get-FileHash -LiteralPath "$baseline/retry-policy.json").Hash
         status = 'passed'
     } | ConvertTo-Json | Set-Content -LiteralPath "$cell/result.json"
 }

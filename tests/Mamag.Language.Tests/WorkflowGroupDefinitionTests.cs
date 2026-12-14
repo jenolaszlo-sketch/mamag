@@ -1,6 +1,4 @@
-using System.Runtime.InteropServices;
 using FluentAssertions;
-using Microsoft.Win32.SafeHandles;
 
 namespace Mamag.Language.Tests;
 
@@ -206,11 +204,7 @@ public sealed class WorkflowGroupDefinitionTests
             (await creator.StoreGroupedAsync(grouped, cancellationToken)).Should().Be(WorkflowDefinitionWriteDisposition.Created);
             var path = Directory.GetFiles(directory, "group-*.json").Single();
 
-            const uint deleteAccess = 0x00010000;
-            const uint openExisting = 3;
-            using var peer = OpenWindowsFile(path, deleteAccess, FileShare.Read | FileShare.Write | FileShare.Delete,
-                IntPtr.Zero, openExisting, 0, IntPtr.Zero);
-            Assert.False(peer.IsInvalid, $"Unable to model a Windows publisher handle (error {Marshal.GetLastPInvokeError()}).");
+            using var peer = WindowsDeleteAccessProbe.Open(path);
 
             var competing = new DirectoryWorkflowDefinitionStore(directory);
             var stored = await competing.ReadGroupedAsync(grouped.Fingerprint, cancellationToken);
@@ -301,8 +295,4 @@ public sealed class WorkflowGroupDefinitionTests
         Directory.CreateDirectory(path);
         return path;
     }
-
-    [DllImport("kernel32", EntryPoint = "CreateFileW", CharSet = CharSet.Unicode, SetLastError = true, ExactSpelling = true)]
-    private static extern SafeFileHandle OpenWindowsFile(string path, uint access, FileShare sharing, IntPtr security,
-        uint disposition, uint flags, IntPtr template);
 }

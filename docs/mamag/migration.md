@@ -24,6 +24,8 @@ Keep the family on matching preview versions. Change dependency registration cal
 
 Before changing binaries, quiesce workers and providers. Take a consistent SQLite backup using SQLite backup facilities, or use a cold copy after all connections close and the WAL has been checkpointed. Retain the immutable definition store, workflow name and version registrations, dependencies and binaries used to seed the database. Test on a copy with equivalent registration and provider configuration. Load persisted plan bytes through the definition integrity boundary and perform normal catalogue and capability admission before re-registering. A changed execution fingerprint requires the existing explicit migration or restart path.
 
+For `DirectoryWorkflowDefinitionStore`, use a private, host-owned writable directory. On Unix its filesystem must support atomic same-directory hard links. Filesystems without that capability fail the write explicitly. An interrupted writer can leave a unique staging file. Atomic publication prevents partial reads during a competing write. Power-loss durability is outside the directory store contract. Back up the published definitions with the database when you need both to recover together.
+
 Use the retained predecessor database, plan store and binaries when rolling back. Data written after cutover and externally visible provider effects need their own reconciliation. Restoring a database backup cannot undo external calls. Host-owned assembly or type renames need a host migration. The owned identity mapping covers the listed Mamag assemblies and does not infer a third-party alias.
 
 ## Pilandok downstream

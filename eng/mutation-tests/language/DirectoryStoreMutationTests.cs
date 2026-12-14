@@ -1,3 +1,5 @@
+using Mamag.Language.Tests;
+
 namespace Mamag.Language.Mutation.Tests;
 
 public sealed class DirectoryStoreMutationTests
@@ -61,6 +63,24 @@ public sealed class DirectoryStoreMutationTests
         await Assert.ThrowsAsync<ArgumentException>(() => reopened.ReadGroupedAsync("../foreign.json").AsTask());
         await Assert.ThrowsAsync<ArgumentException>(() => reopened.ReadGroupedAsync(definition.Fingerprint[..^1] + "G").AsTask());
         Assert.Single(Directory.GetFiles(fixture.DirectoryPath));
+    }
+
+    [Fact]
+    public async Task Grouped_definition_reads_and_duplicate_validation_allow_peer_delete_access()
+    {
+        Assert.True(OperatingSystem.IsWindows());
+        using var fixture = new StoreFixture();
+        var definition = fixture.Grouped;
+        Assert.Equal(WorkflowDefinitionWriteDisposition.Created, await fixture.Store.StoreGroupedAsync(definition));
+        var path = Assert.Single(Directory.GetFiles(fixture.DirectoryPath));
+        using var peer = WindowsDeleteAccessProbe.Open(path);
+
+        var reopened = new DirectoryWorkflowDefinitionStore(fixture.DirectoryPath);
+        var stored = await reopened.ReadGroupedAsync(definition.Fingerprint);
+        Assert.NotNull(stored);
+        Assert.Equal(definition.CanonicalBytes.ToArray(), stored!.CanonicalBytes.ToArray());
+        Assert.Equal(WorkflowDefinitionWriteDisposition.AlreadyExists, await reopened.StoreGroupedAsync(definition));
+        Assert.Equal(path, Assert.Single(Directory.GetFiles(fixture.DirectoryPath)));
     }
 
     private sealed class StoreFixture : IDisposable

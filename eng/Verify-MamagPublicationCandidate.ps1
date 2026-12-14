@@ -49,6 +49,7 @@ if ("sha256:$((Get-FileHash -LiteralPath $archive).Hash.ToLowerInvariant())" -cn
 $unpacked = Join-Path $ArtifactsDirectory 'verified'
 Expand-Archive -LiteralPath $archive -DestinationPath $unpacked
 python -B "$PSScriptRoot/verify-mamag-release.py" --packages $unpacked --manifest "$unpacked/release-candidate.json" `
+    --qualified-assemblies "$unpacked/qualified-assemblies.json" `
     --commit $commit --run $RunId --attempt $run.run_attempt
 if ($LASTEXITCODE) { throw 'Canonical release verification refused the candidate.' }
 & "$PSScriptRoot/Verify-PackageSourceLink.ps1" -PackageDirectory $unpacked -Commit $commit `

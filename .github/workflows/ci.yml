@@ -42,6 +42,10 @@ jobs:
           dotnet-version: |
             8.0.x
             10.0.x
+            11.0.100
+      - name: Admit the exact canonical build environment
+        if: matrix.os == 'ubuntu-latest'
+        run: ./eng/Confirm-MamagCanonicalBuild.ps1
       - name: Use runner volume for temporary workflow databases
         run: |
           $temporary = Join-Path $env:RUNNER_TEMP 'mamag-databases'
@@ -316,7 +320,7 @@ jobs:
     needs: [build, consumer-proof, durable-migration, pilandok-baseline]
     if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 18
     permissions:
       contents: read
       actions: read
@@ -324,6 +328,12 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+            11.0.100
       - uses: actions/download-artifact@v6
         with:
           name: mamag-packages-ubuntu-latest
@@ -335,14 +345,12 @@ jobs:
       - name: Verify the canonical build and release candidate
         run: |
           $archives = Join-Path $env:RUNNER_TEMP 'mamag-release'
-          $runner = Get-Content -Raw -LiteralPath (Join-Path $env:RUNNER_TEMP 'mamag-build-evidence/dotnet-info.txt')
-          if ($runner -notmatch '(?m)^ Version:\s+11\.0\.100\s*$' -or
-              $runner -notmatch '(?m)^ OS Version:\s+26\.04\s*$' -or $runner -notmatch '(?m)^ RID:\s+linux-x64\s*$') {
-            throw 'The archived build did not use the canonical Ubuntu 26.04, Linux x64 and .NET SDK 11.0.100 process.'
-          }
+          ./eng/Confirm-MamagCanonicalBuild.ps1 -InfoFile (Join-Path $env:RUNNER_TEMP 'mamag-build-evidence/dotnet-info.txt')
           $source = git rev-parse HEAD
           if ($LASTEXITCODE -or $source -cne $env:GITHUB_SHA) { throw 'Verified source differs from the CI checkout.' }
+          Copy-Item -LiteralPath (Join-Path $env:RUNNER_TEMP 'mamag-build-evidence/qualified-assemblies.json') -Destination $archives
           python -B eng/verify-mamag-release.py --packages $archives --manifest "$archives/release-candidate.json" `
+            --qualified-assemblies "$archives/qualified-assemblies.json" `
             --commit $source --run $env:GITHUB_RUN_ID --attempt $env:GITHUB_RUN_ATTEMPT --create `
             --controls "$archives/release-negative-controls.json"
           if ($LASTEXITCODE) { throw 'Canonical package verifier rejected the artifact set.' }
@@ -350,9 +358,36 @@ jobs:
           [xml] $props = Get-Content -Raw -LiteralPath 'Directory.Build.props'
           ./eng/Verify-PackageAssemblyIdentity.ps1 -ArchiveDirectory $archives -PackageVersion $props.Project.PropertyGroup.Version `
             -OutputPath "$archives/release-assembly-identities.json"
+      - name: Compare a clean canonical build with the qualified archives
+        run: |
+          ./eng/Confirm-MamagCanonicalBuild.ps1
+          $archive = Join-Path $env:RUNNER_TEMP 'mamag-release'
+          dotnet --info | Set-Content -LiteralPath "$archive/release-rebuild-dotnet-info.txt"
+          if ($LASTEXITCODE) { throw 'Could not record the clean build toolchain.' }
+          dotnet restore Mamag.slnx
+          if ($LASTEXITCODE) { throw 'Clean canonical package restore failed.' }
+          dotnet build Mamag.slnx -c Release --no-restore
+          if ($LASTEXITCODE) { throw 'Clean canonical package build failed.' }
+          $raw = Join-Path $env:RUNNER_TEMP 'mamag-independent-build-raw'
+          $normalized = Join-Path $env:RUNNER_TEMP 'mamag-independent-build'
+          dotnet pack Mamag.slnx -c Release --no-build --no-restore -o $raw "-p:RepositoryCommit=$env:GITHUB_SHA"
+          if ($LASTEXITCODE) { throw 'Clean canonical package pack failed.' }
+          python -B eng/normalize-package-zip.py $raw $normalized
+          if ($LASTEXITCODE) { throw 'Clean canonical archive normalization failed.' }
+          python -B eng/verify-package-reproducibility.py $archive $normalized "$archive/release-independent-build.json" --require-archive-equality
+          if ($LASTEXITCODE) { throw 'Independent canonical archives differ.' }
       - name: Retain the verified candidate and negative-control evidence
         uses: actions/upload-artifact@v6
         with:
           name: mamag-verified-release-candidate
           path: ${{ runner.temp }}/mamag-release/*
           if-no-files-found: error
+      - name: Retain release verification observations on failure
+        if: failure()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-release-unsuccessful-observations
+          path: |
+            ${{ runner.temp }}/mamag-release/*.json
+            ${{ runner.temp }}/mamag-release/*.txt
+          if-no-files-found: warn
