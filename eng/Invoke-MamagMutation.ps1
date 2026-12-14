@@ -62,7 +62,7 @@ foreach ($campaign in $campaigns) {
     @{ 'stryker-config' = @{
         project = "$($campaign.project).csproj"; 'target-framework' = 'net8.0'; reporters = @('json', 'cleartext')
         mutate = @("**/$($campaign.source)"); concurrency = 2; 'mutation-level' = 'standard'
-        'break-on-initial-test-failure' = $true
+        'break-on-initial-test-failure' = $true; 'coverage-analysis' = 'off'
     } } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $settings
     $configDigest = (Get-FileHash -LiteralPath $settings -Algorithm SHA256).Hash.ToLowerInvariant()
     Push-Location -LiteralPath "$root/tests/$($campaign.project).Tests"
@@ -89,6 +89,8 @@ foreach ($campaign in $campaigns) {
         $entry.mutants = @($entry.mutants | Select-Object -Skip 1)
         $native | ConvertTo-Json -Depth 100 | Set-Content -LiteralPath $bad
         Invoke-Harness "$cell/control-reconciliation.json" 2 @('reconcile', '--input', $normalized, '--raw', $bad)
+        $population = (Get-Content -Raw -LiteralPath "$cell/normalization.json" | ConvertFrom-Json).data.population
+        if ($population.killed -eq 0) { throw 'No known executable mutant was killed. The effectiveness result is not admitted.' }
     } catch {
         $failures.Add("$($campaign.id): $($_.Exception.Message)")
     } finally { Pop-Location }
@@ -97,3 +99,6 @@ if ($failures.Count) {
     $failures | Set-Content -LiteralPath "$results/campaign-failures.txt"
     throw ($failures -join [Environment]::NewLine)
 }
+# The script intentionally observes a non-zero native exit in each negative control.
+# Only fully verified campaigns reach this point.
+$global:LASTEXITCODE = 0
