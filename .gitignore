@@ -1,8 +1,8 @@
 bin/
 obj/
 artifacts/
-!src/Penghou.Zhinu.Sqlite/Persistence/Artifacts/
-!src/Penghou.Zhinu.Sqlite/Persistence/Artifacts/*.cs
+!src/Mamag.Runtime.Sqlite/Persistence/Artifacts/
+!src/Mamag.Runtime.Sqlite/Persistence/Artifacts/*.cs
 TestResults/
 .vs/
 *.user
