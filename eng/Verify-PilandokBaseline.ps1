@@ -17,8 +17,10 @@ $references = foreach ($package in $baseline.packages) {
   <PropertyGroup>
     <OutputType>Exe</OutputType><TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Program.cs" />
 $($references -join "`n")
   </ItemGroup>
 </Project>

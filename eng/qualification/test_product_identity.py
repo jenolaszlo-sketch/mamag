@@ -41,6 +41,13 @@ class ProductIdentityTests(unittest.TestCase):
         (self.project.parent / "Stale.cs").write_text("namespace Penghou.Zhinu;\n", encoding="utf-8")
         self.assertTrue(any("legacy source namespace" in error for error in identity.diagnostics(self.root)))
 
+    def test_downstream_production_dependency_is_rejected(self):
+        original = self.project.read_text(encoding="utf-8")
+        self.project.write_text(original.replace("</Project>",
+            '<ItemGroup><PackageReference Include="Pilandok.Planning.Durable" Version="0.1.0-preview.7" />'
+            '</ItemGroup></Project>'), encoding="utf-8")
+        self.assertTrue(any("Pilandok production dependency" in error for error in identity.diagnostics(self.root)))
+
 
 if __name__ == "__main__":
     unittest.main()

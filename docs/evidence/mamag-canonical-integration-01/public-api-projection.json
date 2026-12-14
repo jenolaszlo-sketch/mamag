@@ -1,0 +1,181 @@
+{
+  "baseline": "b73479bff358810c173b30d0c54aed42b3b99513",
+  "baselines": [
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Inference.Baize/PublicAPI.Shipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Inference.Baize/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 115,
+      "candidate_entries": 115,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Compiler/PublicAPI.Shipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Compiler/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 376,
+      "candidate_entries": 376,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Runtime/PublicAPI.Shipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Runtime/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 137,
+      "candidate_entries": 137,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language/PublicAPI.Shipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 1374,
+      "candidate_entries": 1374,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Agents/PublicAPI.Shipped.txt",
+      "predecessor_entries": 13,
+      "candidate_entries": 13,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Agents/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 8,
+      "candidate_entries": 8,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Shipped.txt",
+      "predecessor_entries": 3,
+      "candidate_entries": 3,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Hosting/PublicAPI.Shipped.txt",
+      "predecessor_entries": 8,
+      "candidate_entries": 8,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Hosting/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 4,
+      "candidate_entries": 4,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.OpenTelemetry/PublicAPI.Shipped.txt",
+      "predecessor_entries": 3,
+      "candidate_entries": 3,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.OpenTelemetry/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 1,
+      "candidate_entries": 1,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Sqlite/PublicAPI.Shipped.txt",
+      "predecessor_entries": 117,
+      "candidate_entries": 117,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Sqlite/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 88,
+      "candidate_entries": 88,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Testing/PublicAPI.Shipped.txt",
+      "predecessor_entries": 42,
+      "candidate_entries": 42,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Testing/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 13,
+      "candidate_entries": 13,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime/PublicAPI.Shipped.txt",
+      "predecessor_entries": 1000,
+      "candidate_entries": 1000,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    },
+    {
+      "from": "src/Penghou.Zhinu/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime/PublicAPI.Unshipped.txt",
+      "predecessor_entries": 1595,
+      "candidate_entries": 1595,
+      "removed_after_projection": [],
+      "added_after_projection": []
+    }
+  ]
+}

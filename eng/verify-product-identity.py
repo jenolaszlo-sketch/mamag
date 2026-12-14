@@ -16,6 +16,7 @@ PRODUCTS = {
 }
 LEGACY = re.compile(r"^Penghou\.(?:Zhinu|Fuwen)(?:\.|$)")
 NAMESPACE = re.compile(r"^\s*namespace\s+(Penghou\.(?:Zhinu|Fuwen)(?:\.[\w.]+)?)\b", re.M)
+PILANDOK = re.compile(r"^Pilandok(?:\.|$)")
 REPOSITORY = "https://github.com/jenolaszlo-sketch/mamag"
 
 
@@ -35,15 +36,20 @@ def diagnostics(root):
             if identity != path.stem:
                 errors.append(f"package/project identity mismatch: {relative}")
             projects.add(identity)
-        if any(LEGACY.match(node.attrib["Include"]) for node in project.findall(".//PackageReference")):
+        dependencies = {node.get("Include", "") for node in project.findall(".//PackageReference")}
+        if any(LEGACY.match(dependency) for dependency in dependencies):
             errors.append(f"legacy product dependency: {relative}")
+        if Path(relative).parts[0] == "src" and any(PILANDOK.match(dependency) for dependency in dependencies):
+            errors.append(f"Pilandok production dependency: {relative}")
     if projects != PRODUCTS:
         errors.append("packable solution project inventory differs from the product family")
-    for file in (root / "src").glob("Mamag.*/**/*.cs"):
-        if {"bin", "obj"}.intersection(file.relative_to(root).parts):
-            continue
-        if NAMESPACE.search(file.read_text(encoding="utf-8-sig")):
-            errors.append(f"legacy source namespace: {file.relative_to(root)}")
+    for folder in ("src", "tests", "samples"):
+        for file in (root / folder).rglob("*.cs"):
+            relative = file.relative_to(root)
+            if {"bin", "obj"}.intersection(relative.parts):
+                continue
+            if NAMESPACE.search(file.read_text(encoding="utf-8-sig")):
+                errors.append(f"legacy source namespace: {relative}")
     return errors
 
 
@@ -60,7 +66,8 @@ def metadata(root, directory, commit):
             assert meta.findtext("{*}license") == "Apache-2.0", identity
             repo = meta.find("{*}repository").attrib
             assert repo["url"] == REPOSITORY and repo.get("commit") == commit, identity
-            assert not any(LEGACY.match(dep.attrib["id"]) for dep in meta.findall(".//{*}dependency")), identity
+            dependencies = {dep.attrib["id"] for dep in meta.findall(".//{*}dependency")}
+            assert not any(LEGACY.match(dep) or PILANDOK.match(dep) for dep in dependencies), identity
             project = ET.parse(root / "src" / identity / f"{identity}.csproj")
             tfms = (project.findtext(".//TargetFrameworks") or project.findtext(".//TargetFramework")).split(";")
             assert sorted(name for name in archive.namelist() if name.startswith("lib/") and name.endswith(".dll")) == sorted(
