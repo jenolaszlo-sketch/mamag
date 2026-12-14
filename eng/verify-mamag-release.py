@@ -45,10 +45,17 @@ def package_metadata(zip_file, product, version, commit):
 
 def groups(metadata, container, item, value):
     result = {}
-    for group in metadata.findall(f'{{*}}{container}/{{*}}group'):
+    parents = metadata.findall(f'{{*}}{container}')
+    require(len(parents) <= 1, f'Duplicate {container} element')
+    if not parents:
+        return result
+    for group in parents[0]:
+        require(group.tag.rsplit('}', 1)[-1] == 'group', f'Unexpected ungrouped {container} entry')
         framework = group.attrib['targetFramework']
         require(framework not in result, 'Duplicate framework group')
-        pairs = [(node.attrib[item], node.get(value) if value else None) for node in group]
+        element = 'dependency' if value else 'frameworkReference'
+        require(all(node.tag.rsplit('}', 1)[-1] == element for node in group), f'Unexpected {container} group member')
+        pairs = [(node.attrib[item], node.attrib[value] if value else None) for node in group]
         require(len(pairs) == len(dict(pairs)), 'Duplicate dependency or framework reference')
         result[framework] = dict(pairs) if value else sorted(key for key, _ in pairs)
     return result

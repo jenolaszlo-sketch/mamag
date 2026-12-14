@@ -99,11 +99,18 @@ jobs:
             ${{ runner.temp }}/mamag/build/source-assets/*.json
             ${{ runner.temp }}/mamag/build/assembly-loads/*.jsonl
             ${{ runner.temp }}/mamag/build/dotnet-info.txt
-            ${{ runner.temp }}/mamag-filesystem-probe.txt
             ${{ runner.temp }}/mamag/build/*.json
             ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/qualification.json
             ${{ runner.temp }}/mamag/build/runtime-package-qualification/**/logs/*.log
           if-no-files-found: ignore
+
+      - name: Retain the mounted filesystem capability evidence
+        if: always() && matrix.os == 'ubuntu-latest'
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-definition-filesystem-ubuntu-latest
+          path: ${{ runner.temp }}/mamag-filesystem-probe.txt
+          if-no-files-found: warn
 
   consumer-proof:
     if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
