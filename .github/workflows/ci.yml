@@ -4,6 +4,11 @@ on:
   push:
     branches: [main, codex/zhinu-activity-groups, codex/zg-rq-02-zhinu]
   workflow_dispatch:
+    inputs:
+      mutation_only:
+        description: Run the bounded native mutation campaigns instead of full CI
+        type: boolean
+        default: false
   pull_request:
     branches: [main]
 
@@ -16,6 +21,7 @@ defaults:
 
 jobs:
   build:
+    if: ${{ inputs.mutation_only != true }}
     strategy:
       fail-fast: false
       matrix:
@@ -64,6 +70,7 @@ jobs:
           if-no-files-found: ignore
 
   consumer-proof:
+    if: ${{ inputs.mutation_only != true }}
     needs: build
     strategy:
       fail-fast: false
@@ -104,6 +111,7 @@ jobs:
           if-no-files-found: ignore
 
   durable-migration:
+    if: ${{ inputs.mutation_only != true }}
     needs: build
     strategy:
       fail-fast: false
@@ -165,6 +173,7 @@ jobs:
           if-no-files-found: ignore
 
   pilandok-baseline:
+    if: ${{ inputs.mutation_only != true }}
     strategy:
       fail-fast: false
       matrix:
@@ -189,3 +198,33 @@ jobs:
           name: mamag-pilandok-${{ matrix.os }}
           path: ${{ runner.temp }}/mamag-pilandok/*.json
           if-no-files-found: ignore
+
+  native-mutation:
+    if: ${{ inputs.mutation_only == true }}
+    runs-on: windows-latest
+    timeout-minutes: 45
+    concurrency:
+      group: mamag-native-mutation
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Run pinned native campaigns and independent reconciliation
+        run: ./eng/Invoke-MamagMutation.ps1 -ResultsDirectory (Join-Path $env:RUNNER_TEMP 'mamag-mutation')
+      - name: Retain native reports and execution receipts
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-native-mutation-windows
+          path: |
+            ${{ runner.temp }}/mamag-mutation/*.json
+            ${{ runner.temp }}/mamag-mutation/*.txt
+            ${{ runner.temp }}/mamag-mutation/runtime-retry/**
+            ${{ runner.temp }}/mamag-mutation/language-directory-store/**
+          if-no-files-found: error
