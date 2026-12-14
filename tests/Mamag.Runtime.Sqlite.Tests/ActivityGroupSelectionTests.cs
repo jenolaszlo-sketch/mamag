@@ -109,7 +109,7 @@ public sealed class ActivityGroupSelectionTests(ITestOutputHelper testOutput) : 
         (await WorkerAsync(runPath, "recover-omit")).Should().Be(0);
         var receipt = JsonSerializer.Deserialize<SelectionOmission>(await File.ReadAllTextAsync(runPath + ".omission", Ct))!;
         receipt.Status.Should().Be(WorkflowStatus.Failed);
-        receipt.ErrorType.Should().Be(typeof(WorkflowConfigurationException).FullName);
+        receipt.ErrorType.Should().Be("Penghou.Zhinu.WorkflowConfigurationException");
         receipt.ErrorMessage.Should().Be("Workflow completed with an incomplete grouped fan-out enumeration.");
         (await CreateStore().HasIncompleteGroupFanOutAsync(id, Ct)).Should().BeTrue();
         var after = await SnapshotAsync(id);

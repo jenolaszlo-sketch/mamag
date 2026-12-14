@@ -255,7 +255,7 @@ public sealed class WorkflowAuthorizationTests : WorkflowEngineTestBase
         var failedRun = await unprotectedEngine.GetRunAsync(runId, TestContext.Current.CancellationToken);
 
         failedRun!.Status.Should().Be(WorkflowStatus.Failed);
-        failedRun.Error!.Type.Should().Be(typeof(WorkflowAuthorizationException).FullName);
+        failedRun.Error!.Type.Should().Be("Penghou.Zhinu.WorkflowAuthorizationException");
         workflow.Calls.Should().Be(0);
     }
 

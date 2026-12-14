@@ -112,7 +112,7 @@ public sealed class DurableLoopTests : WorkflowEngineTestBase
         var failure = await action.Should()
             .ThrowAsync<WorkflowExecutionFailedException>();
         failure.Which.Error.Type.Should().Be(
-            typeof(LoopLimitExceededException).FullName);
+            "Penghou.Zhinu.LoopLimitExceededException");
         failure.Which.Error.Message.Should().Contain("limit of 2 iterations");
         workflow.BodyCalls.Should().Be(2);
 
@@ -256,7 +256,7 @@ public sealed class DurableLoopTests : WorkflowEngineTestBase
         var failure = await action.Should()
             .ThrowAsync<WorkflowExecutionFailedException>();
         failure.Which.Error.Type.Should().Be(
-            typeof(WorkflowStateException).FullName);
+            "Penghou.Zhinu.WorkflowStateException");
         failure.Which.Error.Message.Should().Contain("different loop scope");
     }
 

@@ -146,7 +146,7 @@ public sealed class DurableNestedLoopTests : WorkflowEngineTestBase
         var failure = await action.Should()
             .ThrowAsync<WorkflowExecutionFailedException>();
         failure.Which.Error.Type.Should().Be(
-            typeof(WorkflowStateException).FullName);
+            "Penghou.Zhinu.WorkflowStateException");
         failure.Which.Error.Message.Should().Contain("different loop scope");
     }
 
@@ -167,7 +167,7 @@ public sealed class DurableNestedLoopTests : WorkflowEngineTestBase
         var failure = await action.Should()
             .ThrowAsync<WorkflowExecutionFailedException>();
         failure.Which.Error.Type.Should().Be(
-            typeof(LoopNestingLimitExceededException).FullName);
+            "Penghou.Zhinu.LoopNestingLimitExceededException");
         failure.Which.Error.Message.Should().Contain("configured maximum of 1");
     }
 

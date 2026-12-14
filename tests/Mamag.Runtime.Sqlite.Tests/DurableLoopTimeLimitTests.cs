@@ -36,7 +36,7 @@ public sealed class DurableLoopTimeLimitTests : WorkflowEngineTestBase
         var failure = await action.Should()
             .ThrowAsync<WorkflowExecutionFailedException>();
         failure.Which.Error.Type.Should().Be(
-            typeof(LoopLimitExceededException).FullName);
+            "Penghou.Zhinu.LoopLimitExceededException");
         failure.Which.Error.Message.Should().Contain("exceeded its deadline");
         workflow.BodyCalls.Should().Be(0);
 
@@ -126,7 +126,7 @@ public sealed class DurableLoopTimeLimitTests : WorkflowEngineTestBase
             runId,
             TestContext.Current.CancellationToken);
         run!.Status.Should().Be(WorkflowStatus.Failed);
-        run.Error!.Type.Should().Be(typeof(LoopLimitExceededException).FullName);
+        run.Error!.Type.Should().Be("Penghou.Zhinu.LoopLimitExceededException");
         run.Error.Message.Should().Contain("time budget");
         resumed.BodyCalls.Should().Be(0);
 

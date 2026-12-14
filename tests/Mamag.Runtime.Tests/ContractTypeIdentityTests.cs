@@ -24,4 +24,16 @@ public sealed class ContractTypeIdentityTests
         var hostType = typeof(List<ContractTypeIdentityTests>);
         SerializationIdentity.TypeId(hostType).Should().Be($"{hostType.FullName}, {hostType.Assembly.GetName().Name}");
     }
+
+    [Fact]
+    public void Retry_policies_recognize_both_current_and_persisted_exception_names()
+    {
+        var failure = new WorkflowStateException("committed operation cannot be replayed");
+        var legacy = new RetryPolicy { NonRetryableErrorTypes = ["Penghou.Zhinu.ZhinuException"] };
+        var current = new RetryPolicy { NonRetryableErrorTypes = [typeof(WorkflowStateException).FullName!] };
+
+        legacy.IsRetryable(failure).Should().BeFalse();
+        current.IsRetryable(failure).Should().BeFalse();
+        legacy.IsRetryable(new InvalidOperationException()).Should().BeTrue();
+    }
 }

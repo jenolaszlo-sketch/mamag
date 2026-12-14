@@ -211,7 +211,7 @@ public sealed class RollbackTests : WorkflowEngineTestBase
         var compensation = compensations.Single();
         compensation.Status.Should().Be(CompensationStatus.Failed);
         compensation.Error!.Type.Should().Be(
-            typeof(WorkflowTimeoutException).FullName);
+            "Penghou.Zhinu.WorkflowTimeoutException");
         compensation.Error.Message.Should().Contain("execution timeout");
     }
 

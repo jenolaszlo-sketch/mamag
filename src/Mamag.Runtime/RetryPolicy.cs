@@ -21,7 +21,7 @@ public sealed record RetryPolicy
     /// <summary>
     /// Exception type full names (including base types) that never retry.
     /// Null or empty retries every failure, preserving historical behavior.
-    /// Type names are data and persist safely; delegates never do.
+    /// Use current CLR names or the historical persisted names of Mamag-owned exception types.
     /// </summary>
     public IReadOnlyList<string>? NonRetryableErrorTypes { get; init; }
 
@@ -33,7 +33,8 @@ public sealed record RetryPolicy
             return true;
         for (var type = exception.GetType(); type is not null; type = type.BaseType)
         {
-            if (NonRetryableErrorTypes.Contains(type.FullName, StringComparer.Ordinal))
+            if (NonRetryableErrorTypes.Contains(type.FullName, StringComparer.Ordinal) ||
+                NonRetryableErrorTypes.Contains(ContractTypeIdentity.FullName(type), StringComparer.Ordinal))
                 return false;
         }
         return true;

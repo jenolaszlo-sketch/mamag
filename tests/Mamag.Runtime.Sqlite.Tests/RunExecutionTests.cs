@@ -279,7 +279,7 @@ public sealed class RunExecutionTests : WorkflowEngineTestBase
             runId,
             TestContext.Current.CancellationToken)).Single();
         step.Status.Should().Be(StepStatus.Failed);
-        step.Error!.Type.Should().Be(typeof(WorkflowTimeoutException).FullName);
+        step.Error!.Type.Should().Be("Penghou.Zhinu.WorkflowTimeoutException");
     }
 
     [Fact]
@@ -320,7 +320,7 @@ public sealed class RunExecutionTests : WorkflowEngineTestBase
             runId,
             TestContext.Current.CancellationToken);
         run!.Status.Should().Be(WorkflowStatus.Failed);
-        run.Error!.Type.Should().Be(typeof(WorkflowTimeoutException).FullName);
+        run.Error!.Type.Should().Be("Penghou.Zhinu.WorkflowTimeoutException");
         workflow.FirstCalls.Should().Be(0);
     }
 
