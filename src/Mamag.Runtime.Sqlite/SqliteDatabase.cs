@@ -147,8 +147,11 @@ public sealed class SqliteDatabase : IZhinuSqliteDatabase, IZhinuSqliteDatabaseR
         CancellationToken cancellationToken) =>
         OpenCoreAsync(freshConnectionString, cancellationToken);
 
-    private async ValueTask<SqliteConnection> OpenCoreAsync(
-        string connectionStringToUse,
+    private ValueTask<SqliteConnection> OpenCoreAsync(string connectionStringToUse, CancellationToken cancellationToken) =>
+        OpenCoreAsync(new SqliteConnection(connectionStringToUse), cancellationToken);
+
+    internal async ValueTask<SqliteConnection> OpenCoreAsync(
+        SqliteConnection connection,
         CancellationToken cancellationToken)
     {
         using var activity = Options.EnableDetailedDiagnostics
@@ -157,7 +160,6 @@ public sealed class SqliteDatabase : IZhinuSqliteDatabase, IZhinuSqliteDatabaseR
                 ActivityKind.Client)
             : null;
         var started = Stopwatch.GetTimestamp();
-        var connection = new SqliteConnection(connectionStringToUse);
         try
         {
             await connection.OpenAsync(cancellationToken).ConfigureAwait(false);

@@ -1,9 +1,13 @@
+using System.Runtime.InteropServices;
 using FluentAssertions;
+using Microsoft.Win32.SafeHandles;
 
 namespace Mamag.Language.Tests;
 
 public sealed class WorkflowGroupDefinitionTests
 {
+    public static bool IsWindows => OperatingSystem.IsWindows();
+
     [Fact]
     public void Manifest_is_canonical_and_detached_from_input_collections()
     {
@@ -188,6 +192,65 @@ public sealed class WorkflowGroupDefinitionTests
         }
     }
 
+    [Fact(Skip = "Requires Windows delete-access sharing semantics.", SkipUnless = nameof(IsWindows))]
+    public async Task Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access()
+    {
+        var directory = NewTemporaryDirectory();
+        var cancellationToken = TestContext.Current.CancellationToken;
+        try
+        {
+            var grouped = CreateGroupedDefinition();
+            var creator = new DirectoryWorkflowDefinitionStore(directory);
+            (await creator.StoreGroupedAsync(grouped, cancellationToken)).Should().Be(WorkflowDefinitionWriteDisposition.Created);
+            var path = Directory.GetFiles(directory, "group-*.json").Single();
+
+            const uint deleteAccess = 0x00010000;
+            const uint openExisting = 3;
+            using var peer = OpenWindowsFile(path, deleteAccess, FileShare.Read | FileShare.Write | FileShare.Delete,
+                IntPtr.Zero, openExisting, 0, IntPtr.Zero);
+            Assert.False(peer.IsInvalid, $"Unable to model a Windows publisher handle (error {Marshal.GetLastPInvokeError()}).");
+
+            var competing = new DirectoryWorkflowDefinitionStore(directory);
+            var stored = await competing.ReadGroupedAsync(grouped.Fingerprint, cancellationToken);
+            stored.Should().NotBeNull();
+            stored!.CanonicalBytes.ToArray().Should().Equal(grouped.CanonicalBytes.ToArray());
+            (await competing.StoreGroupedAsync(grouped, cancellationToken)).Should().Be(WorkflowDefinitionWriteDisposition.AlreadyExists);
+            Directory.EnumerateFiles(directory, "*.tmp").Should().BeEmpty();
+        }
+        finally
+        {
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
+    [Fact]
+    public async Task Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes()
+    {
+        var directory = NewTemporaryDirectory();
+        try
+        {
+            var grouped = CreateGroupedDefinition();
+            var store = new DirectoryWorkflowDefinitionStore(directory);
+            using var cancelled = CancellationTokenSource.CreateLinkedTokenSource(TestContext.Current.CancellationToken);
+            await cancelled.CancelAsync();
+
+            var write = () => store.StoreGroupedAsync(grouped, cancelled.Token).AsTask();
+            await write.Should().ThrowAsync<OperationCanceledException>();
+            Directory.EnumerateFileSystemEntries(directory).Should().BeEmpty();
+            var validToken = TestContext.Current.CancellationToken;
+            (await store.StoreGroupedAsync(grouped, validToken)).Should().Be(WorkflowDefinitionWriteDisposition.Created);
+            await write.Should().ThrowAsync<OperationCanceledException>();
+            var reopened = new DirectoryWorkflowDefinitionStore(directory);
+            (await reopened.ReadGroupedAsync(grouped.Fingerprint, validToken))!.CanonicalBytes.ToArray()
+                .Should().Equal(grouped.CanonicalBytes.ToArray());
+            Directory.EnumerateFiles(directory, "*.tmp").Should().BeEmpty();
+        }
+        finally
+        {
+            Directory.Delete(directory, recursive: true);
+        }
+    }
+
     private static WorkflowGroupDefinition[] Definitions(int sourceOffset = 10) =>
     [
         new WorkflowGroupDefinition("macro/review", null, WorkflowGroupKind.Macro, "Macro review", 0,
@@ -218,4 +281,8 @@ public sealed class WorkflowGroupDefinitionTests
         Directory.CreateDirectory(path);
         return path;
     }
+
+    [DllImport("kernel32", EntryPoint = "CreateFileW", CharSet = CharSet.Unicode, SetLastError = true, ExactSpelling = true)]
+    private static extern SafeFileHandle OpenWindowsFile(string path, uint access, FileShare sharing, IntPtr security,
+        uint disposition, uint flags, IntPtr template);
 }

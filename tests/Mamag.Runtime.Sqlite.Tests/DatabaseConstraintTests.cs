@@ -1,5 +1,6 @@
 using FluentAssertions;
 using Microsoft.Data.Sqlite;
+using System.Data;
 using System.Globalization;
 #pragma warning disable xUnit1051
 
@@ -7,6 +8,33 @@ namespace Mamag.Runtime.Sqlite.Tests;
 
 public sealed class DatabaseConstraintTests : WorkflowEngineTestBase
 {
+    [Fact]
+    public async Task Cancel_after_native_open_retires_connection_and_preserves_committed_database()
+    {
+        var path = Path.Combine(root, "open-cancellation.db");
+        var database = new SqliteDatabase(new ZhinuSqliteOptions { DatabasePath = path, Pooling = false });
+        var token = TestContext.Current.CancellationToken;
+        await database.InitializeAsync(token);
+        await ExecuteAsync(database, "CREATE TABLE open_cancellation_marker (value INTEGER NOT NULL); INSERT INTO open_cancellation_marker VALUES (73);");
+        using var cancel = CancellationTokenSource.CreateLinkedTokenSource(token);
+        await using var native = new SqliteConnection(new SqliteConnectionStringBuilder { DataSource = path, Pooling = false }.ToString());
+        var opened = false;
+        native.StateChange += (_, state) =>
+        {
+            if (state.CurrentState == ConnectionState.Open)
+            {
+                opened = true;
+                cancel.Cancel();
+            }
+        };
+
+        var open = () => database.OpenCoreAsync(native, cancel.Token).AsTask();
+        await open.Should().ThrowAsync<OperationCanceledException>();
+        opened.Should().BeTrue();
+        native.State.Should().Be(ConnectionState.Closed);
+        Convert.ToInt32(await ScalarAsync(database, "SELECT value FROM open_cancellation_marker;")).Should().Be(73);
+    }
+
     private async Task<IZhinuSqliteDatabase> CreateFreshDatabaseAsync(string name)
     {
         var database = new SqliteDatabase(new ZhinuSqliteOptions
