@@ -51,8 +51,8 @@ Invoke-Harness "$results/harness-controls.json" 0 @('controls')
     ConvertTo-Json | Set-Content -LiteralPath "$results/execution.json"
 
 $campaigns = @(
-    @{ id = 'runtime-retry'; project = 'Mamag.Runtime'; source = 'RetryPolicy.cs' },
-    @{ id = 'language-directory-store'; project = 'Mamag.Language'; source = 'DirectoryWorkflowDefinitionStore.cs' }
+    @{ id = 'runtime-retry'; project = 'Mamag.Runtime'; test = 'runtime'; source = 'RetryPolicy.cs' },
+    @{ id = 'language-directory-store'; project = 'Mamag.Language'; test = 'language'; source = 'DirectoryWorkflowDefinitionStore.cs' }
 )
 $failures = [Collections.Generic.List[string]]::new()
 foreach ($campaign in $campaigns) {
@@ -62,10 +62,10 @@ foreach ($campaign in $campaigns) {
     @{ 'stryker-config' = @{
         project = "$($campaign.project).csproj"; 'target-framework' = 'net8.0'; reporters = @('json', 'cleartext')
         mutate = @("**/$($campaign.source)"); concurrency = 2; 'mutation-level' = 'standard'
-        'break-on-initial-test-failure' = $true; 'coverage-analysis' = 'off'
+        'break-on-initial-test-failure' = $true
     } } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $settings
     $configDigest = (Get-FileHash -LiteralPath $settings -Algorithm SHA256).Hash.ToLowerInvariant()
-    Push-Location -LiteralPath "$root/tests/$($campaign.project).Tests"
+    Push-Location -LiteralPath "$PSScriptRoot/mutation-tests/$($campaign.test)"
     try {
         & "$tools/dotnet-stryker.exe" --config-file $settings 2>&1 | Tee-Object -FilePath "$cell/engine.log" | Out-Host
         $status = $LASTEXITCODE
