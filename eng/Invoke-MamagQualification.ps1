@@ -57,10 +57,17 @@ try {
         Invoke-DotNet build Mamag.slnx -c Release --no-restore
         Invoke-DotNet format Mamag.slnx --verify-no-changes --no-restore
         $testOptions = Get-TestEnvironment $build
-        Invoke-DotNet test Mamag.Runtime.slnx -c Release --no-build --no-restore --logger trx `
-            --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory "$build/source/runtime"
-        Invoke-DotNet test Mamag.Language.slnx -c Release --no-build --no-restore --logger trx `
-            --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory "$build/source/language" @testOptions
+        $testFailures = [Collections.Generic.List[string]]::new()
+        foreach ($suite in 'Runtime', 'Language') {
+            $options = if ($suite -eq 'Language') { $testOptions } else { @() }
+            try {
+                Invoke-DotNet test "Mamag.$suite.slnx" -c Release --no-build --no-restore --logger trx `
+                    --blame-hang-timeout 5m --blame-hang-dump-type none --results-directory "$build/source/$suite" @options
+            } catch {
+                $testFailures.Add($_.Exception.Message)
+            }
+        }
+        if ($testFailures.Count) { throw ($testFailures -join [Environment]::NewLine) }
         & "$PSScriptRoot/Verify-AssemblyEvidence.ps1" -Mode Source -EvidenceDirectory "$build/assembly-loads" `
             -OutputPath "$build/source-assembly-proof.json"
 

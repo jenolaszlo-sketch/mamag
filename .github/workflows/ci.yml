@@ -102,3 +102,64 @@ jobs:
             ${{ runner.temp }}/mamag/consumer/*.json
             ${{ runner.temp }}/mamag/consumer/assembly-loads/*.jsonl
           if-no-files-found: ignore
+
+  durable-migration:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - uses: actions/download-artifact@v6
+        with:
+          name: release-qualification-ubuntu-latest
+          path: ${{ runner.temp }}/mamag/predecessor-runtime
+          run-id: 49153228541
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v6
+        with:
+          name: mamag-fuwen-packages-ubuntu-latest
+          path: ${{ runner.temp }}/mamag/predecessor-language
+          run-id: 49153228541
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v6
+        with:
+          name: mamag-packages-ubuntu-latest
+          path: ${{ runner.temp }}/mamag/candidate
+      - name: Recover historical durable state in fresh processes
+        run: |
+          $root = Join-Path $env:RUNNER_TEMP 'mamag'
+          $feed = Join-Path $root 'predecessor'
+          New-Item -ItemType Directory -Path $feed | Out-Null
+          foreach ($kind in 'runtime', 'language') {
+            Get-ChildItem -LiteralPath "$root/predecessor-$kind" -Recurse -File -Filter '*.nupkg' |
+              Copy-Item -Destination $feed
+          }
+          [xml] $props = Get-Content -Raw -LiteralPath Directory.Build.props
+          ./eng/Verify-DurableMigration.ps1 -PredecessorPackages $feed -CandidatePackages "$root/candidate" `
+            -PackageVersion $props.Project.PropertyGroup.Version -ResultsDirectory "$root/migration"
+      - name: Retain migration fixtures and receipts
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-durable-migration-${{ matrix.os }}
+          path: |
+            ${{ runner.temp }}/mamag/migration/*-assets.json
+            ${{ runner.temp }}/mamag/migration/net*/**/*.json
+            ${{ runner.temp }}/mamag/migration/net*/**/*.log
+            ${{ runner.temp }}/mamag/migration/net*/**/*.db
+            ${{ runner.temp }}/mamag/migration/net*/**/provider-effects.txt
+          if-no-files-found: ignore
