@@ -76,7 +76,10 @@ try {
         $commit = git rev-parse HEAD
         if ($LASTEXITCODE -or $commit -notmatch '^[0-9a-f]{40}$') { throw 'Could not identify source revision.' }
         if ($env:GITHUB_ACTIONS -eq 'true' -and $env:GITHUB_SHA -cne $commit) { throw 'Workflow checkout differs.' }
-        Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $archives "-p:RepositoryCommit=$commit"
+        $rawPack = Join-Path $build 'raw-packages'
+        Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $rawPack "-p:RepositoryCommit=$commit"
+        python -B eng/normalize-package-zip.py $rawPack $archives
+        if ($LASTEXITCODE) { throw 'Unsigned package ZIP normalization failed.' }
         python -B -m unittest discover -s eng/qualification -p test_product_identity.py
         if ($LASTEXITCODE) { throw 'Identity controls failed.' }
         python eng/verify-product-identity.py --packages $archives --commit $commit --receipt "$build/package-identity.json"
@@ -84,9 +87,14 @@ try {
         & "$PSScriptRoot/Verify-PackageSourceLink.ps1" -PackageDirectory $archives -Commit $commit `
             -OutputPath "$build/package-sourcelink.json"
         $repack = Join-Path $build 'repack'
-        Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $repack "-p:RepositoryCommit=$commit"
-        python eng/verify-package-reproducibility.py $archives $repack "$build/package-reproducibility.json"
-        if ($LASTEXITCODE) { throw 'Package payloads failed repeated packing verification.' }
+        $rawRepack = Join-Path $build 'raw-repack'
+        Invoke-DotNet pack Mamag.slnx -c Release --no-build --no-restore -o $rawRepack "-p:RepositoryCommit=$commit"
+        python -B eng/verify-package-reproducibility.py $rawPack $rawRepack "$build/raw-package-reproducibility.json"
+        if ($LASTEXITCODE) { throw 'Raw package payloads failed repeated packing verification.' }
+        python -B eng/normalize-package-zip.py $rawRepack $repack
+        if ($LASTEXITCODE) { throw 'Repeat package ZIP normalization failed.' }
+        python -B eng/verify-package-reproducibility.py $archives $repack "$build/package-reproducibility.json" --require-archive-equality
+        if ($LASTEXITCODE) { throw 'Normalized package archive bytes failed repeated packing verification.' }
         & "$PSScriptRoot/Verify-WorkflowPackageClosure.ps1" -ArtifactsDirectory $archives -PackageVersion $version `
             -OutputDirectory "$build/runtime-package-qualification"
     }

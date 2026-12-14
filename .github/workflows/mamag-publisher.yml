@@ -1,0 +1,38 @@
+name: Mamag publisher preparation
+
+on:
+  workflow_dispatch:
+    inputs:
+      qualification_run:
+        description: Exact qualifying canonical main CI run ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  verify:
+    if: github.repository == 'jenolaszlo-sketch/mamag' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify the canonical release candidate
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAMAG_QUALIFICATION_RUN: ${{ inputs.qualification_run }}
+        run: |
+          if ($env:MAMAG_QUALIFICATION_RUN -notmatch '^\d+$') { throw 'Invalid CI run ID.' }
+          ./eng/Verify-MamagPublicationCandidate.ps1 -RunId ([long]$env:MAMAG_QUALIFICATION_RUN) `
+            -ArtifactsDirectory (Join-Path $env:RUNNER_TEMP 'mamag-publisher-preparation')
+      - name: Retain the read-only verification receipt
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-publisher-preparation
+          path: ${{ runner.temp }}/mamag-publisher-preparation/*.json
+          if-no-files-found: error

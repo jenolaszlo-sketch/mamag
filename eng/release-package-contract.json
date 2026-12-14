@@ -1,0 +1,169 @@
+{
+  "Mamag.Language": {
+    "dependencies": {
+      "net10.0": {},
+      "net8.0": {}
+    },
+    "framework_references": {}
+  },
+  "Mamag.Language.Compiler": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Language": "0.1.0-preview.1"
+      },
+      "net8.0": {
+        "Mamag.Language": "0.1.0-preview.1"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Language.Inference.Baize": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Language.Compiler": "0.1.0-preview.1",
+        "Mamag.Language": "0.1.0-preview.1",
+        "Penghou.Baize": "0.3.0-preview.5",
+        "Penghou.Baize.Tools": "0.3.0-preview.5",
+        "Penghou.Nuwa": "1.0.0"
+      },
+      "net8.0": {
+        "Mamag.Language.Compiler": "0.1.0-preview.1",
+        "Mamag.Language": "0.1.0-preview.1",
+        "Penghou.Baize": "0.3.0-preview.5",
+        "Penghou.Baize.Tools": "0.3.0-preview.5",
+        "Penghou.Nuwa": "1.0.0"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Language.Runtime": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Language.Compiler": "0.1.0-preview.1",
+        "Mamag.Language": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Data.Sqlite": "10.0.10",
+        "SQLitePCLRaw.bundle_e_sqlite3": "2.1.13"
+      },
+      "net8.0": {
+        "Mamag.Language.Compiler": "0.1.0-preview.1",
+        "Mamag.Language": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Data.Sqlite": "10.0.10",
+        "SQLitePCLRaw.bundle_e_sqlite3": "2.1.13"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime": {
+    "dependencies": {
+      "net10.0": {
+        "Microsoft.Extensions.Logging.Abstractions": "10.0.9",
+        "Penghou.Workflow.Abstractions": "[1.0.0]"
+      },
+      "net8.0": {
+        "Microsoft.Extensions.Logging.Abstractions": "10.0.9",
+        "Penghou.Workflow.Abstractions": "[1.0.0]"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime.Agents": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Agents.AI.Workflows": "1.17.0",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9"
+      },
+      "net8.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Agents.AI.Workflows": "1.17.0",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+        "System.Text.Json": "10.0.16"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime.Hosting": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+        "Microsoft.Extensions.Hosting.Abstractions": "10.0.9",
+        "Microsoft.Extensions.Options": "10.0.9"
+      },
+      "net8.0": {
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+        "Microsoft.Extensions.Hosting.Abstractions": "10.0.9",
+        "Microsoft.Extensions.Options": "10.0.9"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime.Hosting.AspNetCore": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime": "0.1.0-preview.1"
+      },
+      "net8.0": {
+        "Mamag.Runtime": "0.1.0-preview.1"
+      }
+    },
+    "framework_references": {
+      "net10.0": [
+        "Microsoft.AspNetCore.App"
+      ],
+      "net8.0": [
+        "Microsoft.AspNetCore.App"
+      ]
+    }
+  },
+  "Mamag.Runtime.OpenTelemetry": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "OpenTelemetry.Extensions.Hosting": "1.17.0"
+      },
+      "net8.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "OpenTelemetry.Extensions.Hosting": "1.17.0"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime.Sqlite": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Data.Sqlite": "10.0.10",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+        "SQLitePCLRaw.bundle_e_sqlite3": "2.1.12"
+      },
+      "net8.0": {
+        "Mamag.Runtime": "0.1.0-preview.1",
+        "Microsoft.Data.Sqlite": "10.0.10",
+        "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+        "SQLitePCLRaw.bundle_e_sqlite3": "2.1.12"
+      }
+    },
+    "framework_references": {}
+  },
+  "Mamag.Runtime.Testing": {
+    "dependencies": {
+      "net10.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1"
+      },
+      "net8.0": {
+        "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+        "Mamag.Runtime": "0.1.0-preview.1"
+      }
+    },
+    "framework_references": {}
+  }
+}

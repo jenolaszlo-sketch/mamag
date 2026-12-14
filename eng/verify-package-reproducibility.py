@@ -24,6 +24,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("first", type=Path)
 parser.add_argument("second", type=Path)
 parser.add_argument("receipt", type=Path)
+parser.add_argument("--require-archive-equality", action="store_true")
 args = parser.parse_args()
 first = {path.name: path for path in args.first.iterdir() if path.suffix in {".nupkg", ".snupkg"}}
 second = {path.name: path for path in args.second.iterdir() if path.suffix in {".nupkg", ".snupkg"}}
@@ -38,5 +39,7 @@ for name in sorted(first):
 args.receipt.write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8")
 if not all(row["payload_equal"] for row in rows.values()):
     raise SystemExit("Repeated pack did not reproduce every logical payload. See the receipt for archive differences.")
+if args.require_archive_equality and not all(row["archive_equal"] for row in rows.values()):
+    raise SystemExit("Repeated pack did not reproduce every archive byte. See the receipt for archive differences.")
 print(f"Logical payloads matched for {len(rows)} archives. Byte-identical archives: "
       f"{sum(row['archive_equal'] for row in rows.values())}/{len(rows)}.")

@@ -5,6 +5,10 @@ on:
     branches: [main, codex/zhinu-activity-groups, codex/zg-rq-02-zhinu]
   workflow_dispatch:
     inputs:
+      closure_probe_only:
+        description: Run the Windows residual defect witnesses
+        type: boolean
+        default: false
       mutation_only:
         description: Run the bounded native mutation campaigns instead of full CI
         type: boolean
@@ -21,7 +25,7 @@ defaults:
 
 jobs:
   build:
-    if: ${{ inputs.mutation_only != true }}
+    if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     strategy:
       fail-fast: false
       matrix:
@@ -70,7 +74,7 @@ jobs:
           if-no-files-found: ignore
 
   consumer-proof:
-    if: ${{ inputs.mutation_only != true }}
+    if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     needs: build
     strategy:
       fail-fast: false
@@ -111,7 +115,7 @@ jobs:
           if-no-files-found: ignore
 
   durable-migration:
-    if: ${{ inputs.mutation_only != true }}
+    if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     needs: build
     strategy:
       fail-fast: false
@@ -173,7 +177,7 @@ jobs:
           if-no-files-found: ignore
 
   pilandok-baseline:
-    if: ${{ inputs.mutation_only != true }}
+    if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
     strategy:
       fail-fast: false
       matrix:
@@ -200,7 +204,7 @@ jobs:
           if-no-files-found: ignore
 
   native-mutation:
-    if: ${{ inputs.mutation_only == true }}
+    if: ${{ inputs.mutation_only == true && inputs.closure_probe_only != true }}
     runs-on: windows-latest
     timeout-minutes: 45
     concurrency:
@@ -227,4 +231,86 @@ jobs:
             ${{ runner.temp }}/mamag-mutation/*.txt
             ${{ runner.temp }}/mamag-mutation/runtime-retry/**
             ${{ runner.temp }}/mamag-mutation/language-directory-store/**
+          if-no-files-found: error
+
+  residual-witnesses:
+    if: ${{ inputs.closure_probe_only == true && inputs.mutation_only != true }}
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Observe Windows file sharing and SQLite cancellation invariants
+        run: |
+          $results = Join-Path $env:RUNNER_TEMP 'mamag-residual-witnesses'
+          $filters = [ordered]@{
+            'Mamag.Language.Tests' = 'FullyQualifiedName~Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access|FullyQualifiedName~Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes'
+            'Mamag.Runtime.Sqlite.Tests' = 'FullyQualifiedName~Cancel_after_native_open_retires_connection_and_preserves_committed_database'
+          }
+          $failures = [Collections.Generic.List[string]]::new()
+          foreach ($case in $filters.GetEnumerator()) {
+            foreach ($target in 'net8.0', 'net10.0') {
+              dotnet test "tests/$($case.Key)/$($case.Key).csproj" -f $target -c Release --filter $case.Value `
+                --logger trx --results-directory "$results/$($case.Key)/$target"
+              if ($LASTEXITCODE) { $failures.Add("$($case.Key)/$target exited $LASTEXITCODE") }
+            }
+          }
+          if ($failures.Count) { throw ($failures -join [Environment]::NewLine) }
+      - name: Retain every witness result
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-residual-witnesses
+          path: ${{ runner.temp }}/mamag-residual-witnesses/**/*.trx
+          if-no-files-found: error
+
+  release-candidate:
+    needs: [build, consumer-proof, durable-migration, pilandok-baseline]
+    if: ${{ inputs.mutation_only != true && inputs.closure_probe_only != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v6
+        with:
+          name: mamag-packages-ubuntu-latest
+          path: ${{ runner.temp }}/mamag-release
+      - uses: actions/download-artifact@v6
+        with:
+          name: mamag-qualification-ubuntu-latest
+          path: ${{ runner.temp }}/mamag-build-evidence
+      - name: Verify the canonical build and release candidate
+        run: |
+          $archives = Join-Path $env:RUNNER_TEMP 'mamag-release'
+          $runner = Get-Content -Raw -LiteralPath (Join-Path $env:RUNNER_TEMP 'mamag-build-evidence/dotnet-info.txt')
+          if ($runner -notmatch '(?m)^ Version:\s+11\.0\.100\s*$' -or
+              $runner -notmatch '(?m)^ OS Version:\s+26\.04\s*$' -or $runner -notmatch '(?m)^ RID:\s+linux-x64\s*$') {
+            throw 'The archived build did not use the canonical Ubuntu 26.04, Linux x64 and .NET SDK 11.0.100 process.'
+          }
+          $source = git rev-parse HEAD
+          if ($LASTEXITCODE -or $source -cne $env:GITHUB_SHA) { throw 'Verified source differs from the CI checkout.' }
+          python -B eng/verify-mamag-release.py --packages $archives --manifest "$archives/release-candidate.json" `
+            --commit $source --run $env:GITHUB_RUN_ID --attempt $env:GITHUB_RUN_ATTEMPT --create `
+            --controls "$archives/release-negative-controls.json"
+          if ($LASTEXITCODE) { throw 'Canonical package verifier rejected the artifact set.' }
+          ./eng/Verify-PackageSourceLink.ps1 -PackageDirectory $archives -Commit $source -OutputPath "$archives/release-sourcelink.json"
+          [xml] $props = Get-Content -Raw -LiteralPath 'Directory.Build.props'
+          ./eng/Verify-PackageAssemblyIdentity.ps1 -ArchiveDirectory $archives -PackageVersion $props.Project.PropertyGroup.Version `
+            -OutputPath "$archives/release-assembly-identities.json"
+      - name: Retain the verified candidate and negative-control evidence
+        uses: actions/upload-artifact@v6
+        with:
+          name: mamag-verified-release-candidate
+          path: ${{ runner.temp }}/mamag-release/*
           if-no-files-found: error
