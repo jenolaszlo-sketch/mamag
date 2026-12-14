@@ -1,0 +1,1652 @@
+{
+  "ubuntu-latest": {
+    "cells": [
+      {
+        "scope": "samples/Penghou.Zhinu.Direct",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Direct",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Sample",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Sample",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Agents",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Agents",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Cli",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Cli",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting.AspNetCore",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting.AspNetCore",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.OpenTelemetry",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.OpenTelemetry",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Sqlite",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Sqlite",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Testing",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Testing",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Agents.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Agents.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Benchmarks",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.AspNetCore.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.OpenTelemetry.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.OpenTelemetry.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.ProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.ProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Fuwen.Inspect",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Fuwen.Inspect",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      }
+    ],
+    "only_expected_changes": true
+  },
+  "windows-latest": {
+    "cells": [
+      {
+        "scope": "samples/Penghou.Zhinu.Direct",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Direct",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Sample",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "samples/Penghou.Zhinu.Sample",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Agents",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Agents",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Cli",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Cli",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting.AspNetCore",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Hosting.AspNetCore",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.OpenTelemetry",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.OpenTelemetry",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Sqlite",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Sqlite",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Testing",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "src/Penghou.Zhinu.Testing",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Agents.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Agents.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Benchmarks",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.AspNetCore.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Hosting.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.OpenTelemetry.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.OpenTelemetry.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.ProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.ProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Sqlite.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "tests/Penghou.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Fuwen.Inspect",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Fuwen.Inspect",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Baize.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Compiler.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "source-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": {
+          "old": {
+            "Penghou.Workflow.Abstractions/0.1.0-preview.2": [
+              "package",
+              "X9KQno7gtHp1Sawl/kPPv0lDjUoN+vSLwVbFa5H8ju9lceQ1TB0+n/xwsCf/oju2BjDBXOaFQCwug5busdq6tQ=="
+            ]
+          },
+          "new": {
+            "Penghou.Workflow.Abstractions/1.0.0": [
+              "package",
+              "Az1jhQyCrdEwK7Jmnov87bBRBj1pofuVBKtqhW/1r1Dw0M3ssVeMHxJ3DtDdxrt2LZ0mTvwcjrM47uhMrj9SCw=="
+            ]
+          }
+        }
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.GroupProcessProbe",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu",
+        "framework": "net8.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net10.0",
+        "intentional_delta": null
+      },
+      {
+        "scope": "package-assets/Penghou.Fuwen.Zhinu.Tests",
+        "framework": "net8.0",
+        "intentional_delta": null
+      }
+    ],
+    "only_expected_changes": true
+  }
+}

@@ -1,0 +1,1079 @@
+[
+  {
+    "project": "samples/Penghou.Zhinu.Sample/Penghou.Zhinu.Sample.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting\\Penghou.Zhinu.Hosting.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.Extensions.Hosting",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "System.Text.Json",
+        "version": "10.0.16",
+        "condition": "'$(TargetFramework)' == 'net8.0'"
+      }
+    ]
+  },
+  {
+    "project": "samples/Penghou.Zhinu.Direct/Penghou.Zhinu.Direct.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": []
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Hosting.Tests/Penghou.Zhinu.Hosting.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting\\Penghou.Zhinu.Hosting.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.DependencyInjection",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.Hosting",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "System.Text.Json",
+        "version": "10.0.16",
+        "condition": "'$(TargetFramework)' == 'net8.0'"
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu.Hosting/Penghou.Zhinu.Hosting.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.Hosting"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.Hosting.Abstractions",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.Options",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Benchmarks/Penghou.Zhinu.Benchmarks.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "BenchmarkDotNet",
+        "version": "0.14.0",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu.Testing/Penghou.Zhinu.Testing.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.Testing"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "tests/Penghou.Zhinu.OpenTelemetry.Tests/Penghou.Zhinu.OpenTelemetry.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.OpenTelemetry\\Penghou.Zhinu.OpenTelemetry.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/Penghou.Zhinu.Sqlite.ProcessProbe.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": []
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Hosting.AspNetCore.Tests/Penghou.Zhinu.Hosting.AspNetCore.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting\\Penghou.Zhinu.Hosting.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting.AspNetCore\\Penghou.Zhinu.Hosting.AspNetCore.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.AspNetCore.TestHost",
+        "version": "10.0.9",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Tests/Penghou.Zhinu.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Testing\\Penghou.Zhinu.Testing.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting\\Penghou.Zhinu.Hosting.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Hosting.AspNetCore\\Penghou.Zhinu.Hosting.AspNetCore.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "eng/qualification/AssemblyEvidence.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0"
+    ],
+    "projectReferences": [],
+    "directPackages": []
+  },
+  {
+    "project": "src/Penghou.Zhinu.Cli/Penghou.Zhinu.Cli.csproj",
+    "packageIds": [],
+    "assemblies": [
+      "zhinu"
+    ],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": []
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Agents.Tests/Penghou.Zhinu.Agents.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Agents\\Penghou.Zhinu.Agents.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Data.Sqlite",
+        "version": "10.0.10",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "tests/Penghou.Zhinu.Sqlite.Tests/Penghou.Zhinu.Sqlite.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Testing\\Penghou.Zhinu.Testing.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Zhinu.Cli\\Penghou.Zhinu.Cli.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Zhinu.Sqlite.ProcessProbe\\Penghou.Zhinu.Sqlite.ProcessProbe.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.*",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.*",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.*",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Data.Sqlite",
+        "version": "10.0.10",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu.Hosting.AspNetCore/Penghou.Zhinu.Hosting.AspNetCore.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.Hosting.AspNetCore"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.Sqlite"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.Data.Sqlite",
+        "version": "10.0.10",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      },
+      {
+        "include": "SQLitePCLRaw.bundle_e_sqlite3",
+        "version": "2.1.12",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/src/Penghou.Fuwen.Zhinu/Penghou.Fuwen.Zhinu.csproj",
+    "packageIds": [
+      "Penghou.Fuwen.Zhinu"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "../../../../src/Penghou.Zhinu/Penghou.Zhinu.csproj",
+        "condition": "'$(MamagUsePublishedZhinu)' != 'true'"
+      },
+      {
+        "include": "..\\Penghou.Fuwen\\Penghou.Fuwen.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Fuwen.Compiler\\Penghou.Fuwen.Compiler.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.Data.Sqlite",
+        "version": "10.0.10",
+        "condition": null
+      },
+      {
+        "include": "SQLitePCLRaw.bundle_e_sqlite3",
+        "version": "2.1.13",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Zhinu",
+        "version": "[0.2.0-preview.10]",
+        "condition": "'$(MamagUsePublishedZhinu)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/samples/Fuwen.Inspect/Fuwen.Inspect.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen\\Penghou.Fuwen.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": []
+  },
+  {
+    "project": "src/Penghou.Zhinu.Agents/Penghou.Zhinu.Agents.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.Agents"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.Agents.AI.Workflows",
+        "version": "1.17.0",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "System.Text.Json",
+        "version": "10.0.16",
+        "condition": "'$(TargetFramework)' == 'net8.0'"
+      },
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/Penghou.Fuwen.Zhinu.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Fuwen.GroupProcessProbe\\Penghou.Fuwen.GroupProcessProbe.csproj",
+        "condition": null
+      },
+      {
+        "include": "../../../../src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj",
+        "condition": "'$(MamagUsePublishedZhinu)' != 'true'"
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen.Baize\\Penghou.Fuwen.Baize.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen.Zhinu\\Penghou.Fuwen.Zhinu.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "coverlet.msbuild",
+        "version": "6.0.4",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Zhinu.Sqlite",
+        "version": "[0.2.0-preview.10]",
+        "condition": "'$(MamagUsePublishedZhinu)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu.OpenTelemetry/Penghou.Zhinu.OpenTelemetry.csproj",
+    "packageIds": [
+      "Penghou.Zhinu.OpenTelemetry"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Zhinu\\Penghou.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Zhinu.Sqlite\\Penghou.Zhinu.Sqlite.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      },
+      {
+        "include": "OpenTelemetry.Extensions.Hosting",
+        "version": "1.17.0",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/src/Penghou.Fuwen.Baize/Penghou.Fuwen.Baize.csproj",
+    "packageIds": [
+      "Penghou.Fuwen.Baize"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Fuwen\\Penghou.Fuwen.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\Penghou.Fuwen.Compiler\\Penghou.Fuwen.Compiler.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Penghou.Baize",
+        "version": "0.3.0-preview.5",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Baize.Tools",
+        "version": "0.3.0-preview.5",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Nuwa",
+        "version": "1.0.0",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/src/Penghou.Fuwen.Compiler/Penghou.Fuwen.Compiler.csproj",
+    "packageIds": [
+      "Penghou.Fuwen.Compiler"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\Penghou.Fuwen\\Penghou.Fuwen.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": []
+  },
+  {
+    "project": "components/fuwen/src/Penghou.Fuwen/Penghou.Fuwen.csproj",
+    "packageIds": [
+      "Penghou.Fuwen"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [],
+    "directPackages": []
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/Penghou.Fuwen.Compiler.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen.Compiler\\Penghou.Fuwen.Compiler.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "coverlet.msbuild",
+        "version": "6.0.4",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.Tests/Penghou.Fuwen.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen\\Penghou.Fuwen.csproj",
+        "condition": null
+      },
+      {
+        "include": "..\\..\\samples\\Fuwen.Inspect\\Fuwen.Inspect.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "coverlet.msbuild",
+        "version": "6.0.4",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/Penghou.Fuwen.MarangConsumer.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Zhinu.Sqlite",
+        "version": "[0.2.0-preview.10]",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen.Compiler",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen.Zhinu",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "src/Penghou.Zhinu/Penghou.Zhinu.csproj",
+    "packageIds": [
+      "Penghou.Zhinu"
+    ],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [],
+    "directPackages": [
+      {
+        "include": "Penghou.Workflow.Abstractions",
+        "version": "[1.0.0]",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.Extensions.Logging.Abstractions",
+        "version": "10.0.9",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.SourceLink.GitHub",
+        "version": "10.0.401",
+        "condition": "'$(CI)' == 'true'"
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/Penghou.Fuwen.Baize.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "..\\..\\src\\Penghou.Fuwen.Baize\\Penghou.Fuwen.Baize.csproj",
+        "condition": null
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "coverlet.msbuild",
+        "version": "6.0.4",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/Penghou.Fuwen.ReviewConsumer.Tests.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [],
+    "directPackages": [
+      {
+        "include": "xunit.v3",
+        "version": "1.1.0",
+        "condition": null
+      },
+      {
+        "include": "xunit.runner.visualstudio",
+        "version": "4.0.0-pre.4",
+        "condition": null
+      },
+      {
+        "include": "Microsoft.NET.Test.Sdk",
+        "version": "17.14.1",
+        "condition": null
+      },
+      {
+        "include": "FluentAssertions",
+        "version": "7.2.2",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Zhinu.Sqlite",
+        "version": "[0.2.0-preview.10]",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen.Compiler",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen.Baize",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      },
+      {
+        "include": "Penghou.Fuwen.Zhinu",
+        "version": "$(FuwenPackageVersion)",
+        "condition": null
+      }
+    ]
+  },
+  {
+    "project": "components/fuwen/tests/Penghou.Fuwen.GroupProcessProbe/Penghou.Fuwen.GroupProcessProbe.csproj",
+    "packageIds": [],
+    "assemblies": [],
+    "targets": [
+      "net8.0;net10.0"
+    ],
+    "projectReferences": [
+      {
+        "include": "../../src/Penghou.Fuwen.Zhinu/Penghou.Fuwen.Zhinu.csproj",
+        "condition": null
+      },
+      {
+        "include": "../../../../src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj",
+        "condition": "'$(MamagUsePublishedZhinu)' != 'true'"
+      }
+    ],
+    "directPackages": [
+      {
+        "include": "Penghou.Zhinu.Sqlite",
+        "version": "[0.2.0-preview.10]",
+        "condition": "'$(MamagUsePublishedZhinu)' == 'true'"
+      }
+    ]
+  }
+]

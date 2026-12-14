@@ -1,0 +1,152 @@
+{
+  "ubuntu-latest/source": {
+    "status": "passed",
+    "baseline_files": 19,
+    "successor_files": 19,
+    "baseline_cases": 3827,
+    "successor_cases": 3833,
+    "baseline_missing_or_changed": [],
+    "successor_new_or_changed": [
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Passed",
+        1
+      ]
+    ],
+    "successor_unsuccessful": []
+  },
+  "ubuntu-latest/consumer": {
+    "status": "passed",
+    "baseline_files": 4,
+    "successor_files": 4,
+    "baseline_cases": 32,
+    "successor_cases": 32,
+    "baseline_missing_or_changed": [],
+    "successor_new_or_changed": [],
+    "successor_unsuccessful": []
+  },
+  "windows-latest/source": {
+    "status": "passed",
+    "baseline_files": 19,
+    "successor_files": 19,
+    "baseline_cases": 3827,
+    "successor_cases": 3833,
+    "baseline_missing_or_changed": [],
+    "successor_new_or_changed": [
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Nested_framework_arguments_keep_owned_historical_assembly_identity",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Retry_policies_recognize_both_current_and_persisted_exception_names",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests",
+        "Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Mamag.Runtime.Tests.ContractTypeIdentityTests.Runtime_and_activity_contracts_keep_the_historical_wire_name",
+        "Passed",
+        1
+      ]
+    ],
+    "successor_unsuccessful": []
+  },
+  "windows-latest/consumer": {
+    "status": "passed",
+    "baseline_files": 4,
+    "successor_files": 4,
+    "baseline_cases": 32,
+    "successor_cases": 32,
+    "baseline_missing_or_changed": [],
+    "successor_new_or_changed": [],
+    "successor_unsuccessful": []
+  }
+}

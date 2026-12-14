@@ -1,0 +1,68 @@
+[
+  {
+    "package": "Mamag.Runtime",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.Sqlite",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.sqlite/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.Hosting",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.hosting/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.Hosting.AspNetCore",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.hosting.aspnetcore/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.OpenTelemetry",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.opentelemetry/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.Testing",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.testing/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Runtime.Agents",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.agents/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Language",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.language/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Language.Compiler",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.language.compiler/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Language.Runtime",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.language.runtime/index.json",
+    "status": 404,
+    "versions": null
+  },
+  {
+    "package": "Mamag.Language.Inference.Baize",
+    "source": "https://api.nuget.org/v3-flatcontainer/mamag.language.inference.baize/index.json",
+    "status": 404,
+    "versions": null
+  }
+]

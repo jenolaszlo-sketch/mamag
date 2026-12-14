@@ -1,0 +1,36 @@
+{
+  "commit": "23d339e3dc0f934088528fbe12eec8ae20aefc5e",
+  "run": 49153228541,
+  "packages": [
+    {
+      "id": "Penghou.Zhinu",
+      "file": "Penghou.Zhinu.0.2.0-preview.10.nupkg",
+      "version": "0.2.0-preview.10",
+      "sha256": "df2f368c86d11c507a3627c9d83415585d5b7e89e95f353ab5b00ea441f73464"
+    },
+    {
+      "id": "Penghou.Zhinu.Sqlite",
+      "file": "Penghou.Zhinu.Sqlite.0.2.0-preview.10.nupkg",
+      "version": "0.2.0-preview.10",
+      "sha256": "7acfb7201507dd16e868557f54e1abd7c1e1f65f217396f77d454d5acaad13e9"
+    },
+    {
+      "id": "Penghou.Fuwen",
+      "file": "Penghou.Fuwen.0.0.0-ci.49153228541.nupkg",
+      "version": "0.0.0-ci.49153228541",
+      "sha256": "d3a493370acc8b5000b5eee0cd0096822769a7d8ffe0f6b0b7d2b7bb109cfb4b"
+    },
+    {
+      "id": "Penghou.Fuwen.Compiler",
+      "file": "Penghou.Fuwen.Compiler.0.0.0-ci.49153228541.nupkg",
+      "version": "0.0.0-ci.49153228541",
+      "sha256": "6665045a90fa1d4350a79fed52a1106d136974ccba3b999c6bd89c458c205f7d"
+    },
+    {
+      "id": "Penghou.Fuwen.Zhinu",
+      "file": "Penghou.Fuwen.Zhinu.0.0.0-ci.49153228541.nupkg",
+      "version": "0.0.0-ci.49153228541",
+      "sha256": "65d8ab2999df85e9dec300345f8c5a0df5c0520dc6e2a4332388833bebd418f8"
+    }
+  ]
+}

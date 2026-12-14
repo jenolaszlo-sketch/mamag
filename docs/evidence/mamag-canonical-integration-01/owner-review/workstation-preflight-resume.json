@@ -1,0 +1,22 @@
+{
+  "sample": {
+    "c": 30232305664,
+    "d": 128039346176,
+    "developmentProcesses": [
+      "dotnet"
+    ],
+    "commit": 9143820288,
+    "time": "2026-12-14T15:07:30.8532929+00:00",
+    "physical": 3068882944
+  },
+  "allowed": false,
+  "cFloor": 32212254720,
+  "reasons": [
+    "C: projected reserve",
+    "Physical RAM headroom",
+    "One heavy or recovery workload at a time",
+    "Heavy workload 4 GiB physical admission"
+  ],
+  "policy": "Restrict",
+  "activeRegistered": []
+}

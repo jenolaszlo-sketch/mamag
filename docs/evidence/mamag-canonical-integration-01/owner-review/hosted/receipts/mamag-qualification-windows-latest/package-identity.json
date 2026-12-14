@@ -1,0 +1,189 @@
+{
+  "Mamag.Language": {
+    "package": "Mamag.Language.0.1.0-preview.1.nupkg",
+    "sha256": "06f840618b9d7e013c071b7042fb43ecf4f1440e836b619c475395365d907bb0",
+    "symbols": "Mamag.Language.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "d2eb21b0706ea8c139d3b083962ffc935f7436ca5e93859ff42c581e66d708cc",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Language.Compiler": {
+    "package": "Mamag.Language.Compiler.0.1.0-preview.1.nupkg",
+    "sha256": "d6627e372ae150e0ff42b1ac996ed3d3ced544e50c32bd986955263ad5fad0cb",
+    "symbols": "Mamag.Language.Compiler.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "877b113531c76a351ed813dd4d8947d0335f910bb16aeea5dd6dcdccfb65737e",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Language.Inference.Baize": {
+    "package": "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg",
+    "sha256": "68880cf94d77242d1694c4e0ccbf7f3dfff13fb888857b6f5075b48148b583af",
+    "symbols": "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "fce3cfdc62bf72c61b0eaaf25608996173154de22ff92821692f0255031a016a",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Language.Runtime": {
+    "package": "Mamag.Language.Runtime.0.1.0-preview.1.nupkg",
+    "sha256": "44e2821a63d1fae5f5f50f0e0f955b2af56db20ec0569cfa5d630b395ff75a05",
+    "symbols": "Mamag.Language.Runtime.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "d1cdc845bbb3485a358ee71a984f1c024d6a22c79910d849199984130a69ac12",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime": {
+    "package": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+    "sha256": "ab0379a0838cf6a2c385faea43ac63c887a4d527a4b7c79fa95bfc38662b46c2",
+    "symbols": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "8b96593b3440b752373da1d314bbf2dd0a001c72093348da9c19e8eda528dae3",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.Agents": {
+    "package": "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg",
+    "sha256": "b9a4d79473e934b03a5fd542947e7bd07b10658f7791896abed7401a5ae42926",
+    "symbols": "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "1a7f3fb962cfbdb35d99d14f50fc85cf1de96d8e2158e5c54ee0807f87befac7",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.Hosting": {
+    "package": "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg",
+    "sha256": "5667903bd1cb3087a8dc774bcd9094b66e8143ac01478de439619557ff555584",
+    "symbols": "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "105d64816f205bc0fd9c12c296e4d3c7182db6e52d728e55351eefd7bda4c668",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.Hosting.AspNetCore": {
+    "package": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg",
+    "sha256": "bad83199b1b717ad98888180d5453b059bca7596074dbd7cf72638505de2a46d",
+    "symbols": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "eab4c007e61c9b4bdd4749bdfdbab833c78165320e86be272cf302f8d943adc4",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.OpenTelemetry": {
+    "package": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg",
+    "sha256": "cc610287cf1fc0f472823084d112814dde8ea0abeba9d55bc089c702e1c2c7af",
+    "symbols": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "8fca3e4a06398daf60364c7c999f5ba7bda904307f6e9a0a1570cd99a9ca290a",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.Sqlite": {
+    "package": "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg",
+    "sha256": "5bc2f56e8adcb06529e9b54cf508dc4984365446b50f5265f5d99cfead4f545a",
+    "symbols": "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "ebbffbd79b7315e0167a51296fe046e41389c272f1c56cdae8c7753eac8eb244",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  },
+  "Mamag.Runtime.Testing": {
+    "package": "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg",
+    "sha256": "f91f7cceb38adc947dd159696173031bbfaca0abe858ecbdfceb2243e7c517bf",
+    "symbols": "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg",
+    "symbols_sha256": "e555012faa88324a8579334df52b6dc7f231d7fb040e007c0b0321298dfdddc7",
+    "frameworks": [
+      "net8.0",
+      "net10.0"
+    ],
+    "version": "0.1.0-preview.1",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/jenolaszlo-sketch/mamag",
+      "branch": "refs/heads/codex/mamag-canonical-integration-01",
+      "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+    }
+  }
+}

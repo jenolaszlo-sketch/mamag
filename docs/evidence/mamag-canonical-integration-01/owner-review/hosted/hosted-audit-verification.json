@@ -1,0 +1,63 @@
+{
+  "run_id": 49234292383,
+  "commit": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59",
+  "outcome": "success",
+  "jobs": [
+    {
+      "job": "pilandok-baseline (ubuntu-latest)",
+      "id": 151465353702,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "efa4d2b3df25941701e4f0f8bb27d6710c505572fec33177e1a8755008a50e6c"
+    },
+    {
+      "job": "pilandok-baseline (windows-latest)",
+      "id": 151465354089,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "0283d38acb860107185b6519fa90098f7e8ee62093acda1e7780f2b13a585e29"
+    },
+    {
+      "job": "build (windows-latest)",
+      "id": 151465354092,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "d58af3aad193a3257530ff70e36e4e0c2fbd50356d2878d8696ec48f1384b6c8"
+    },
+    {
+      "job": "build (ubuntu-latest)",
+      "id": 151465354102,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "ab5f0d8b12732e3d7c5105dafd3807ab883843ec7a90b0d3cc910bd9615c513e"
+    },
+    {
+      "job": "durable-migration (ubuntu-latest)",
+      "id": 151470086868,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "72de5ee88bf472e258c38ef81a1865a63f7c477c635f2e8f10b1deba87b326b5"
+    },
+    {
+      "job": "durable-migration (windows-latest)",
+      "id": 151470086903,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "ade17631245b792f397b4d8e18ad682aa3d025f973b3b3db4b42e017bd8a1bbd"
+    },
+    {
+      "job": "consumer-proof (ubuntu-latest)",
+      "id": 151470086923,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "be2ef82d3317c26102839bbb4f7c78f4ea815affe34670090ef2502c2caa8576"
+    },
+    {
+      "job": "consumer-proof (windows-latest)",
+      "id": 151470086947,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "a0a79f113ce0ff33445a9a9a00705d8447b192f2d597302e92e1a7f363dff01d"
+    }
+  ]
+}

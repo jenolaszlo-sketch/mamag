@@ -1,0 +1,2799 @@
+{
+  "moves": [
+    {
+      "from": "Penghou.Zhinu.slnx",
+      "to": "Mamag.Runtime.slnx"
+    },
+    {
+      "from": "components/fuwen/Penghou.Fuwen.slnx",
+      "to": "Mamag.Language.slnx"
+    },
+    {
+      "from": "components/fuwen/samples/Fuwen.Inspect/Fuwen.Inspect.csproj",
+      "to": "samples/Mamag.Language.Inspect/Mamag.Language.Inspect.csproj"
+    },
+    {
+      "from": "components/fuwen/samples/Fuwen.Inspect/PlanInspector.cs",
+      "to": "samples/Mamag.Language.Inspect/PlanInspector.cs"
+    },
+    {
+      "from": "components/fuwen/samples/Fuwen.Inspect/Program.cs",
+      "to": "samples/Mamag.Language.Inspect/Program.cs"
+    },
+    {
+      "from": "components/fuwen/samples/Fuwen.Inspect/README.md",
+      "to": "samples/Mamag.Language.Inspect/README.md"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/BaizeGenerationInferenceExecutor.cs",
+      "to": "src/Mamag.Language.Inference.Baize/BaizeGenerationInferenceExecutor.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/BaizeInferenceExecutor.cs",
+      "to": "src/Mamag.Language.Inference.Baize/BaizeInferenceExecutor.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/BaizeInferenceTurnExecutor.cs",
+      "to": "src/Mamag.Language.Inference.Baize/BaizeInferenceTurnExecutor.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/BaizeOneTurnMapper.cs",
+      "to": "src/Mamag.Language.Inference.Baize/BaizeOneTurnMapper.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/BaizeRoutedInferenceExecutor.cs",
+      "to": "src/Mamag.Language.Inference.Baize/BaizeRoutedInferenceExecutor.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/Penghou.Fuwen.Baize.csproj",
+      "to": "src/Mamag.Language.Inference.Baize/Mamag.Language.Inference.Baize.csproj"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Inference.Baize/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Baize/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Inference.Baize/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/AssemblyMarker.cs",
+      "to": "src/Mamag.Language.Compiler/AssemblyMarker.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/CallableContracts.cs",
+      "to": "src/Mamag.Language.Compiler/CallableContracts.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/Catalogues.cs",
+      "to": "src/Mamag.Language.Compiler/Catalogues.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/CompilationBudget.cs",
+      "to": "src/Mamag.Language.Compiler/CompilationBudget.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/Diagnostics.cs",
+      "to": "src/Mamag.Language.Compiler/Diagnostics.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/FuwenSource.cs",
+      "to": "src/Mamag.Language.Compiler/FuwenSource.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/GroupedWorkflowAdmission.cs",
+      "to": "src/Mamag.Language.Compiler/GroupedWorkflowAdmission.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/ModelFacingToolContractBuilder.cs",
+      "to": "src/Mamag.Language.Compiler/ModelFacingToolContractBuilder.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/Penghou.Fuwen.Compiler.csproj",
+      "to": "src/Mamag.Language.Compiler/Mamag.Language.Compiler.csproj"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Compiler/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Compiler/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/RuntimeValueValidator.cs",
+      "to": "src/Mamag.Language.Compiler/RuntimeValueValidator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/SourceParser.Groups.cs",
+      "to": "src/Mamag.Language.Compiler/SourceParser.Groups.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/WorkflowAdmission.cs",
+      "to": "src/Mamag.Language.Compiler/WorkflowAdmission.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/WorkflowCompiler.cs",
+      "to": "src/Mamag.Language.Compiler/WorkflowCompiler.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/WorkflowExplanation.cs",
+      "to": "src/Mamag.Language.Compiler/WorkflowExplanation.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/WorkflowExplanationEnrichment.cs",
+      "to": "src/Mamag.Language.Compiler/WorkflowExplanationEnrichment.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Compiler/WorkflowPlanBuilder.cs",
+      "to": "src/Mamag.Language.Compiler/WorkflowPlanBuilder.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/CoordinatedInferenceBudgetPolicy.cs",
+      "to": "src/Mamag.Language.Runtime/CoordinatedInferenceBudgetPolicy.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenBindingEvaluator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenBindingEvaluator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenConditionEvaluator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenConditionEvaluator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenEnvelopeValidator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenEnvelopeValidator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenExecutionSchedule.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenExecutionSchedule.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenFanOutCoordinator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenFanOutCoordinator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenGroupExecution.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenGroupExecution.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenInferenceCoordinator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenInferenceCoordinator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenRepeatCoordinator.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenRepeatCoordinator.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenRuntimeValueWire.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenRuntimeValueWire.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenZhinuSequentialInterpreter.GroupedFanOut.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenZhinuSequentialInterpreter.GroupedFanOut.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenZhinuSequentialInterpreter.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenZhinuSequentialInterpreter.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenZhinuStepKeys.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenZhinuStepKeys.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenZhinuStepMapper.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenZhinuStepMapper.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/FuwenZhinuWorkflowFactory.cs",
+      "to": "src/Mamag.Language.Runtime/FuwenZhinuWorkflowFactory.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/InferenceBudgetLedger.cs",
+      "to": "src/Mamag.Language.Runtime/InferenceBudgetLedger.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/Penghou.Fuwen.Zhinu.csproj",
+      "to": "src/Mamag.Language.Runtime/Mamag.Language.Runtime.csproj"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language.Runtime/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language.Runtime/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen.Zhinu/SqliteInferenceBudgetLedger.cs",
+      "to": "src/Mamag.Language.Runtime/SqliteInferenceBudgetLedger.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Artifacts.cs",
+      "to": "src/Mamag.Language/Artifacts.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/AssemblyMarker.cs",
+      "to": "src/Mamag.Language/AssemblyMarker.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Bindings.cs",
+      "to": "src/Mamag.Language/Bindings.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/CanonicalJson.cs",
+      "to": "src/Mamag.Language/CanonicalJson.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/DescriptorDigestValidation.cs",
+      "to": "src/Mamag.Language/DescriptorDigestValidation.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/DirectoryWorkflowDefinitionStore.cs",
+      "to": "src/Mamag.Language/DirectoryWorkflowDefinitionStore.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/ExecutionInvocation.cs",
+      "to": "src/Mamag.Language/ExecutionInvocation.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/ExecutionPorts.cs",
+      "to": "src/Mamag.Language/ExecutionPorts.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceConformance.cs",
+      "to": "src/Mamag.Language/InferenceConformance.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferencePreflight.cs",
+      "to": "src/Mamag.Language/InferencePreflight.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceProtectedPayloadStore.cs",
+      "to": "src/Mamag.Language/InferenceProtectedPayloadStore.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceProtocolEvidence.cs",
+      "to": "src/Mamag.Language/InferenceProtocolEvidence.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceReadTool.cs",
+      "to": "src/Mamag.Language/InferenceReadTool.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceTurn.cs",
+      "to": "src/Mamag.Language/InferenceTurn.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceTurnBudget.cs",
+      "to": "src/Mamag.Language/InferenceTurnBudget.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/InferenceTurnFailureException.cs",
+      "to": "src/Mamag.Language/InferenceTurnFailureException.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Penghou.Fuwen.csproj",
+      "to": "src/Mamag.Language/Mamag.Language.csproj"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PlanRevisionComparer.cs",
+      "to": "src/Mamag.Language/PlanRevisionComparer.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PlanRevisionDocument.cs",
+      "to": "src/Mamag.Language/PlanRevisionDocument.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PlanRevisionStore.cs",
+      "to": "src/Mamag.Language/PlanRevisionStore.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Prompts.cs",
+      "to": "src/Mamag.Language/Prompts.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Language/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Language/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/RuntimeNodeIdentity.cs",
+      "to": "src/Mamag.Language/RuntimeNodeIdentity.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/RuntimeValueJson.cs",
+      "to": "src/Mamag.Language/RuntimeValueJson.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/RuntimeValues.cs",
+      "to": "src/Mamag.Language/RuntimeValues.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Schemas.cs",
+      "to": "src/Mamag.Language/Schemas.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/SourceIdentity.cs",
+      "to": "src/Mamag.Language/SourceIdentity.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/SourceMaps.cs",
+      "to": "src/Mamag.Language/SourceMaps.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/StructuralNodeIdentity.cs",
+      "to": "src/Mamag.Language/StructuralNodeIdentity.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/Types.cs",
+      "to": "src/Mamag.Language/Types.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowDefinitionStore.cs",
+      "to": "src/Mamag.Language/WorkflowDefinitionStore.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowGroups.cs",
+      "to": "src/Mamag.Language/WorkflowGroups.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowPlan.cs",
+      "to": "src/Mamag.Language/WorkflowPlan.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowPlanIdentity.cs",
+      "to": "src/Mamag.Language/WorkflowPlanIdentity.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowPlanPayloadBounds.cs",
+      "to": "src/Mamag.Language/WorkflowPlanPayloadBounds.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowPlanSnapshot.cs",
+      "to": "src/Mamag.Language/WorkflowPlanSnapshot.cs"
+    },
+    {
+      "from": "components/fuwen/src/Penghou.Fuwen/WorkflowPlanValidator.cs",
+      "to": "src/Mamag.Language/WorkflowPlanValidator.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/BaizeInferenceExecutorTests.cs",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/BaizeInferenceExecutorTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/BaizeInferenceLimitTests.cs",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/BaizeInferenceLimitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/BaizeInferenceTurnExecutorTests.cs",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/BaizeInferenceTurnExecutorTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/BaizeOneTurnMapperTests.cs",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/BaizeOneTurnMapperTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/BaizePromptExecutionTests.cs",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/BaizePromptExecutionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Baize.Tests/Penghou.Fuwen.Baize.Tests.csproj",
+      "to": "tests/Mamag.Language.Inference.Baize.Tests/Mamag.Language.Inference.Baize.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/ActivityExecutionIntentTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/ActivityExecutionIntentTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/CatalogueTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/CatalogueTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/DiagnosticsAndBudgetTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/DiagnosticsAndBudgetTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/DocumentationContractTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/DocumentationContractTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceCheckpointWaitTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceCheckpointWaitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceConditionalMergeTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceConditionalMergeTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceDeliveryDTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceDeliveryDTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceFanOutTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceFanOutTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceInferenceFallbackTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceInferenceFallbackTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceLimitTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceLimitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourcePromptTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourcePromptTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceRepeatTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceRepeatTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/FuwenSourceToolTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/FuwenSourceToolTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/MacroSourceTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/MacroSourceTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/ModelFacingToolContractBuilderTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/ModelFacingToolContractBuilderTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/Penghou.Fuwen.Compiler.Tests.csproj",
+      "to": "tests/Mamag.Language.Compiler.Tests/Mamag.Language.Compiler.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/ReleaseWorkflowContractTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/ReleaseWorkflowContractTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/RuntimeValueValidatorTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/RuntimeValueValidatorTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/ScaffoldingTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/ScaffoldingTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/WorkflowAdmissionTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/WorkflowAdmissionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/WorkflowCompilerTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/WorkflowCompilerTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Compiler.Tests/WorkflowExplanationTests.cs",
+      "to": "tests/Mamag.Language.Compiler.Tests/WorkflowExplanationTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.GroupProcessProbe/Penghou.Fuwen.GroupProcessProbe.csproj",
+      "to": "tests/Mamag.Language.GroupProcessProbe/Mamag.Language.GroupProcessProbe.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.GroupProcessProbe/Program.cs",
+      "to": "tests/Mamag.Language.GroupProcessProbe/Program.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/InMemoryProtectedPayloadStore.cs",
+      "to": "tests/Mamag.Language.MarangConsumer.Tests/InMemoryProtectedPayloadStore.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/MarangHostAdapter.cs",
+      "to": "tests/Mamag.Language.MarangConsumer.Tests/MarangHostAdapter.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/MarangPlanningTests.cs",
+      "to": "tests/Mamag.Language.MarangConsumer.Tests/MarangPlanningTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/Penghou.Fuwen.MarangConsumer.Tests.csproj",
+      "to": "tests/Mamag.Language.MarangConsumer.Tests/Mamag.Language.MarangConsumer.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.MarangConsumer.Tests/nuget.config",
+      "to": "tests/Mamag.Language.MarangConsumer.Tests/nuget.config"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/ActivityGroupCandidateTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/ActivityGroupCandidateTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/DynamicInvocationCandidateTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/DynamicInvocationCandidateTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/GroupedFanOutCandidateTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/GroupedFanOutCandidateTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/InMemoryProtectedPayloadStore.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/InMemoryProtectedPayloadStore.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/Penghou.Fuwen.ReviewConsumer.Tests.csproj",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/Mamag.Language.ReviewConsumer.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/ReviewConsumerTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/ReviewConsumerTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/SelectionCandidateTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/SelectionCandidateTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/StockBaizeReviewTests.cs",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/StockBaizeReviewTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.ReviewConsumer.Tests/nuget.config",
+      "to": "tests/Mamag.Language.ReviewConsumer.Tests/nuget.config"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/CanonicalJsonPortabilityTests.cs",
+      "to": "tests/Mamag.Language.Tests/CanonicalJsonPortabilityTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/CanonicalJsonTests.cs",
+      "to": "tests/Mamag.Language.Tests/CanonicalJsonTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/ContextRequirementTests.cs",
+      "to": "tests/Mamag.Language.Tests/ContextRequirementTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/CurrentInferenceContractTests.cs",
+      "to": "tests/Mamag.Language.Tests/CurrentInferenceContractTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/DeterministicInferencePreflightMatrixTests.cs",
+      "to": "tests/Mamag.Language.Tests/DeterministicInferencePreflightMatrixTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/ExecutionInvocationTests.cs",
+      "to": "tests/Mamag.Language.Tests/ExecutionInvocationTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/ExecutionPortContractTests.cs",
+      "to": "tests/Mamag.Language.Tests/ExecutionPortContractTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/InferenceLimitTests.cs",
+      "to": "tests/Mamag.Language.Tests/InferenceLimitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/InferencePreflightTests.cs",
+      "to": "tests/Mamag.Language.Tests/InferencePreflightTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/InferenceProtocolEvidenceTests.cs",
+      "to": "tests/Mamag.Language.Tests/InferenceProtocolEvidenceTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/InferenceTurnToolContractsTests.cs",
+      "to": "tests/Mamag.Language.Tests/InferenceTurnToolContractsTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/Penghou.Fuwen.Tests.csproj",
+      "to": "tests/Mamag.Language.Tests/Mamag.Language.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/PlanCompareTests.cs",
+      "to": "tests/Mamag.Language.Tests/PlanCompareTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/PlanInspectTests.cs",
+      "to": "tests/Mamag.Language.Tests/PlanInspectTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/PlanRevisionComparerTests.cs",
+      "to": "tests/Mamag.Language.Tests/PlanRevisionComparerTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/PlanRevisionDocumentTests.cs",
+      "to": "tests/Mamag.Language.Tests/PlanRevisionDocumentTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/PromptRendererTests.cs",
+      "to": "tests/Mamag.Language.Tests/PromptRendererTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/RuntimeNodeIdentityTests.cs",
+      "to": "tests/Mamag.Language.Tests/RuntimeNodeIdentityTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/RuntimeValueTests.cs",
+      "to": "tests/Mamag.Language.Tests/RuntimeValueTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/SourceIdentityTests.cs",
+      "to": "tests/Mamag.Language.Tests/SourceIdentityTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowDefinitionStoreTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowDefinitionStoreTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowExecutionOrderTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowExecutionOrderTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowGroupDefinitionTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowGroupDefinitionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowPlanIdentityTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowPlanIdentityTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowPlanSnapshotPayloadBoundsTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowPlanSnapshotPayloadBoundsTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Tests/WorkflowPlanValidatorTests.cs",
+      "to": "tests/Mamag.Language.Tests/WorkflowPlanValidatorTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/Ci2InferenceAdmissionTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/Ci2InferenceAdmissionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/CurrentInferenceFixture.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/CurrentInferenceFixture.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.BudgetLedger.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.BudgetLedger.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.Corrective.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.Corrective.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.Fallback.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.Fallback.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.Matrix.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.Matrix.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.RecoveryBatch.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.RecoveryBatch.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.TurnFailure.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.TurnFailure.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenInferenceCoordinatorTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenInferenceCoordinatorTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuArtifactTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuArtifactTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuCheckpointWaitTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuCheckpointWaitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuConditionalMergeTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuConditionalMergeTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuEvidenceTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuEvidenceTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuFanOutTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuFanOutTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupFanOutAdmissionTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupFanOutAdmissionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupFanOutTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupFanOutTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupProgressTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupProgressTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupQualificationTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupQualificationTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupRepeatTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupRepeatTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuGroupTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuGroupTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuIntegrationProviderReviewTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuIntegrationProviderReviewTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuIntegrationReviewTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuIntegrationReviewTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuLegacyRepeatWaitTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuLegacyRepeatWaitTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuMediaFixtureTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuMediaFixtureTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuMutationTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuMutationTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuPromptExecutionTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuPromptExecutionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuRecoveryTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuRecoveryTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuRepeatTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuRepeatTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuSelectionTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuSelectionTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuSequentialInterpreterTests.Fallback.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuSequentialInterpreterTests.Fallback.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuSequentialInterpreterTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuSequentialInterpreterTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuStepMapperTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuStepMapperTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/FuwenZhinuWorkflowFactoryTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/FuwenZhinuWorkflowFactoryTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/InMemoryProtectedPayloadStore.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/InMemoryProtectedPayloadStore.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/Penghou.Fuwen.Zhinu.Tests.csproj",
+      "to": "tests/Mamag.Language.Runtime.Tests/Mamag.Language.Runtime.Tests.csproj"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/R31ToolSurfaceRecoveryTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/R31ToolSurfaceRecoveryTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/Penghou.Fuwen.Zhinu.Tests/SqliteInferenceBudgetLedgerTests.cs",
+      "to": "tests/Mamag.Language.Runtime.Tests/SqliteInferenceBudgetLedgerTests.cs"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/capability.fuwen",
+      "to": "tests/fixtures/documentation/capability.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/conditional.fuwen",
+      "to": "tests/fixtures/documentation/conditional.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/declarations-and-nodes.fuwen",
+      "to": "tests/fixtures/documentation/declarations-and-nodes.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/enum.fuwen",
+      "to": "tests/fixtures/documentation/enum.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/fanout.fuwen",
+      "to": "tests/fixtures/documentation/fanout.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/inference-forms.fuwen",
+      "to": "tests/fixtures/documentation/inference-forms.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/interactions.fuwen",
+      "to": "tests/fixtures/documentation/interactions.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/repeat.fuwen",
+      "to": "tests/fixtures/documentation/repeat.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/fixtures/documentation/schema.fuwen",
+      "to": "tests/fixtures/documentation/schema.fuwen"
+    },
+    {
+      "from": "components/fuwen/tests/golden/canonical_json_v1.py",
+      "to": "tests/golden/canonical_json_v1.py"
+    },
+    {
+      "from": "components/fuwen/tests/golden/canonical_json_v1_portability.py",
+      "to": "tests/golden/canonical_json_v1_portability.py"
+    },
+    {
+      "from": "components/fuwen/tests/golden/workflow_plan_v1.json",
+      "to": "tests/golden/workflow_plan_v1.json"
+    },
+    {
+      "from": "samples/Penghou.Zhinu.Direct/Penghou.Zhinu.Direct.csproj",
+      "to": "samples/Mamag.Runtime.Direct/Mamag.Runtime.Direct.csproj"
+    },
+    {
+      "from": "samples/Penghou.Zhinu.Direct/Program.cs",
+      "to": "samples/Mamag.Runtime.Direct/Program.cs"
+    },
+    {
+      "from": "samples/Penghou.Zhinu.Sample/Penghou.Zhinu.Sample.csproj",
+      "to": "samples/Mamag.Runtime.Sample/Mamag.Runtime.Sample.csproj"
+    },
+    {
+      "from": "samples/Penghou.Zhinu.Sample/Program.cs",
+      "to": "samples/Mamag.Runtime.Sample/Program.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/AgentStepOptions.cs",
+      "to": "src/Mamag.Runtime.Agents/AgentStepOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/AgentWorkflowExecutionException.cs",
+      "to": "src/Mamag.Runtime.Agents/AgentWorkflowExecutionException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/Penghou.Zhinu.Agents.csproj",
+      "to": "src/Mamag.Runtime.Agents/Mamag.Runtime.Agents.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Agents/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Agents/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/ServiceCollectionExtensions.cs",
+      "to": "src/Mamag.Runtime.Agents/ServiceCollectionExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/SqliteJsonCheckpointStore.cs",
+      "to": "src/Mamag.Runtime.Agents/SqliteJsonCheckpointStore.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Agents/WorkflowContextAgentExtensions.cs",
+      "to": "src/Mamag.Runtime.Agents/WorkflowContextAgentExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Cli/AssemblyInfo.cs",
+      "to": "src/Mamag.Runtime.Cli/AssemblyInfo.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Cli/CliApp.cs",
+      "to": "src/Mamag.Runtime.Cli/CliApp.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Cli/CliOutput.cs",
+      "to": "src/Mamag.Runtime.Cli/CliOutput.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Cli/Penghou.Zhinu.Cli.csproj",
+      "to": "src/Mamag.Runtime.Cli/Mamag.Runtime.Cli.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Cli/Program.cs",
+      "to": "src/Mamag.Runtime.Cli/Program.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/Penghou.Zhinu.Hosting.AspNetCore.csproj",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/Mamag.Runtime.Hosting.AspNetCore.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting.AspNetCore/WorkflowEngineEndpoints.cs",
+      "to": "src/Mamag.Runtime.Hosting.AspNetCore/WorkflowEngineEndpoints.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/Penghou.Zhinu.Hosting.csproj",
+      "to": "src/Mamag.Runtime.Hosting/Mamag.Runtime.Hosting.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Hosting/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Hosting/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/ServiceCollectionExtensions.cs",
+      "to": "src/Mamag.Runtime.Hosting/ServiceCollectionExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/ServiceProviderWorkflowStepResolver.cs",
+      "to": "src/Mamag.Runtime.Hosting/ServiceProviderWorkflowStepResolver.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Hosting/ZhinuHostedService.cs",
+      "to": "src/Mamag.Runtime.Hosting/ZhinuHostedService.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/OpenTelemetryBuilderExtensions.cs",
+      "to": "src/Mamag.Runtime.OpenTelemetry/OpenTelemetryBuilderExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/Penghou.Zhinu.OpenTelemetry.csproj",
+      "to": "src/Mamag.Runtime.OpenTelemetry/Mamag.Runtime.OpenTelemetry.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.OpenTelemetry/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.OpenTelemetry/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.OpenTelemetry/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/AssemblyInfo.cs",
+      "to": "src/Mamag.Runtime.Sqlite/AssemblyInfo.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/IZhinuSqliteDatabase.cs",
+      "to": "src/Mamag.Runtime.Sqlite/IZhinuSqliteDatabase.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Penghou.Zhinu.Sqlite.csproj",
+      "to": "src/Mamag.Runtime.Sqlite/Mamag.Runtime.Sqlite.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Artifacts/SqliteArtifactRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Artifacts/SqliteArtifactRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Groups/SqliteWorkflowGroupFanOutRepository.Replacement.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Groups/SqliteWorkflowGroupFanOutRepository.Replacement.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Groups/SqliteWorkflowGroupFanOutRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Groups/SqliteWorkflowGroupFanOutRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Groups/SqliteWorkflowGroupRepository.Fork.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Groups/SqliteWorkflowGroupRepository.Fork.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Groups/SqliteWorkflowGroupRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Groups/SqliteWorkflowGroupRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Groups/SqliteWorkflowGroupSnapshotRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Groups/SqliteWorkflowGroupSnapshotRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/ClaimRunCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/ClaimRunCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/RecoverExpiredCompensationsCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/RecoverExpiredCompensationsCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/RecoverExpiredRunsCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/RecoverExpiredRunsCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/RecoverExpiredStepsCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/RecoverExpiredStepsCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/ReleaseRunLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/ReleaseRunLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/RenewRunLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/RenewRunLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Commands/RenewStepLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Commands/RenewStepLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Queries/GetExpiredStepsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Queries/GetExpiredStepsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/Queries/GetRunnableRunIdsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/Queries/GetRunnableRunIdsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Leases/SqliteLeaseRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Leases/SqliteLeaseRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/Commands/CompleteStepWithSignalCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/Commands/CompleteStepWithSignalCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/Commands/InsertSignalCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/Commands/InsertSignalCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/Commands/MarkSignalDeliveredCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/Commands/MarkSignalDeliveredCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/Commands/TransitionStepToWaitingCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/Commands/TransitionStepToWaitingCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/Queries/GetUndeliveredSignalQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/Queries/GetUndeliveredSignalQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/SignalPayloadIdentity.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/SignalPayloadIdentity.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Signals/SqliteSignalRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Signals/SqliteSignalRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/SqliteStoreSupport.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/SqliteStoreSupport.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/SqliteWorkflowAuthorizationRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/SqliteWorkflowAuthorizationRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/BumpRunGenerationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/BumpRunGenerationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/CancelRunStepsCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/CancelRunStepsCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ClaimCompensationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ClaimCompensationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ClaimRollbackAndRestartCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ClaimRollbackAndRestartCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ClaimRollbackCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ClaimRollbackCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ClaimStepCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ClaimStepCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/CompleteCompensationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/CompleteCompensationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/CompleteOperationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/CompleteOperationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/CompleteRollbackCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/CompleteRollbackCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FailCompensationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FailCompensationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FailOperationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FailOperationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FailRollbackAndRestartCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FailRollbackAndRestartCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FailRollbackCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FailRollbackCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FailStepCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FailStepCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/FinishStepCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/FinishStepCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/InsertCompensationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/InsertCompensationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/InsertOperationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/InsertOperationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/InsertStepCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/InsertStepCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/InsertStepDependencyCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/InsertStepDependencyCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/RecordCompensationInputCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/RecordCompensationInputCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ReleaseRollbackAndRestartLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ReleaseRollbackAndRestartLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ReleaseRollbackLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ReleaseRollbackLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/RenewRollbackAndRestartLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/RenewRollbackAndRestartLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/RenewRollbackLeaseCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/RenewRollbackLeaseCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ResetRunForRestartCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ResetRunForRestartCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/ResetRunForRollbackAndRestartCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/ResetRunForRollbackAndRestartCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/SkipCompensationCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/SkipCompensationCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Commands/UpdateOperationStatusCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Commands/UpdateOperationStatusCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetActiveOperationQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetActiveOperationQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetBoundGenerationStatusQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetBoundGenerationStatusQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetCompensationsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetCompensationsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetCurrentStepsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetCurrentStepsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetStepByIdQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetStepByIdQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetStepDependenciesQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetStepDependenciesQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/Queries/GetStepQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/Queries/GetStepQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepFinisher.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepFinisher.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Claims.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Claims.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Compensation.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Compensation.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Fork.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Fork.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Operations.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Operations.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Restart.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Restart.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.Rollback.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.Rollback.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Steps/SqliteStepRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Steps/SqliteStepRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Timers/Commands/CompleteDelayCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Timers/Commands/CompleteDelayCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Timers/SqliteTimerRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Timers/SqliteTimerRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Waits/SqliteWaitRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Waits/SqliteWaitRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/AppendEventCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/AppendEventCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/CancelRunCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/CancelRunCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/FinishRunCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/FinishRunCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/InsertEventCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/InsertEventCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/InsertRunCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/InsertRunCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/PurgeRunsCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/PurgeRunsCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Commands/UpdateRunMetadataCommand.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Commands/UpdateRunMetadataCommand.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetEventsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetEventsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetRunLeaseGenerationQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetRunLeaseGenerationQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetRunQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetRunQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetRunStatusQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetRunStatusQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetRunSubtreeQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetRunSubtreeQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/Queries/GetRunsQuery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/Queries/GetRunsQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Persistence/Workflows/SqliteWorkflowRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Persistence/Workflows/SqliteWorkflowRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Sqlite/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Sqlite/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/ISqliteNativeErrorStateReader.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/ISqliteNativeErrorStateReader.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/IZhinuSqliteDatabaseRecovery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/IZhinuSqliteDatabaseRecovery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteLeaseRepositoryTestHooks.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteLeaseRepositoryTestHooks.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteNativeErrorState.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteNativeErrorState.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteNativeErrorStateReader.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteNativeErrorStateReader.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteRecoveryOperation.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteRecoveryOperation.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteRecoveryRuntime.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteRecoveryRuntime.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/Recovery/SqliteTransientRecovery.cs",
+      "to": "src/Mamag.Runtime.Sqlite/Recovery/SqliteTransientRecovery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/ServiceCollectionExtensions.cs",
+      "to": "src/Mamag.Runtime.Sqlite/ServiceCollectionExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/SqliteDatabase.cs",
+      "to": "src/Mamag.Runtime.Sqlite/SqliteDatabase.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/SqliteExternalOperationRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/SqliteExternalOperationRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/SqliteWorkflowInstanceRepository.cs",
+      "to": "src/Mamag.Runtime.Sqlite/SqliteWorkflowInstanceRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/SqliteWorkflowStore.GroupSnapshots.cs",
+      "to": "src/Mamag.Runtime.Sqlite/SqliteWorkflowStore.GroupSnapshots.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/SqliteWorkflowStore.cs",
+      "to": "src/Mamag.Runtime.Sqlite/SqliteWorkflowStore.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/ZhinuSchemaCompatibilityException.cs",
+      "to": "src/Mamag.Runtime.Sqlite/ZhinuSchemaCompatibilityException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/ZhinuSqliteDiagnostics.cs",
+      "to": "src/Mamag.Runtime.Sqlite/ZhinuSqliteDiagnostics.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Sqlite/ZhinuSqliteOptions.cs",
+      "to": "src/Mamag.Runtime.Sqlite/ZhinuSqliteOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/IWorkflowStoreFixture.cs",
+      "to": "src/Mamag.Runtime.Testing/IWorkflowStoreFixture.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/Penghou.Zhinu.Testing.csproj",
+      "to": "src/Mamag.Runtime.Testing/Mamag.Runtime.Testing.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime.Testing/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime.Testing/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/TestTimeProvider.cs",
+      "to": "src/Mamag.Runtime.Testing/TestTimeProvider.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/WorkflowStoreConformance.cs",
+      "to": "src/Mamag.Runtime.Testing/WorkflowStoreConformance.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/WorkflowStoreConformanceReport.cs",
+      "to": "src/Mamag.Runtime.Testing/WorkflowStoreConformanceReport.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/WorkflowStoreConformanceSuite.cs",
+      "to": "src/Mamag.Runtime.Testing/WorkflowStoreConformanceSuite.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu.Testing/ZhinuTestHost.cs",
+      "to": "src/Mamag.Runtime.Testing/ZhinuTestHost.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupDefinition.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupDefinition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupFanOut.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupFanOut.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupFanOutItemScope.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupFanOutItemScope.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupManifest.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupManifest.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupManifestLimits.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupManifestLimits.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupOccurrence.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupOccurrence.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupRuntime.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupRuntime.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/ActivityGroupText.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/ActivityGroupText.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/IWorkflowGroupForkRepository.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/IWorkflowGroupForkRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/IWorkflowGroupRepository.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/IWorkflowGroupRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/WorkflowGroupQueries.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/WorkflowGroupQueries.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/WorkflowGroupReader.State.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/WorkflowGroupReader.State.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/WorkflowGroupReader.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/WorkflowGroupReader.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ActivityGroups/WorkflowGroupState.cs",
+      "to": "src/Mamag.Runtime/ActivityGroups/WorkflowGroupState.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/AssemblyInfo.cs",
+      "to": "src/Mamag.Runtime/AssemblyInfo.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/BulkOperationResult.cs",
+      "to": "src/Mamag.Runtime/BulkOperationResult.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ChildRunOptions.cs",
+      "to": "src/Mamag.Runtime/ChildRunOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ClaimAcquisition.cs",
+      "to": "src/Mamag.Runtime/ClaimAcquisition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/CompensationMetadata.cs",
+      "to": "src/Mamag.Runtime/CompensationMetadata.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/CompensationStatus.cs",
+      "to": "src/Mamag.Runtime/CompensationStatus.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Context/ChildRunCoordinator.cs",
+      "to": "src/Mamag.Runtime/Context/ChildRunCoordinator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Context/DependencyTracker.cs",
+      "to": "src/Mamag.Runtime/Context/DependencyTracker.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Context/StepLockManager.cs",
+      "to": "src/Mamag.Runtime/Context/StepLockManager.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Context/StepResultSerializer.cs",
+      "to": "src/Mamag.Runtime/Context/StepResultSerializer.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/ActivityCatalogue.cs",
+      "to": "src/Mamag.Runtime/Declarative/ActivityCatalogue.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/ActivityContractIdentity.cs",
+      "to": "src/Mamag.Runtime/Declarative/ActivityContractIdentity.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/ActivityDescriptor.cs",
+      "to": "src/Mamag.Runtime/Declarative/ActivityDescriptor.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/ActivityReference.cs",
+      "to": "src/Mamag.Runtime/Declarative/ActivityReference.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/CompiledWorkflowDefinition.cs",
+      "to": "src/Mamag.Runtime/Declarative/CompiledWorkflowDefinition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/CompiledWorkflowDefinitionValidator.cs",
+      "to": "src/Mamag.Runtime/Declarative/CompiledWorkflowDefinitionValidator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/DeclarativeWorkflow.cs",
+      "to": "src/Mamag.Runtime/Declarative/DeclarativeWorkflow.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/DeclarativeWorkflowDefinition.cs",
+      "to": "src/Mamag.Runtime/Declarative/DeclarativeWorkflowDefinition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/DeclarativeWorkflowDefinitionValidator.cs",
+      "to": "src/Mamag.Runtime/Declarative/DeclarativeWorkflowDefinitionValidator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/DeclarativeWorkflowRegistryExtensions.cs",
+      "to": "src/Mamag.Runtime/Declarative/DeclarativeWorkflowRegistryExtensions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/IActivity.cs",
+      "to": "src/Mamag.Runtime/Declarative/IActivity.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/IActivityCatalogue.cs",
+      "to": "src/Mamag.Runtime/Declarative/IActivityCatalogue.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/WorkflowCanonicalizer.cs",
+      "to": "src/Mamag.Runtime/Declarative/WorkflowCanonicalizer.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/WorkflowCompiler.cs",
+      "to": "src/Mamag.Runtime/Declarative/WorkflowCompiler.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/WorkflowFingerprint.cs",
+      "to": "src/Mamag.Runtime/Declarative/WorkflowFingerprint.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Declarative/WorkflowValidationResult.cs",
+      "to": "src/Mamag.Runtime/Declarative/WorkflowValidationResult.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/DurableLoopIdentity.cs",
+      "to": "src/Mamag.Runtime/DurableLoopIdentity.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Exceptions.cs",
+      "to": "src/Mamag.Runtime/Exceptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Outcomes/CompensationExecutor.cs",
+      "to": "src/Mamag.Runtime/Execution/Outcomes/CompensationExecutor.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Outcomes/RollbackAndRestartCoordinator.cs",
+      "to": "src/Mamag.Runtime/Execution/Outcomes/RollbackAndRestartCoordinator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Outcomes/RollbackCoordinator.cs",
+      "to": "src/Mamag.Runtime/Execution/Outcomes/RollbackCoordinator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Outcomes/RunOutcomeHandler.cs",
+      "to": "src/Mamag.Runtime/Execution/Outcomes/RunOutcomeHandler.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Steps/IWorkflowStepResolver.cs",
+      "to": "src/Mamag.Runtime/Execution/Steps/IWorkflowStepResolver.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Steps/LeaseRecoveryScheduler.cs",
+      "to": "src/Mamag.Runtime/Execution/Steps/LeaseRecoveryScheduler.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Steps/RunExecutionPipeline.cs",
+      "to": "src/Mamag.Runtime/Execution/Steps/RunExecutionPipeline.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Execution/Steps/RunScanner.cs",
+      "to": "src/Mamag.Runtime/Execution/Steps/RunScanner.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/FanOutOptions.cs",
+      "to": "src/Mamag.Runtime/FanOutOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ForkPlan.cs",
+      "to": "src/Mamag.Runtime/ForkPlan.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ForkRunOptions.cs",
+      "to": "src/Mamag.Runtime/ForkRunOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IAuditedWorkflowCancellationRepository.cs",
+      "to": "src/Mamag.Runtime/IAuditedWorkflowCancellationRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IIdempotentWorkflowRestartRepository.cs",
+      "to": "src/Mamag.Runtime/IIdempotentWorkflowRestartRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IIdempotentWorkflowSignalRepository.cs",
+      "to": "src/Mamag.Runtime/IIdempotentWorkflowSignalRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflow.cs",
+      "to": "src/Mamag.Runtime/IWorkflow.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowArtifactRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowArtifactRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowEventPageReader.cs",
+      "to": "src/Mamag.Runtime/IWorkflowEventPageReader.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowEventPageRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowEventPageRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowEventPublisher.cs",
+      "to": "src/Mamag.Runtime/IWorkflowEventPublisher.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowExternalOperationRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowExternalOperationRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowFingerprint.cs",
+      "to": "src/Mamag.Runtime/IWorkflowFingerprint.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowForkRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowForkRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowInstanceRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowInstanceRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowLeaseRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowLeaseRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowRegistration.cs",
+      "to": "src/Mamag.Runtime/IWorkflowRegistration.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowRegistry.cs",
+      "to": "src/Mamag.Runtime/IWorkflowRegistry.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowSignalRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowSignalRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowSnapshotReader.cs",
+      "to": "src/Mamag.Runtime/IWorkflowSnapshotReader.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowSnapshotRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowSnapshotRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowStep.cs",
+      "to": "src/Mamag.Runtime/IWorkflowStep.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowStepRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowStepRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowStore.cs",
+      "to": "src/Mamag.Runtime/IWorkflowStore.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/IWorkflowTimerRepository.cs",
+      "to": "src/Mamag.Runtime/IWorkflowTimerRepository.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/InitialGenerationBinding.cs",
+      "to": "src/Mamag.Runtime/InitialGenerationBinding.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Ir/WorkflowIrArtifact.cs",
+      "to": "src/Mamag.Runtime/Ir/WorkflowIrArtifact.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LeaseLostException.cs",
+      "to": "src/Mamag.Runtime/LeaseLostException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LeaseRenewal.cs",
+      "to": "src/Mamag.Runtime/LeaseRenewal.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LoopBodyOutcome.cs",
+      "to": "src/Mamag.Runtime/LoopBodyOutcome.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LoopBodyOutcomeKind.cs",
+      "to": "src/Mamag.Runtime/LoopBodyOutcomeKind.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LoopLimitExceededException.cs",
+      "to": "src/Mamag.Runtime/LoopLimitExceededException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LoopNestingLimitExceededException.cs",
+      "to": "src/Mamag.Runtime/LoopNestingLimitExceededException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/LoopOptions.cs",
+      "to": "src/Mamag.Runtime/LoopOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ParkedExecutionException.cs",
+      "to": "src/Mamag.Runtime/ParkedExecutionException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/PendingWorkflowEvent.cs",
+      "to": "src/Mamag.Runtime/PendingWorkflowEvent.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Penghou.Zhinu.csproj",
+      "to": "src/Mamag.Runtime/Mamag.Runtime.csproj"
+    },
+    {
+      "from": "src/Penghou.Zhinu/PublicAPI.Shipped.txt",
+      "to": "src/Mamag.Runtime/PublicAPI.Shipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu/PublicAPI.Unshipped.txt",
+      "to": "src/Mamag.Runtime/PublicAPI.Unshipped.txt"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RestartPlan.cs",
+      "to": "src/Mamag.Runtime/RestartPlan.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RestartReceipt.cs",
+      "to": "src/Mamag.Runtime/RestartReceipt.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RestartStepOptions.cs",
+      "to": "src/Mamag.Runtime/RestartStepOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RetryPolicy.cs",
+      "to": "src/Mamag.Runtime/RetryPolicy.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RollbackFailedException.cs",
+      "to": "src/Mamag.Runtime/RollbackFailedException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RollbackPlan.cs",
+      "to": "src/Mamag.Runtime/RollbackPlan.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RunDiagnosis.cs",
+      "to": "src/Mamag.Runtime/RunDiagnosis.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RunProgressOptions.cs",
+      "to": "src/Mamag.Runtime/RunProgressOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RunQuery.cs",
+      "to": "src/Mamag.Runtime/RunQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RunRetention.cs",
+      "to": "src/Mamag.Runtime/RunRetention.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/RunSnapshotOptions.cs",
+      "to": "src/Mamag.Runtime/RunSnapshotOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SerializationIdentity.cs",
+      "to": "src/Mamag.Runtime/SerializationIdentity.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SignalDefinition.cs",
+      "to": "src/Mamag.Runtime/SignalDefinition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SignalDelivery.cs",
+      "to": "src/Mamag.Runtime/SignalDelivery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SignalQuery.cs",
+      "to": "src/Mamag.Runtime/SignalQuery.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SignalSendOptions.cs",
+      "to": "src/Mamag.Runtime/SignalSendOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/SignalSendReceipt.cs",
+      "to": "src/Mamag.Runtime/SignalSendReceipt.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StateMachines.cs",
+      "to": "src/Mamag.Runtime/StateMachines.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepClaimDisposition.cs",
+      "to": "src/Mamag.Runtime/StepClaimDisposition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepClaimRequest.cs",
+      "to": "src/Mamag.Runtime/StepClaimRequest.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepClaimResult.cs",
+      "to": "src/Mamag.Runtime/StepClaimResult.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepCompensationMode.cs",
+      "to": "src/Mamag.Runtime/StepCompensationMode.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepDependency.cs",
+      "to": "src/Mamag.Runtime/StepDependency.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepImplementationKey.cs",
+      "to": "src/Mamag.Runtime/StepImplementationKey.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepOptions.cs",
+      "to": "src/Mamag.Runtime/StepOptions.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepRestartMode.cs",
+      "to": "src/Mamag.Runtime/StepRestartMode.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/StepStatus.cs",
+      "to": "src/Mamag.Runtime/StepStatus.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/Subscriptions/EventSubscriptionHub.cs",
+      "to": "src/Mamag.Runtime/Subscriptions/EventSubscriptionHub.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/TransitionPreview.cs",
+      "to": "src/Mamag.Runtime/TransitionPreview.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowArtifact.cs",
+      "to": "src/Mamag.Runtime/WorkflowArtifact.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowAuthorization.cs",
+      "to": "src/Mamag.Runtime/WorkflowAuthorization.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowAuthorizationGate.cs",
+      "to": "src/Mamag.Runtime/WorkflowAuthorizationGate.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowContext.GroupedFanOut.cs",
+      "to": "src/Mamag.Runtime/WorkflowContext.GroupedFanOut.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowContext.GroupedFanOutBody.cs",
+      "to": "src/Mamag.Runtime/WorkflowContext.GroupedFanOutBody.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowContext.Loops.cs",
+      "to": "src/Mamag.Runtime/WorkflowContext.Loops.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowContext.cs",
+      "to": "src/Mamag.Runtime/WorkflowContext.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowDefinition.cs",
+      "to": "src/Mamag.Runtime/WorkflowDefinition.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowDefinitionUnavailableException.cs",
+      "to": "src/Mamag.Runtime/WorkflowDefinitionUnavailableException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowDependencyValidator.cs",
+      "to": "src/Mamag.Runtime/WorkflowDependencyValidator.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEngine.cs",
+      "to": "src/Mamag.Runtime/WorkflowEngine.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEngineBuilder.cs",
+      "to": "src/Mamag.Runtime/WorkflowEngineBuilder.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEngineCapabilities.cs",
+      "to": "src/Mamag.Runtime/WorkflowEngineCapabilities.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowError.cs",
+      "to": "src/Mamag.Runtime/WorkflowError.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEvent.cs",
+      "to": "src/Mamag.Runtime/WorkflowEvent.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEventDurability.cs",
+      "to": "src/Mamag.Runtime/WorkflowEventDurability.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEventExport.cs",
+      "to": "src/Mamag.Runtime/WorkflowEventExport.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEventPage.cs",
+      "to": "src/Mamag.Runtime/WorkflowEventPage.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEventPublisherException.cs",
+      "to": "src/Mamag.Runtime/WorkflowEventPublisherException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowEventTypes.cs",
+      "to": "src/Mamag.Runtime/WorkflowEventTypes.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowExecutionFailedException.cs",
+      "to": "src/Mamag.Runtime/WorkflowExecutionFailedException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowExternalOperation.cs",
+      "to": "src/Mamag.Runtime/WorkflowExternalOperation.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowHandle.cs",
+      "to": "src/Mamag.Runtime/WorkflowHandle.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowInstance.cs",
+      "to": "src/Mamag.Runtime/WorkflowInstance.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowLoopIteration.cs",
+      "to": "src/Mamag.Runtime/WorkflowLoopIteration.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowLoopProgress.cs",
+      "to": "src/Mamag.Runtime/WorkflowLoopProgress.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowLoopReference.cs",
+      "to": "src/Mamag.Runtime/WorkflowLoopReference.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowOperationConflictException.cs",
+      "to": "src/Mamag.Runtime/WorkflowOperationConflictException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRegistration.cs",
+      "to": "src/Mamag.Runtime/WorkflowRegistration.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRegistry.cs",
+      "to": "src/Mamag.Runtime/WorkflowRegistry.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowResult.cs",
+      "to": "src/Mamag.Runtime/WorkflowResult.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRun.cs",
+      "to": "src/Mamag.Runtime/WorkflowRun.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRunOperation.cs",
+      "to": "src/Mamag.Runtime/WorkflowRunOperation.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRunProgress.cs",
+      "to": "src/Mamag.Runtime/WorkflowRunProgress.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowRunSnapshot.cs",
+      "to": "src/Mamag.Runtime/WorkflowRunSnapshot.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowSerializationException.cs",
+      "to": "src/Mamag.Runtime/WorkflowSerializationException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStateException.cs",
+      "to": "src/Mamag.Runtime/WorkflowStateException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStatus.cs",
+      "to": "src/Mamag.Runtime/WorkflowStatus.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStep.cs",
+      "to": "src/Mamag.Runtime/WorkflowStep.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStepCompensation.cs",
+      "to": "src/Mamag.Runtime/WorkflowStepCompensation.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStepContext.cs",
+      "to": "src/Mamag.Runtime/WorkflowStepContext.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStepFailedException.cs",
+      "to": "src/Mamag.Runtime/WorkflowStepFailedException.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStepReference.cs",
+      "to": "src/Mamag.Runtime/WorkflowStepReference.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStepRun.cs",
+      "to": "src/Mamag.Runtime/WorkflowStepRun.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowStoreHealth.cs",
+      "to": "src/Mamag.Runtime/WorkflowStoreHealth.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/WorkflowWait.cs",
+      "to": "src/Mamag.Runtime/WorkflowWait.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ZhinuDiagnostics.cs",
+      "to": "src/Mamag.Runtime/ZhinuDiagnostics.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ZhinuJsonDefaults.cs",
+      "to": "src/Mamag.Runtime/ZhinuJsonDefaults.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ZhinuLogEvents.cs",
+      "to": "src/Mamag.Runtime/ZhinuLogEvents.cs"
+    },
+    {
+      "from": "src/Penghou.Zhinu/ZhinuOptions.cs",
+      "to": "src/Mamag.Runtime/ZhinuOptions.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Agents.Tests/Penghou.Zhinu.Agents.Tests.csproj",
+      "to": "tests/Mamag.Runtime.Agents.Tests/Mamag.Runtime.Agents.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Agents.Tests/SqliteJsonCheckpointStoreTests.cs",
+      "to": "tests/Mamag.Runtime.Agents.Tests/SqliteJsonCheckpointStoreTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Agents.Tests/TestDirectory.cs",
+      "to": "tests/Mamag.Runtime.Agents.Tests/TestDirectory.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Agents.Tests/WorkflowContextAgentExtensionsTests.cs",
+      "to": "tests/Mamag.Runtime.Agents.Tests/WorkflowContextAgentExtensionsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Benchmarks/ActivityGroupStateReadBenchmarks.cs",
+      "to": "tests/Mamag.Runtime.Benchmarks/ActivityGroupStateReadBenchmarks.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Benchmarks/Penghou.Zhinu.Benchmarks.csproj",
+      "to": "tests/Mamag.Runtime.Benchmarks/Mamag.Runtime.Benchmarks.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Benchmarks/Program.cs",
+      "to": "tests/Mamag.Runtime.Benchmarks/Program.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Benchmarks/ZhinuBenchmarks.cs",
+      "to": "tests/Mamag.Runtime.Benchmarks/ZhinuBenchmarks.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.AspNetCore.Tests/HealthEndpointTests.cs",
+      "to": "tests/Mamag.Runtime.Hosting.AspNetCore.Tests/HealthEndpointTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.AspNetCore.Tests/Penghou.Zhinu.Hosting.AspNetCore.Tests.csproj",
+      "to": "tests/Mamag.Runtime.Hosting.AspNetCore.Tests/Mamag.Runtime.Hosting.AspNetCore.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.Tests/ClassBasedWorkflowStepTests.cs",
+      "to": "tests/Mamag.Runtime.Hosting.Tests/ClassBasedWorkflowStepTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.Tests/ExecutionAuthorizationRegistrationTests.cs",
+      "to": "tests/Mamag.Runtime.Hosting.Tests/ExecutionAuthorizationRegistrationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.Tests/HostingIntegrationTests.cs",
+      "to": "tests/Mamag.Runtime.Hosting.Tests/HostingIntegrationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Hosting.Tests/Penghou.Zhinu.Hosting.Tests.csproj",
+      "to": "tests/Mamag.Runtime.Hosting.Tests/Mamag.Runtime.Hosting.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.OpenTelemetry.Tests/Penghou.Zhinu.OpenTelemetry.Tests.csproj",
+      "to": "tests/Mamag.Runtime.OpenTelemetry.Tests/Mamag.Runtime.OpenTelemetry.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.OpenTelemetry.Tests/RegistrationTests.cs",
+      "to": "tests/Mamag.Runtime.OpenTelemetry.Tests/RegistrationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupBranchProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupBranchProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupBranchWorkflow.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupBranchWorkflow.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupChildProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupChildProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupChildWorkflow.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupChildWorkflow.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupFanOutProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupFanOutProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupForkProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupForkProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupForkWorkflow.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupForkWorkflow.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupNestedProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupNestedProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupNestedWorkflow.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupNestedWorkflow.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupQueryProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupQueryProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupSelectionProbe.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupSelectionProbe.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/GroupSelectionWorkflow.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/GroupSelectionWorkflow.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/Penghou.Zhinu.Sqlite.ProcessProbe.csproj",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/Mamag.Runtime.Sqlite.ProcessProbe.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.ProcessProbe/Program.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.ProcessProbe/Program.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupAtomicRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupAtomicRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupBoundaryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupBoundaryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupBranchReplacementStoreTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupBranchReplacementStoreTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupBranchReplacementTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupBranchReplacementTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupChildAuthorizationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupChildAuthorizationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupChildRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupChildRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupChildTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupChildTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupCompositionBoundaryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupCompositionBoundaryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupFanOutAdmissionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupFanOutAdmissionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupFanOutBodyTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupFanOutBodyTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupFanOutEngineTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupFanOutEngineTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupFanOutRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupFanOutRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupFanOutStoreTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupFanOutStoreTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupForkRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupForkRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupForkStoreTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupForkStoreTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupForkTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupForkTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupLoopSignalWaitTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupLoopSignalWaitTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupNestedTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupNestedTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupQueryGenerationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupQueryGenerationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupQueryProcessTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupQueryProcessTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupQuerySafetyTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupQuerySafetyTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupQueryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupQueryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupSelectionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupSelectionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupSignalWaitTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupSignalWaitTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupSqliteTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupSqliteTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ActivityGroupStateTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ActivityGroupStateTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ArtifactInvalidationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ArtifactInvalidationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ArtifactProvenanceTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ArtifactProvenanceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ArtifactTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ArtifactTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/AtomicEmitTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/AtomicEmitTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/AuthoritySubjectBindingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/AuthoritySubjectBindingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/BoundedResourceTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/BoundedResourceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/BuilderJsonTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/BuilderJsonTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/BulkOperationsTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/BulkOperationsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/CapabilitySurfaceTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/CapabilitySurfaceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ChildCrashRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ChildCrashRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ChildSemanticsTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ChildSemanticsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ChildTraceContinuityTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ChildTraceContinuityTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ChildWaitParkingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ChildWaitParkingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ChildWorkflowTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ChildWorkflowTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ClockAlignmentTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ClockAlignmentTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/CompensationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/CompensationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/CompiledRegistrationBoundaryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/CompiledRegistrationBoundaryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DatabaseConstraintTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DatabaseConstraintTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DeclarativeAuthorizationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DeclarativeAuthorizationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DeclarativeVerticalTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DeclarativeVerticalTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DependencyCycleTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DependencyCycleTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DependencyScopeTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DependencyScopeTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DeterministicDiagnosticsTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DeterministicDiagnosticsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DiagnosticsTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DiagnosticsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableDelayParkingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableDelayParkingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopAdministrationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopAdministrationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopCancellationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopCancellationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopFailureTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopFailureTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableLoopTimeLimitTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableLoopTimeLimitTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/DurableNestedLoopTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/DurableNestedLoopTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/EventExportTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/EventExportTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ExternalOperationCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ExternalOperationCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ExternalOperationHandleTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ExternalOperationHandleTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/FailureInjectionRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/FailureInjectionRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/FakeClockAdvancementTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/FakeClockAdvancementTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/FanOutKeyedTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/FanOutKeyedTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/FaultInjectingWorkflowStore.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/FaultInjectingWorkflowStore.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/Fixtures/zhinu-schema-v5.sql",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/Fixtures/zhinu-schema-v5.sql"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/ForkRunTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/ForkRunTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/GenerationDispositionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/GenerationDispositionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/GenerationPauseTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/GenerationPauseTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/GenerationPlanReturnTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/GenerationPlanReturnTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/GenerationSchedulingGuardTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/GenerationSchedulingGuardTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/InstanceGenerationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/InstanceGenerationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/LateCompletionEvidenceTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/LateCompletionEvidenceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/LeaseLossTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/LeaseLossTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/MappedSectionConnectionRetirementTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/MappedSectionConnectionRetirementTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/MutationSpikeTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/MutationSpikeTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/OperatorCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/OperatorCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/PaginationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/PaginationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/Penghou.Zhinu.Sqlite.Tests.csproj",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/Mamag.Runtime.Sqlite.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/QueryPlanTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/QueryPlanTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RestartStepTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RestartStepTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RetentionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RetentionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RetryParkingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RetryParkingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RetryPolicyTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RetryPolicyTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RollbackTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RollbackTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunCancelCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunCancelCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunDiagnosisTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunDiagnosisTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunEvidenceCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunEvidenceCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunExecutionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunExecutionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunGenerationBindingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunGenerationBindingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunGraphCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunGraphCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunListDateFilterCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunListDateFilterCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunListFilterCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunListFilterCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunProgressTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunProgressTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunQueryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunQueryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunRestartCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunRestartCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunShowLineageCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunShowLineageCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/RunWaitCliTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/RunWaitCliTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SchemaCompatibilityTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SchemaCompatibilityTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SignalParkingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SignalParkingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SignalRetentionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SignalRetentionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SignalTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SignalTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SqliteMappedSectionRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SqliteMappedSectionRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/SqliteWorkflowStoreFixture.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/SqliteWorkflowStoreFixture.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/StaleProducerArtifactFencingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/StaleProducerArtifactFencingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/StaleWorkerSignalFencingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/StaleWorkerSignalFencingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/StoreConformance12Tests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/StoreConformance12Tests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/TestAssembly.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/TestAssembly.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/TestWorkflows.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/TestWorkflows.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/TypedSignalTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/TypedSignalTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/UsabilityTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/UsabilityTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowAuthorizationFencingTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowAuthorizationFencingTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowAuthorizationMigrationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowAuthorizationMigrationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowAuthorizationRecoveryTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowAuthorizationRecoveryTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowAuthorizationTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowAuthorizationTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowEngineTestBase.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowEngineTestBase.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowEventDurabilityPersistenceTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowEventDurabilityPersistenceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowEventPageTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowEventPageTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowPersistenceExceptionTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowPersistenceExceptionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowRunSnapshotTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowRunSnapshotTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Sqlite.Tests/WorkflowStoreConformanceSuiteTests.cs",
+      "to": "tests/Mamag.Runtime.Sqlite.Tests/WorkflowStoreConformanceSuiteTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupAdmissionTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupAdmissionTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupFanOutContractTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupFanOutContractTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupManifestGoldenTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupManifestGoldenTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupManifestTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupManifestTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupNestedScopeTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupNestedScopeTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupOccurrenceGoldenTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupOccurrenceGoldenTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupOccurrenceTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupOccurrenceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupScopeTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupScopeTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ActivityGroupSelectionEpochTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ActivityGroupSelectionEpochTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ArchitectureTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ArchitectureTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/ExceptionTaxonomyTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/ExceptionTaxonomyTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/LegacyCapabilityDefaultsTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/LegacyCapabilityDefaultsTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/Penghou.Zhinu.Tests.csproj",
+      "to": "tests/Mamag.Runtime.Tests/Mamag.Runtime.Tests.csproj"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/PublicSurfaceTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/PublicSurfaceTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/StateMachineTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/StateMachineTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/TransitionPreviewTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/TransitionPreviewTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/WorkflowEventDurabilityTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/WorkflowEventDurabilityTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/WorkflowGroupReaderTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/WorkflowGroupReaderTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/WorkflowGroupStateTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/WorkflowGroupStateTests.cs"
+    },
+    {
+      "from": "tests/Penghou.Zhinu.Tests/WorkflowRegistryTests.cs",
+      "to": "tests/Mamag.Runtime.Tests/WorkflowRegistryTests.cs"
+    }
+  ],
+  "identity_map": {
+    "Penghou.Fuwen.Zhinu": "Mamag.Language.Runtime",
+    "Penghou.Fuwen.Baize": "Mamag.Language.Inference.Baize",
+    "Penghou.Fuwen": "Mamag.Language",
+    "Penghou.Zhinu": "Mamag.Runtime",
+    "Fuwen.Inspect": "Mamag.Language.Inspect"
+  }
+}

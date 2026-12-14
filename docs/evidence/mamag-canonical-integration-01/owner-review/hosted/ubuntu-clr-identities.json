@@ -1,0 +1,156 @@
+[
+  {
+    "package": "Mamag.Language",
+    "entry": "lib/net10.0/Mamag.Language.dll",
+    "assembly": "Mamag.Language",
+    "assembly_version": "0.1.0.0",
+    "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+  },
+  {
+    "package": "Mamag.Language",
+    "entry": "lib/net8.0/Mamag.Language.dll",
+    "assembly": "Mamag.Language",
+    "assembly_version": "0.1.0.0",
+    "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+  },
+  {
+    "package": "Mamag.Language.Compiler",
+    "entry": "lib/net10.0/Mamag.Language.Compiler.dll",
+    "assembly": "Mamag.Language.Compiler",
+    "assembly_version": "0.1.0.0",
+    "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+  },
+  {
+    "package": "Mamag.Language.Compiler",
+    "entry": "lib/net8.0/Mamag.Language.Compiler.dll",
+    "assembly": "Mamag.Language.Compiler",
+    "assembly_version": "0.1.0.0",
+    "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+  },
+  {
+    "package": "Mamag.Language.Inference.Baize",
+    "entry": "lib/net10.0/Mamag.Language.Inference.Baize.dll",
+    "assembly": "Mamag.Language.Inference.Baize",
+    "assembly_version": "0.1.0.0",
+    "sha256": "addbb33f2dc745f76808b8ac053249fb971555bd6bc370b4e07fce91ba6e73fa"
+  },
+  {
+    "package": "Mamag.Language.Inference.Baize",
+    "entry": "lib/net8.0/Mamag.Language.Inference.Baize.dll",
+    "assembly": "Mamag.Language.Inference.Baize",
+    "assembly_version": "0.1.0.0",
+    "sha256": "2fc49efc0768db3fc93df42e8c667a1df5cad14d5c2ce24ad8622ccc86a4827f"
+  },
+  {
+    "package": "Mamag.Language.Runtime",
+    "entry": "lib/net10.0/Mamag.Language.Runtime.dll",
+    "assembly": "Mamag.Language.Runtime",
+    "assembly_version": "0.1.0.0",
+    "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+  },
+  {
+    "package": "Mamag.Language.Runtime",
+    "entry": "lib/net8.0/Mamag.Language.Runtime.dll",
+    "assembly": "Mamag.Language.Runtime",
+    "assembly_version": "0.1.0.0",
+    "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+  },
+  {
+    "package": "Mamag.Runtime",
+    "entry": "lib/net10.0/Mamag.Runtime.dll",
+    "assembly": "Mamag.Runtime",
+    "assembly_version": "0.2.0.0",
+    "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+  },
+  {
+    "package": "Mamag.Runtime",
+    "entry": "lib/net8.0/Mamag.Runtime.dll",
+    "assembly": "Mamag.Runtime",
+    "assembly_version": "0.2.0.0",
+    "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+  },
+  {
+    "package": "Mamag.Runtime.Agents",
+    "entry": "lib/net10.0/Mamag.Runtime.Agents.dll",
+    "assembly": "Mamag.Runtime.Agents",
+    "assembly_version": "0.2.0.0",
+    "sha256": "ceb15b1e67fe89b6ce2385631fb04918ab7ddb21c1353c109e89b716026b051e"
+  },
+  {
+    "package": "Mamag.Runtime.Agents",
+    "entry": "lib/net8.0/Mamag.Runtime.Agents.dll",
+    "assembly": "Mamag.Runtime.Agents",
+    "assembly_version": "0.2.0.0",
+    "sha256": "fd9fdafbe97f912a9a6a5f814196fe35f4e49ca8eb0495e79e6a9a10372076b4"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting",
+    "entry": "lib/net10.0/Mamag.Runtime.Hosting.dll",
+    "assembly": "Mamag.Runtime.Hosting",
+    "assembly_version": "0.2.0.0",
+    "sha256": "50b033b33384325ae8713729c1687872b24f8df552be121d382450ecb32467b2"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting",
+    "entry": "lib/net8.0/Mamag.Runtime.Hosting.dll",
+    "assembly": "Mamag.Runtime.Hosting",
+    "assembly_version": "0.2.0.0",
+    "sha256": "d659cec6aed57b61069b63c5015087176b5d667f35f67abf7b2d2a6aaff2de2d"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting.AspNetCore",
+    "entry": "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+    "assembly": "Mamag.Runtime.Hosting.AspNetCore",
+    "assembly_version": "0.2.0.0",
+    "sha256": "1f317ad87c0f88288ffad5cb90838a527e04c0b6f8379a090e4d370e4fe41327"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting.AspNetCore",
+    "entry": "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+    "assembly": "Mamag.Runtime.Hosting.AspNetCore",
+    "assembly_version": "0.2.0.0",
+    "sha256": "81552c0cdb7a046eb499f65fb1e648774d9c0c5bcc5967b9bd5be8c9b2da63e6"
+  },
+  {
+    "package": "Mamag.Runtime.OpenTelemetry",
+    "entry": "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll",
+    "assembly": "Mamag.Runtime.OpenTelemetry",
+    "assembly_version": "0.2.0.0",
+    "sha256": "b55341d0d666d8a35a2e1bc3fe5da4015bf7428c978fb8a97c8cc575155685ba"
+  },
+  {
+    "package": "Mamag.Runtime.OpenTelemetry",
+    "entry": "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll",
+    "assembly": "Mamag.Runtime.OpenTelemetry",
+    "assembly_version": "0.2.0.0",
+    "sha256": "9e452cf56944117fb976ce25cc61d8362848722296ac6b1ac98b72f9c219bde5"
+  },
+  {
+    "package": "Mamag.Runtime.Sqlite",
+    "entry": "lib/net10.0/Mamag.Runtime.Sqlite.dll",
+    "assembly": "Mamag.Runtime.Sqlite",
+    "assembly_version": "0.2.0.0",
+    "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+  },
+  {
+    "package": "Mamag.Runtime.Sqlite",
+    "entry": "lib/net8.0/Mamag.Runtime.Sqlite.dll",
+    "assembly": "Mamag.Runtime.Sqlite",
+    "assembly_version": "0.2.0.0",
+    "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+  },
+  {
+    "package": "Mamag.Runtime.Testing",
+    "entry": "lib/net10.0/Mamag.Runtime.Testing.dll",
+    "assembly": "Mamag.Runtime.Testing",
+    "assembly_version": "0.2.0.0",
+    "sha256": "85a99dd904b343726bf493ab08dee9c6ef5147d1971a3fc8298c771996d6ebd2"
+  },
+  {
+    "package": "Mamag.Runtime.Testing",
+    "entry": "lib/net8.0/Mamag.Runtime.Testing.dll",
+    "assembly": "Mamag.Runtime.Testing",
+    "assembly_version": "0.2.0.0",
+    "sha256": "1f53c0074c3058fca316a3826239ca48278de073fbbf318550a338d9c3b8dfbb"
+  }
+]

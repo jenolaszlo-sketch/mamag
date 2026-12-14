@@ -1,0 +1,3169 @@
+{
+  "mode": "Source",
+  "cells": [
+    "Mamag.Language.GroupProcessProbe/net10.0",
+    "Mamag.Language.GroupProcessProbe/net8.0",
+    "Mamag.Language.Runtime.Tests/net10.0",
+    "Mamag.Language.Runtime.Tests/net8.0"
+  ],
+  "processes": [
+    {
+      "project": "Mamag.Language.Runtime.Tests",
+      "framework": "net8.0",
+      "receipt": "7916-51f0d88203c445b6bf4d1dea332bb9d4.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime.Tests",
+          "identity": "Mamag.Language.Runtime.Tests, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0a9ae840-a7ce-427f-b2b8-2dc87916bf66",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Language.Runtime.Tests.dll",
+          "framework": "net8.0",
+          "sha256": "424560c38c773c3df6ab827f17562a05615a879365b63cecdf70b52a11d17c64"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Inference.Baize",
+          "identity": "Mamag.Language.Inference.Baize, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "8a8388b4-e378-4d92-abbf-755a210a7f3f",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net8.0/Mamag.Language.Inference.Baize.dll",
+          "framework": "net8.0",
+          "sha256": "2fc49efc0768db3fc93df42e8c667a1df5cad14d5c2ce24ad8622ccc86a4827f"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.Runtime.Tests",
+      "framework": "net10.0",
+      "receipt": "7972-c80bc5020e0c42efa4ff617599fbc0bf.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime.Tests",
+          "identity": "Mamag.Language.Runtime.Tests, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "ec7f202f-6ab7-4d7e-b572-28b05ae4296d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Language.Runtime.Tests.dll",
+          "framework": "net10.0",
+          "sha256": "f2ed8e951b1756d90fff0a7c517a2b421f33553753ff554c340d004b7ae47b83"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Inference.Baize",
+          "identity": "Mamag.Language.Inference.Baize, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "088fd080-8445-4ab9-b012-5d93b2401e84",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.Runtime.Tests/bin/Release/net10.0/Mamag.Language.Inference.Baize.dll",
+          "framework": "net10.0",
+          "sha256": "addbb33f2dc745f76808b8ac053249fb971555bd6bc370b4e07fce91ba6e73fa"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8056-4f3434e3a6d847f18e14df60e6225585.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8071-ecc25af054b94c19850d46b5de53185b.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8096-8e62348c8d7642e68d33f472b59983c6.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8114-60ed88d36abd44239411c256877f0ca8.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8129-550e26d485cc4011a249854a522bdfb9.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8144-5a9bf21f6feb4c5f9a6cd68f4e697871.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8159-41fa10bcdb7e4f76b6f5e04a3ab24a42.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8172-319474b7e96b421c8d0f6ece66044b97.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8188-36cd21bb35324a8ca88a4ecd88637f14.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8201-02e8dca02c624a37b23bb699d224a69e.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8217-c7a3c80495fe4efea13268b451981ca1.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8231-28a2c32088f1450e88438794755eb22d.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8245-f124d7c76d7c42b29f23070cc6e5531c.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8255-cd75af5cdfc64db2b6dbef9424a55e67.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8272-3cb5c99b93de43c4bc301524a68bb78b.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8282-77f3060f72894debb7c3b06833328f8f.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8299-bf054782c6db483fb2e7ee7aaf5d8c09.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8312-c83127e6bac44d9cb09b2dac4e7119c3.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8328-595a4e9f8c7f45a184f511171108042d.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8342-72c86613bc4a4b71a3e2e32ea4ef97f8.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8358-23ffedc2cc88494aa79f1ed238d07bde.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net8.0",
+      "receipt": "8373-2e1e225581424b559856878cb277f8e4.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net8.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "4b59571a-ca75-41a3-b415-cf1435c936dc",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net8.0",
+          "sha256": "fb17370b24258864ab099b227610a91a21b8029d922d99b290b31ab8137a1e82"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "fce36bad-cc40-415e-862b-3903540613f7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.dll",
+          "framework": "net8.0",
+          "sha256": "fe61c8a9007f869ce852d0411324b091bc5fe9262585113c6b226d41a4d7f5ab"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "e692eeae-ae2e-4af7-9d91-4538c8cce54d",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Compiler.dll",
+          "framework": "net8.0",
+          "sha256": "9b7e427f0d6fae2ce7c29f0e27310b2a4683418b7e5abb00d96a35cb7bcb7c10"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "1d78c2d9-d7e3-40b2-95da-fb651d0fbea2",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Language.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "83948db712f8150e197d8d34b30764ca104d944624db2de068f5d55d26b0dd73"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "7e47e0ca-1d39-424c-941b-51189758091b",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.dll",
+          "framework": "net8.0",
+          "sha256": "0a01fc1ed07f2369b1e4eecc089c4f1a25afb3451362e0617d2f651f5648fc27"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "5af181d2-cd64-4124-ab20-6593dc362cfa",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "d09459a2d032ed2339725d804b34f787414825c83a30d4ec5c9f516867856e83"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net8.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.core.dll",
+          "framework": "net8.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net8.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net8.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8387-42a299af763647a29b8ab96876db8504.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8401-3e89467ae39d4a9093ea0b23673c9512.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8415-35397127c8d24401ab73013f78cd88cd.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8433-3b08ead6d434418d929c46ab18e32b63.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8450-c9ad7a706d21445cb08f2883362165e0.jsonl",
+      "native_sqlite": [],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    },
+    {
+      "project": "Mamag.Language.GroupProcessProbe",
+      "framework": "net10.0",
+      "receipt": "8465-40eb71f1cbc24847ad3fca3ed68b4d4a.jsonl",
+      "native_sqlite": [
+        {
+          "kind": "native",
+          "name": "libe_sqlite3.so",
+          "identity": "",
+          "mvid": "",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/runtimes/linux-x64/native/libe_sqlite3.so",
+          "framework": "net10.0",
+          "sha256": "b0f5c48026fedcf9f05cf31c6fadf9e1e001ca59cd85aa68b8b6814e52c18a07"
+        }
+      ],
+      "managed": [
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.GroupProcessProbe",
+          "identity": "Mamag.Language.GroupProcessProbe, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "c6afc19d-9424-450e-ace9-ab5a82ea74c7",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.GroupProcessProbe.dll",
+          "framework": "net10.0",
+          "sha256": "2652da9cdbf3e0cfd404c925a1c68113ccb23472cb49c9c1be2fa4e2cb4bdfd9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language",
+          "identity": "Mamag.Language, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "38eb67aa-3e7a-4c40-b0ff-f76e9d40e518",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.dll",
+          "framework": "net10.0",
+          "sha256": "a42afa1908050cb8a558388621395962dbc8a6106ba47caa73a87bc11fcb81e8"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Compiler",
+          "identity": "Mamag.Language.Compiler, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "a3b1a187-2b36-4740-b880-aeb68d6ed5ed",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Compiler.dll",
+          "framework": "net10.0",
+          "sha256": "b407a754c1d8e7240db3e690e85376bc8f0a9a0e2fae1ded72af7a333800dfe9"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Language.Runtime",
+          "identity": "Mamag.Language.Runtime, Version=0.1.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "0ae9a483-7124-462d-81c3-a2c5ed6fad89",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Language.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "473348926e3f90a2ac59956af0272583afd6f248711d082230df90b5f9ed8c8f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime",
+          "identity": "Mamag.Runtime, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "f01715ca-47d6-48be-badb-79742dffd106",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.dll",
+          "framework": "net10.0",
+          "sha256": "5fd802e6d1fc7f00ad77f828135978afb2e967d06c486a6c73aae7ca2e808a5f"
+        },
+        {
+          "kind": "managed",
+          "name": "Mamag.Runtime.Sqlite",
+          "identity": "Mamag.Runtime.Sqlite, Version=0.2.0.0, Culture=neutral, PublicKeyToken=null",
+          "mvid": "3241d778-ce79-4e4f-a7a1-ac21a99e3c25",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Mamag.Runtime.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "49aba557c3576148c6e4de5eb2dacb6fba841c465ce9d9af83f30c1d0499d887"
+        },
+        {
+          "kind": "managed",
+          "name": "Microsoft.Data.Sqlite",
+          "identity": "Microsoft.Data.Sqlite, Version=10.0.10.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+          "mvid": "50a5dc7c-6af1-41ea-ba23-64ba268c12f1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/Microsoft.Data.Sqlite.dll",
+          "framework": "net10.0",
+          "sha256": "1078d41c6c0f2cee48a8b706e3a54ce145705993f19f703d2b3bdf2abcc59088"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.core",
+          "identity": "SQLitePCLRaw.core, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=1488e028ca7ab535",
+          "mvid": "d2f2e2d4-7951-4b03-ae98-4e4b12e4bace",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.core.dll",
+          "framework": "net10.0",
+          "sha256": "50c999a1ab2afeacc93bce5ac2948d3bb630d99d23efc3cfcbd8bc11d3426eb7"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.batteries_v2",
+          "identity": "SQLitePCLRaw.batteries_v2, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=8226ea5df37bcae9",
+          "mvid": "6d13c0df-47a3-4a6d-8c7d-b213dbcae2ba",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.batteries_v2.dll",
+          "framework": "net10.0",
+          "sha256": "bc69777001eb4db81c580f62835396f67e74aaa381eef446193a904499d5310b"
+        },
+        {
+          "kind": "managed",
+          "name": "SQLitePCLRaw.provider.e_sqlite3",
+          "identity": "SQLitePCLRaw.provider.e_sqlite3, Version=2.1.13.3146, Culture=neutral, PublicKeyToken=9c301db686d0bd12",
+          "mvid": "c5f5a500-61f3-4caa-b22d-b88725f6bab1",
+          "path": "/home/runner/work/mamag/mamag/tests/Mamag.Language.GroupProcessProbe/bin/Release/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll",
+          "framework": "net10.0",
+          "sha256": "02ad639f45a26de1919ffbb6696bdb399ad01afc149970a163c3867162f310b3"
+        }
+      ]
+    }
+  ]
+}

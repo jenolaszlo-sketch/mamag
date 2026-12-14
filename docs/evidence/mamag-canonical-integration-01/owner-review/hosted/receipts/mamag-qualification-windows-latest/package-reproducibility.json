@@ -1,0 +1,508 @@
+{
+  "Mamag.Language.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "06f840618b9d7e013c071b7042fb43ecf4f1440e836b619c475395365d907bb0",
+      "payload": {
+        "Mamag.Language.nuspec": "b883c3958ab3e5d94822ccda59ad5ef8b22d061e6e3577ca03ca472cdc1e6d9a",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.dll": "9db9f3830537c39d822bfe1228516a3f4d4e7dc5a4ff8e81def0142405ca908b",
+        "lib/net10.0/Mamag.Language.xml": "30377cb77fd535815d8e97c15ab01c77615c4e0e77d5f3903b0334a30375a2db",
+        "lib/net8.0/Mamag.Language.dll": "d285b3f2c4c7cd3211269ddddd26b0c63e15bab68e9b6a7274c580fa8afcc493",
+        "lib/net8.0/Mamag.Language.xml": "8cb3aebf17eb560d73b8146d5309a4963c0c383c0f2b4d3c659449a9da11d7be"
+      }
+    },
+    "second": {
+      "archive_sha256": "623e722655dbad7757d0b9d39cdcb66734ad3bd9abcf23b2807414900701cdff",
+      "payload": {
+        "Mamag.Language.nuspec": "b883c3958ab3e5d94822ccda59ad5ef8b22d061e6e3577ca03ca472cdc1e6d9a",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.dll": "9db9f3830537c39d822bfe1228516a3f4d4e7dc5a4ff8e81def0142405ca908b",
+        "lib/net10.0/Mamag.Language.xml": "30377cb77fd535815d8e97c15ab01c77615c4e0e77d5f3903b0334a30375a2db",
+        "lib/net8.0/Mamag.Language.dll": "d285b3f2c4c7cd3211269ddddd26b0c63e15bab68e9b6a7274c580fa8afcc493",
+        "lib/net8.0/Mamag.Language.xml": "8cb3aebf17eb560d73b8146d5309a4963c0c383c0f2b4d3c659449a9da11d7be"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "d2eb21b0706ea8c139d3b083962ffc935f7436ca5e93859ff42c581e66d708cc",
+      "payload": {
+        "Mamag.Language.nuspec": "195030e6133483d86f49815812ced9a8864957f8fe8c05f46dd818e9a9e9e930",
+        "lib/net10.0/Mamag.Language.pdb": "2835f5a6a96138da7df1856e23ad0284559c86876eb71ff543b9d4255ce3fe4a",
+        "lib/net8.0/Mamag.Language.pdb": "14ecdd912b6c8e926ff1726f6c09f2e12a49a6c61546369e9174c480d7180bee"
+      }
+    },
+    "second": {
+      "archive_sha256": "71d25afb718f0bc62589ef0113c7b919d5ec8c46207ee66a115d16cfdef0b441",
+      "payload": {
+        "Mamag.Language.nuspec": "195030e6133483d86f49815812ced9a8864957f8fe8c05f46dd818e9a9e9e930",
+        "lib/net10.0/Mamag.Language.pdb": "2835f5a6a96138da7df1856e23ad0284559c86876eb71ff543b9d4255ce3fe4a",
+        "lib/net8.0/Mamag.Language.pdb": "14ecdd912b6c8e926ff1726f6c09f2e12a49a6c61546369e9174c480d7180bee"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "d6627e372ae150e0ff42b1ac996ed3d3ced544e50c32bd986955263ad5fad0cb",
+      "payload": {
+        "Mamag.Language.Compiler.nuspec": "9157c2fbb5799155066040c55637a14d65fe2e50f27f49be7c052b9483f182a3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Compiler.dll": "0cec322fabf10fbb28fbb46a3568dc48bb4afa654091ac73442c8d0b174156de",
+        "lib/net10.0/Mamag.Language.Compiler.xml": "ba6946dba73543f020e2065e381e02faf6c6a1280651ab24b825131d35cdda4a",
+        "lib/net8.0/Mamag.Language.Compiler.dll": "a6f6f52d502bfbabe188ff55c3f05ba93119bafccd1212391b0decc2003ae55e",
+        "lib/net8.0/Mamag.Language.Compiler.xml": "ba6946dba73543f020e2065e381e02faf6c6a1280651ab24b825131d35cdda4a"
+      }
+    },
+    "second": {
+      "archive_sha256": "0814bea935b9f34e50f7b604320f476c35ea551fbfe14cc99104cbeee987c01f",
+      "payload": {
+        "Mamag.Language.Compiler.nuspec": "9157c2fbb5799155066040c55637a14d65fe2e50f27f49be7c052b9483f182a3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Compiler.dll": "0cec322fabf10fbb28fbb46a3568dc48bb4afa654091ac73442c8d0b174156de",
+        "lib/net10.0/Mamag.Language.Compiler.xml": "ba6946dba73543f020e2065e381e02faf6c6a1280651ab24b825131d35cdda4a",
+        "lib/net8.0/Mamag.Language.Compiler.dll": "a6f6f52d502bfbabe188ff55c3f05ba93119bafccd1212391b0decc2003ae55e",
+        "lib/net8.0/Mamag.Language.Compiler.xml": "ba6946dba73543f020e2065e381e02faf6c6a1280651ab24b825131d35cdda4a"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "877b113531c76a351ed813dd4d8947d0335f910bb16aeea5dd6dcdccfb65737e",
+      "payload": {
+        "Mamag.Language.Compiler.nuspec": "21c7cac568f9ad0fc45e3ec149eb93936901311eb09b122e0f92965b2232facd",
+        "lib/net10.0/Mamag.Language.Compiler.pdb": "a4a248d45540edb9fee617784040bf8be091c8abc62c09b5448c0abcca5b6444",
+        "lib/net8.0/Mamag.Language.Compiler.pdb": "55031f472ddb0de1e5f3f78ef47b1985c167a6aafd51cfed916594e3ded69dac"
+      }
+    },
+    "second": {
+      "archive_sha256": "a4a6792fc2c3fd13679cf2d4e6209f5727f40279bf65384e8d834bed50b4109c",
+      "payload": {
+        "Mamag.Language.Compiler.nuspec": "21c7cac568f9ad0fc45e3ec149eb93936901311eb09b122e0f92965b2232facd",
+        "lib/net10.0/Mamag.Language.Compiler.pdb": "a4a248d45540edb9fee617784040bf8be091c8abc62c09b5448c0abcca5b6444",
+        "lib/net8.0/Mamag.Language.Compiler.pdb": "55031f472ddb0de1e5f3f78ef47b1985c167a6aafd51cfed916594e3ded69dac"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "68880cf94d77242d1694c4e0ccbf7f3dfff13fb888857b6f5075b48148b583af",
+      "payload": {
+        "Mamag.Language.Inference.Baize.nuspec": "111c00718c8f073813ced8423c3105cacf0dd35f70aad6eaf407c65b2baa4c2d",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Inference.Baize.dll": "67f0e744b2451d831a0e985e4c8c1428dc2c646d9d2e46233af20e1fa6aa9d28",
+        "lib/net10.0/Mamag.Language.Inference.Baize.xml": "4cbed8404da407a89d8f07c139a2f9db7f03507d6cdb4db87ec09079104b3011",
+        "lib/net8.0/Mamag.Language.Inference.Baize.dll": "b50e415404bcb5ac66847824d1601a69508c9c297d0d7a57dcee0cf5935c9caf",
+        "lib/net8.0/Mamag.Language.Inference.Baize.xml": "4cbed8404da407a89d8f07c139a2f9db7f03507d6cdb4db87ec09079104b3011"
+      }
+    },
+    "second": {
+      "archive_sha256": "46f40c0a13ba67d7ff3ec8f75fc3e6483c7a0d8c7fc0ec795ccc26cf80cde4ba",
+      "payload": {
+        "Mamag.Language.Inference.Baize.nuspec": "111c00718c8f073813ced8423c3105cacf0dd35f70aad6eaf407c65b2baa4c2d",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Inference.Baize.dll": "67f0e744b2451d831a0e985e4c8c1428dc2c646d9d2e46233af20e1fa6aa9d28",
+        "lib/net10.0/Mamag.Language.Inference.Baize.xml": "4cbed8404da407a89d8f07c139a2f9db7f03507d6cdb4db87ec09079104b3011",
+        "lib/net8.0/Mamag.Language.Inference.Baize.dll": "b50e415404bcb5ac66847824d1601a69508c9c297d0d7a57dcee0cf5935c9caf",
+        "lib/net8.0/Mamag.Language.Inference.Baize.xml": "4cbed8404da407a89d8f07c139a2f9db7f03507d6cdb4db87ec09079104b3011"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "fce3cfdc62bf72c61b0eaaf25608996173154de22ff92821692f0255031a016a",
+      "payload": {
+        "Mamag.Language.Inference.Baize.nuspec": "7c9c4943a0a401421371394cc02a9a0661def140c030b8fc939e9225619fbcc9",
+        "lib/net10.0/Mamag.Language.Inference.Baize.pdb": "f1e2d654929dd51df4db01dbd55cef930afab703be89155218709424d6b06bcd",
+        "lib/net8.0/Mamag.Language.Inference.Baize.pdb": "325b657f6ff15b00b97b7a507cc0afd3887d179150ce1c720012ce1ca338072c"
+      }
+    },
+    "second": {
+      "archive_sha256": "4c2431503e63a443d06e7a14e84a50836ad0ba29eb9910be7aed2672c56e79ad",
+      "payload": {
+        "Mamag.Language.Inference.Baize.nuspec": "7c9c4943a0a401421371394cc02a9a0661def140c030b8fc939e9225619fbcc9",
+        "lib/net10.0/Mamag.Language.Inference.Baize.pdb": "f1e2d654929dd51df4db01dbd55cef930afab703be89155218709424d6b06bcd",
+        "lib/net8.0/Mamag.Language.Inference.Baize.pdb": "325b657f6ff15b00b97b7a507cc0afd3887d179150ce1c720012ce1ca338072c"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "44e2821a63d1fae5f5f50f0e0f955b2af56db20ec0569cfa5d630b395ff75a05",
+      "payload": {
+        "Mamag.Language.Runtime.nuspec": "dee4052eaa1732867409366e8544a065ae235498f7ee6a8d5346a9928c92a3d3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Runtime.dll": "3d9dc5a1ebc6c596a39d95f57a3fad5f682716aaa688fd0c3d6ae1b8ac849961",
+        "lib/net10.0/Mamag.Language.Runtime.xml": "0f078daf4810b6f6a8731cec62b21508b90a29af5aa03cc22203da0670fda8f1",
+        "lib/net8.0/Mamag.Language.Runtime.dll": "2e59e12e4c135ff9e2d567b17bcab4ab78c1d8334314ab27e1d5c3f9939b0acf",
+        "lib/net8.0/Mamag.Language.Runtime.xml": "0f078daf4810b6f6a8731cec62b21508b90a29af5aa03cc22203da0670fda8f1"
+      }
+    },
+    "second": {
+      "archive_sha256": "a0a336d35dad75adc81dd7e69bf54e55c9d8da5dd0fcb57d14b32b5a397448c7",
+      "payload": {
+        "Mamag.Language.Runtime.nuspec": "dee4052eaa1732867409366e8544a065ae235498f7ee6a8d5346a9928c92a3d3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Language.Runtime.dll": "3d9dc5a1ebc6c596a39d95f57a3fad5f682716aaa688fd0c3d6ae1b8ac849961",
+        "lib/net10.0/Mamag.Language.Runtime.xml": "0f078daf4810b6f6a8731cec62b21508b90a29af5aa03cc22203da0670fda8f1",
+        "lib/net8.0/Mamag.Language.Runtime.dll": "2e59e12e4c135ff9e2d567b17bcab4ab78c1d8334314ab27e1d5c3f9939b0acf",
+        "lib/net8.0/Mamag.Language.Runtime.xml": "0f078daf4810b6f6a8731cec62b21508b90a29af5aa03cc22203da0670fda8f1"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "d1cdc845bbb3485a358ee71a984f1c024d6a22c79910d849199984130a69ac12",
+      "payload": {
+        "Mamag.Language.Runtime.nuspec": "1438f78389ab0ba73e0c1fa08fef9594cedb203731fd414b918858a7f208d171",
+        "lib/net10.0/Mamag.Language.Runtime.pdb": "67048ffcd664b42b719e998c55467f5c044edb0704c148f4b5fbaeb8e8a2c890",
+        "lib/net8.0/Mamag.Language.Runtime.pdb": "a495b725d39a9020d7650f7eb1bb3db7cd1340eb322d38848191f9a00ea8de18"
+      }
+    },
+    "second": {
+      "archive_sha256": "d91da746254168f76c7ea2c531583ac2f7daf2bd20f49951af80211135fa5452",
+      "payload": {
+        "Mamag.Language.Runtime.nuspec": "1438f78389ab0ba73e0c1fa08fef9594cedb203731fd414b918858a7f208d171",
+        "lib/net10.0/Mamag.Language.Runtime.pdb": "67048ffcd664b42b719e998c55467f5c044edb0704c148f4b5fbaeb8e8a2c890",
+        "lib/net8.0/Mamag.Language.Runtime.pdb": "a495b725d39a9020d7650f7eb1bb3db7cd1340eb322d38848191f9a00ea8de18"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "ab0379a0838cf6a2c385faea43ac63c887a4d527a4b7c79fa95bfc38662b46c2",
+      "payload": {
+        "Mamag.Runtime.nuspec": "386f0e86f0e9c3c60c98b9a72618c5db0d090d879432fd3a059c07fc6d189b92",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.dll": "92058fbe28245e5e7879b092496124f1e4ef4b7d14629a8e17b78f887a6c11dd",
+        "lib/net10.0/Mamag.Runtime.xml": "5368cb55333b826d799a27353b46219cb5c22ea9cee39c7eb26e49cce27f74c6",
+        "lib/net8.0/Mamag.Runtime.dll": "264bc72a332af1f64779a63af02913dcc9b07d4406cce7403f3d1d5c818c70af",
+        "lib/net8.0/Mamag.Runtime.xml": "5368cb55333b826d799a27353b46219cb5c22ea9cee39c7eb26e49cce27f74c6"
+      }
+    },
+    "second": {
+      "archive_sha256": "a84bac7995fcfacc95beb10a1188f135d19e0b9c9ac0274ac4a47c7fe975a50d",
+      "payload": {
+        "Mamag.Runtime.nuspec": "386f0e86f0e9c3c60c98b9a72618c5db0d090d879432fd3a059c07fc6d189b92",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.dll": "92058fbe28245e5e7879b092496124f1e4ef4b7d14629a8e17b78f887a6c11dd",
+        "lib/net10.0/Mamag.Runtime.xml": "5368cb55333b826d799a27353b46219cb5c22ea9cee39c7eb26e49cce27f74c6",
+        "lib/net8.0/Mamag.Runtime.dll": "264bc72a332af1f64779a63af02913dcc9b07d4406cce7403f3d1d5c818c70af",
+        "lib/net8.0/Mamag.Runtime.xml": "5368cb55333b826d799a27353b46219cb5c22ea9cee39c7eb26e49cce27f74c6"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "8b96593b3440b752373da1d314bbf2dd0a001c72093348da9c19e8eda528dae3",
+      "payload": {
+        "Mamag.Runtime.nuspec": "b2b0edb2d7212f3bdf002f17ce341ab90c324bc4976daa658e965eb02f727837",
+        "lib/net10.0/Mamag.Runtime.pdb": "fbab9772020e054c2413591fe4178cacef018990921f04a24ac2c171889029fd",
+        "lib/net8.0/Mamag.Runtime.pdb": "587d67a243c681ba052314070c3e22736a43ae66481754a187af8b676b0f67ba"
+      }
+    },
+    "second": {
+      "archive_sha256": "fba05dae497e23ae64037ddc35c5f468f208e88e6fa2c6a6580c43bc9206cdf9",
+      "payload": {
+        "Mamag.Runtime.nuspec": "b2b0edb2d7212f3bdf002f17ce341ab90c324bc4976daa658e965eb02f727837",
+        "lib/net10.0/Mamag.Runtime.pdb": "fbab9772020e054c2413591fe4178cacef018990921f04a24ac2c171889029fd",
+        "lib/net8.0/Mamag.Runtime.pdb": "587d67a243c681ba052314070c3e22736a43ae66481754a187af8b676b0f67ba"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "b9a4d79473e934b03a5fd542947e7bd07b10658f7791896abed7401a5ae42926",
+      "payload": {
+        "Mamag.Runtime.Agents.nuspec": "9cde238faf6e069c4450107c26d59569004a2a150708a28157cf29717c8e4495",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Agents.dll": "a6b133e0117fc24a44a47991fe06bd54019e2646d751cfd70e58c1442be42883",
+        "lib/net10.0/Mamag.Runtime.Agents.xml": "a80f6635f8c8391a220cf890dee333d5ac310cdd810677054427598333e6699b",
+        "lib/net8.0/Mamag.Runtime.Agents.dll": "128e41293addea6f3a8a2a86cde11fb2ce6d4fe3e3dec9742ee3c1dad39a9308",
+        "lib/net8.0/Mamag.Runtime.Agents.xml": "a80f6635f8c8391a220cf890dee333d5ac310cdd810677054427598333e6699b"
+      }
+    },
+    "second": {
+      "archive_sha256": "2a4eb0e9bc416cc165e1113699905e7372200f5050858aff2d21243d6f31b58d",
+      "payload": {
+        "Mamag.Runtime.Agents.nuspec": "9cde238faf6e069c4450107c26d59569004a2a150708a28157cf29717c8e4495",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Agents.dll": "a6b133e0117fc24a44a47991fe06bd54019e2646d751cfd70e58c1442be42883",
+        "lib/net10.0/Mamag.Runtime.Agents.xml": "a80f6635f8c8391a220cf890dee333d5ac310cdd810677054427598333e6699b",
+        "lib/net8.0/Mamag.Runtime.Agents.dll": "128e41293addea6f3a8a2a86cde11fb2ce6d4fe3e3dec9742ee3c1dad39a9308",
+        "lib/net8.0/Mamag.Runtime.Agents.xml": "a80f6635f8c8391a220cf890dee333d5ac310cdd810677054427598333e6699b"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "1a7f3fb962cfbdb35d99d14f50fc85cf1de96d8e2158e5c54ee0807f87befac7",
+      "payload": {
+        "Mamag.Runtime.Agents.nuspec": "14e7914012a30357255bb4896e6be618a3646b1e5dcb732abcf043c815642d44",
+        "lib/net10.0/Mamag.Runtime.Agents.pdb": "6ad6d23db19a5aa5cdcc2ed943e4cf0b310318903ed3b85c77d4623ada6b1ed9",
+        "lib/net8.0/Mamag.Runtime.Agents.pdb": "0581b0ad37df1a0e1c221a770cd20ad76acea36f0740deae57871b776c878ed4"
+      }
+    },
+    "second": {
+      "archive_sha256": "9e4568147985a1420f95875d547621eb66d51147306f2635f420c251a5c18362",
+      "payload": {
+        "Mamag.Runtime.Agents.nuspec": "14e7914012a30357255bb4896e6be618a3646b1e5dcb732abcf043c815642d44",
+        "lib/net10.0/Mamag.Runtime.Agents.pdb": "6ad6d23db19a5aa5cdcc2ed943e4cf0b310318903ed3b85c77d4623ada6b1ed9",
+        "lib/net8.0/Mamag.Runtime.Agents.pdb": "0581b0ad37df1a0e1c221a770cd20ad76acea36f0740deae57871b776c878ed4"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "5667903bd1cb3087a8dc774bcd9094b66e8143ac01478de439619557ff555584",
+      "payload": {
+        "Mamag.Runtime.Hosting.nuspec": "30964c94f30e346c12201511fa5e948ab6fc2e4c93c0e7cb85b670859f68affd",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Hosting.dll": "ecf10713d3248ef298ecf22d363bc5a3d4fdcf3bcab172038a78d399d6f8e45e",
+        "lib/net10.0/Mamag.Runtime.Hosting.xml": "b95d8a54b1b270a714d53346e64dea4c2f08ea24e85af6e201227c4510e70b1d",
+        "lib/net8.0/Mamag.Runtime.Hosting.dll": "5d28b0e9d3a672ccc4514256bb21896f7ce1b9abef6fd7266215c2fe8b283513",
+        "lib/net8.0/Mamag.Runtime.Hosting.xml": "b95d8a54b1b270a714d53346e64dea4c2f08ea24e85af6e201227c4510e70b1d"
+      }
+    },
+    "second": {
+      "archive_sha256": "3614f288ea1584de98d95fa18fbfa1df4edc0db09b55608f4d91e4443ab77536",
+      "payload": {
+        "Mamag.Runtime.Hosting.nuspec": "30964c94f30e346c12201511fa5e948ab6fc2e4c93c0e7cb85b670859f68affd",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Hosting.dll": "ecf10713d3248ef298ecf22d363bc5a3d4fdcf3bcab172038a78d399d6f8e45e",
+        "lib/net10.0/Mamag.Runtime.Hosting.xml": "b95d8a54b1b270a714d53346e64dea4c2f08ea24e85af6e201227c4510e70b1d",
+        "lib/net8.0/Mamag.Runtime.Hosting.dll": "5d28b0e9d3a672ccc4514256bb21896f7ce1b9abef6fd7266215c2fe8b283513",
+        "lib/net8.0/Mamag.Runtime.Hosting.xml": "b95d8a54b1b270a714d53346e64dea4c2f08ea24e85af6e201227c4510e70b1d"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "105d64816f205bc0fd9c12c296e4d3c7182db6e52d728e55351eefd7bda4c668",
+      "payload": {
+        "Mamag.Runtime.Hosting.nuspec": "c8a4aa5728b13383b746ee2851ac1e3984878c2423a6b63614b1066306327742",
+        "lib/net10.0/Mamag.Runtime.Hosting.pdb": "11a0cc822f34f2a6cbd5434ce3a15a3aa740121ee6dcd1d221a537905a31b994",
+        "lib/net8.0/Mamag.Runtime.Hosting.pdb": "8f031c3c4424d2602da8b065686a72569fd25f52eda7e8e77c244a927efca41a"
+      }
+    },
+    "second": {
+      "archive_sha256": "6e9f4740f971706c894368954bbcfc85af32955cad4176e4b4e054363cedd133",
+      "payload": {
+        "Mamag.Runtime.Hosting.nuspec": "c8a4aa5728b13383b746ee2851ac1e3984878c2423a6b63614b1066306327742",
+        "lib/net10.0/Mamag.Runtime.Hosting.pdb": "11a0cc822f34f2a6cbd5434ce3a15a3aa740121ee6dcd1d221a537905a31b994",
+        "lib/net8.0/Mamag.Runtime.Hosting.pdb": "8f031c3c4424d2602da8b065686a72569fd25f52eda7e8e77c244a927efca41a"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "bad83199b1b717ad98888180d5453b059bca7596074dbd7cf72638505de2a46d",
+      "payload": {
+        "Mamag.Runtime.Hosting.AspNetCore.nuspec": "17aa1cc26b930f6c020253ba65cdf2f07796abaee587b9671b4d2e191685ff71",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll": "bacf3fa326b3f311aa1a27067b827438c0f78a8af07a7384d9584c0c1694ad9b",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.xml": "f73559960f182111909c26363aa2f975c90765010a8766d4c1733f9e3c7fbe0b",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll": "6711f51c7183b7e07a75affb7b2d5bb1bfe0c789a22c4cccdfa9e8aabaeafaa8",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.xml": "f73559960f182111909c26363aa2f975c90765010a8766d4c1733f9e3c7fbe0b"
+      }
+    },
+    "second": {
+      "archive_sha256": "6daa7f0530e7ab72edae885fc2382df344c87f0fe8d4845ec4986ce0e0daea83",
+      "payload": {
+        "Mamag.Runtime.Hosting.AspNetCore.nuspec": "17aa1cc26b930f6c020253ba65cdf2f07796abaee587b9671b4d2e191685ff71",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll": "bacf3fa326b3f311aa1a27067b827438c0f78a8af07a7384d9584c0c1694ad9b",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.xml": "f73559960f182111909c26363aa2f975c90765010a8766d4c1733f9e3c7fbe0b",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll": "6711f51c7183b7e07a75affb7b2d5bb1bfe0c789a22c4cccdfa9e8aabaeafaa8",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.xml": "f73559960f182111909c26363aa2f975c90765010a8766d4c1733f9e3c7fbe0b"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "eab4c007e61c9b4bdd4749bdfdbab833c78165320e86be272cf302f8d943adc4",
+      "payload": {
+        "Mamag.Runtime.Hosting.AspNetCore.nuspec": "2fa0245d1e57c91c64900a21f71692937f9fde5fc018eadb554f12f7b51c8047",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb": "471b49275968e725dffa80cb52d7da1d11370e7dd944fc36bed1bc168d5412ad",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb": "a96ec9baa94e02d198d1418c858f536811e3b9b0bbcd0d852382af86b2f9dfbf"
+      }
+    },
+    "second": {
+      "archive_sha256": "30b7cb3f9bd1f0ea1987629fe24fc00cefd33c52756dc6d49988ae75be0009a3",
+      "payload": {
+        "Mamag.Runtime.Hosting.AspNetCore.nuspec": "2fa0245d1e57c91c64900a21f71692937f9fde5fc018eadb554f12f7b51c8047",
+        "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb": "471b49275968e725dffa80cb52d7da1d11370e7dd944fc36bed1bc168d5412ad",
+        "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb": "a96ec9baa94e02d198d1418c858f536811e3b9b0bbcd0d852382af86b2f9dfbf"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "cc610287cf1fc0f472823084d112814dde8ea0abeba9d55bc089c702e1c2c7af",
+      "payload": {
+        "Mamag.Runtime.OpenTelemetry.nuspec": "bf2acf869513acaea2d2a1a80cb076a4f3a18909b5574f326351e7da9bb06fa3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll": "c0d3e882501ee5744c3f6b907a56eb3ade2e99ee9853256701be900c95c3402f",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.xml": "7056247054ade723d1dcf396ca950d18531174ee0e8c763b97f21a23b5a85f11",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll": "cdb24db4d4cd42fe2650e27886d13f6c68fb7f24d7efb2e0b9bc58a1dfa4010a",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.xml": "7056247054ade723d1dcf396ca950d18531174ee0e8c763b97f21a23b5a85f11"
+      }
+    },
+    "second": {
+      "archive_sha256": "4bfdd59f2c272c9a5fd0d4350d493fead589dadf6a06f58e0f2d50d21e639569",
+      "payload": {
+        "Mamag.Runtime.OpenTelemetry.nuspec": "bf2acf869513acaea2d2a1a80cb076a4f3a18909b5574f326351e7da9bb06fa3",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll": "c0d3e882501ee5744c3f6b907a56eb3ade2e99ee9853256701be900c95c3402f",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.xml": "7056247054ade723d1dcf396ca950d18531174ee0e8c763b97f21a23b5a85f11",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll": "cdb24db4d4cd42fe2650e27886d13f6c68fb7f24d7efb2e0b9bc58a1dfa4010a",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.xml": "7056247054ade723d1dcf396ca950d18531174ee0e8c763b97f21a23b5a85f11"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "8fca3e4a06398daf60364c7c999f5ba7bda904307f6e9a0a1570cd99a9ca290a",
+      "payload": {
+        "Mamag.Runtime.OpenTelemetry.nuspec": "b3548e21c98493e343f83ecb6a30d13c787a1ce757f7388a31adebf5f43f5eb4",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb": "85f2cf94f17a22e4bf154098ef895648988dec152528aa468e2b738717712517",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb": "3496dadc81a0dd67a36d62dfa1199f2cb96b38d4655a119f48b110f47e2f2988"
+      }
+    },
+    "second": {
+      "archive_sha256": "88ec9f1a49e8be1b2cad76309ca2e678c987e2363b904d0e14c7746b958b94c6",
+      "payload": {
+        "Mamag.Runtime.OpenTelemetry.nuspec": "b3548e21c98493e343f83ecb6a30d13c787a1ce757f7388a31adebf5f43f5eb4",
+        "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb": "85f2cf94f17a22e4bf154098ef895648988dec152528aa468e2b738717712517",
+        "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb": "3496dadc81a0dd67a36d62dfa1199f2cb96b38d4655a119f48b110f47e2f2988"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "5bc2f56e8adcb06529e9b54cf508dc4984365446b50f5265f5d99cfead4f545a",
+      "payload": {
+        "Mamag.Runtime.Sqlite.nuspec": "007583bcd72ec9548000c954fab6ce1e122d9ac048cd423adddca4532d2d355a",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Sqlite.dll": "a63ab15591e0a5aa95692153b3ce6d4d650ade948098b540bffd83f90e57c356",
+        "lib/net10.0/Mamag.Runtime.Sqlite.xml": "b571ffe0eff75ae22a053052cca139bfdeab3ed9c5e5285c72c07a6e5c38d41a",
+        "lib/net8.0/Mamag.Runtime.Sqlite.dll": "82a147c43165f90d5301f5e849d901fc76c14ad165f02e1cfd2c0635c9654fea",
+        "lib/net8.0/Mamag.Runtime.Sqlite.xml": "b571ffe0eff75ae22a053052cca139bfdeab3ed9c5e5285c72c07a6e5c38d41a"
+      }
+    },
+    "second": {
+      "archive_sha256": "4f7b97d7e5677a5e9062e64fa540c6aa6bd6109ae72653b36d57c1787807b95a",
+      "payload": {
+        "Mamag.Runtime.Sqlite.nuspec": "007583bcd72ec9548000c954fab6ce1e122d9ac048cd423adddca4532d2d355a",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Sqlite.dll": "a63ab15591e0a5aa95692153b3ce6d4d650ade948098b540bffd83f90e57c356",
+        "lib/net10.0/Mamag.Runtime.Sqlite.xml": "b571ffe0eff75ae22a053052cca139bfdeab3ed9c5e5285c72c07a6e5c38d41a",
+        "lib/net8.0/Mamag.Runtime.Sqlite.dll": "82a147c43165f90d5301f5e849d901fc76c14ad165f02e1cfd2c0635c9654fea",
+        "lib/net8.0/Mamag.Runtime.Sqlite.xml": "b571ffe0eff75ae22a053052cca139bfdeab3ed9c5e5285c72c07a6e5c38d41a"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "ebbffbd79b7315e0167a51296fe046e41389c272f1c56cdae8c7753eac8eb244",
+      "payload": {
+        "Mamag.Runtime.Sqlite.nuspec": "7d05c9e7d6d3e24e52c6fa8d1179c047c24006eeb72607bf28ff6b6f3aae3333",
+        "lib/net10.0/Mamag.Runtime.Sqlite.pdb": "55a749e46a6c49bd5da5254e25e772937b8d24d49ac26387f3121128af5f9a6c",
+        "lib/net8.0/Mamag.Runtime.Sqlite.pdb": "cdf764fa8793b9e071db94403bce70c57779e1e6019481cc5fc7d00cdff0e8d0"
+      }
+    },
+    "second": {
+      "archive_sha256": "b8d3dc229a8b50c95022074b2210b557fcfe3ddd6b046586779af9c98f589bb7",
+      "payload": {
+        "Mamag.Runtime.Sqlite.nuspec": "7d05c9e7d6d3e24e52c6fa8d1179c047c24006eeb72607bf28ff6b6f3aae3333",
+        "lib/net10.0/Mamag.Runtime.Sqlite.pdb": "55a749e46a6c49bd5da5254e25e772937b8d24d49ac26387f3121128af5f9a6c",
+        "lib/net8.0/Mamag.Runtime.Sqlite.pdb": "cdf764fa8793b9e071db94403bce70c57779e1e6019481cc5fc7d00cdff0e8d0"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg": {
+    "first": {
+      "archive_sha256": "f91f7cceb38adc947dd159696173031bbfaca0abe858ecbdfceb2243e7c517bf",
+      "payload": {
+        "Mamag.Runtime.Testing.nuspec": "9b5a8e65f58878efa3e35c0e21c3b90a0f093e1a38359066930a77f6f8aac7a0",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Testing.dll": "57d7e77a9b58166351a95533bf655272c71655351a7c7244a7ba6127e3f44a76",
+        "lib/net10.0/Mamag.Runtime.Testing.xml": "897ae44a5832719a56cdf47543f8e685c06f6b2bdf4a9b8c1677d4fde47f2409",
+        "lib/net8.0/Mamag.Runtime.Testing.dll": "308bf8a168cec88526b5dedfb90f51d0b6e6c6087ca27411ba6aae882c464b0d",
+        "lib/net8.0/Mamag.Runtime.Testing.xml": "897ae44a5832719a56cdf47543f8e685c06f6b2bdf4a9b8c1677d4fde47f2409"
+      }
+    },
+    "second": {
+      "archive_sha256": "ee5e5f9a0effd9805e5031cfccc82ef0e2d3f2c49538a97ff15de5bf11d49ea3",
+      "payload": {
+        "Mamag.Runtime.Testing.nuspec": "9b5a8e65f58878efa3e35c0e21c3b90a0f093e1a38359066930a77f6f8aac7a0",
+        "README.md": "4d445ff4e52194fb1899b722c5ba66b853094202364c495301d0b89d4e848fac",
+        "lib/net10.0/Mamag.Runtime.Testing.dll": "57d7e77a9b58166351a95533bf655272c71655351a7c7244a7ba6127e3f44a76",
+        "lib/net10.0/Mamag.Runtime.Testing.xml": "897ae44a5832719a56cdf47543f8e685c06f6b2bdf4a9b8c1677d4fde47f2409",
+        "lib/net8.0/Mamag.Runtime.Testing.dll": "308bf8a168cec88526b5dedfb90f51d0b6e6c6087ca27411ba6aae882c464b0d",
+        "lib/net8.0/Mamag.Runtime.Testing.xml": "897ae44a5832719a56cdf47543f8e685c06f6b2bdf4a9b8c1677d4fde47f2409"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg": {
+    "first": {
+      "archive_sha256": "e555012faa88324a8579334df52b6dc7f231d7fb040e007c0b0321298dfdddc7",
+      "payload": {
+        "Mamag.Runtime.Testing.nuspec": "b52719f0f97187cdad369a5d5d5ba0ff5b457c35309aab1a0660041b8bc36eb6",
+        "lib/net10.0/Mamag.Runtime.Testing.pdb": "b0a7d4b731b1f64e86b21a45eec3fe28fb0aff98e333709183af8720c9bf09dd",
+        "lib/net8.0/Mamag.Runtime.Testing.pdb": "bffc9347da2f7eed770ca1d0f47084e362eee666629fbf28a32dfc39914a433a"
+      }
+    },
+    "second": {
+      "archive_sha256": "7e1df9aef5da3260f939ba1d1d5630c4d66f320e0733648254785773b7f5b886",
+      "payload": {
+        "Mamag.Runtime.Testing.nuspec": "b52719f0f97187cdad369a5d5d5ba0ff5b457c35309aab1a0660041b8bc36eb6",
+        "lib/net10.0/Mamag.Runtime.Testing.pdb": "b0a7d4b731b1f64e86b21a45eec3fe28fb0aff98e333709183af8720c9bf09dd",
+        "lib/net8.0/Mamag.Runtime.Testing.pdb": "bffc9347da2f7eed770ca1d0f47084e362eee666629fbf28a32dfc39914a433a"
+      }
+    },
+    "payload_equal": true,
+    "archive_equal": false
+  }
+}

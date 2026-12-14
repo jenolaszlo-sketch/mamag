@@ -1,0 +1,22 @@
+[
+  {
+    "subject": "predecessor",
+    "framework": "net8.0",
+    "diagnostics": []
+  },
+  {
+    "subject": "candidate",
+    "framework": "net8.0",
+    "diagnostics": []
+  },
+  {
+    "subject": "predecessor",
+    "framework": "net10.0",
+    "diagnostics": []
+  },
+  {
+    "subject": "candidate",
+    "framework": "net10.0",
+    "diagnostics": []
+  }
+]

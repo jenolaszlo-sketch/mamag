@@ -1,0 +1,39 @@
+{
+  "source": "716ddd39e71df4becacf9ae7ccb0198a917fdac0",
+  "packages": [
+    {
+      "id": "Pilandok.Execution",
+      "sha256": "36959eddba35e6a2b1227de33b9f9a1afb09d64083dc8c703714e35e42054aad"
+    },
+    {
+      "id": "Pilandok.Execution.Abstractions",
+      "sha256": "d3942384dc62c5933d20397c6729903cae087e74cc17e4d2381b36c4e6ea1c6b"
+    },
+    {
+      "id": "Pilandok.Execution.Authorization",
+      "sha256": "2e9e2899424d83246ab06938270cd8d35472786da35d3059947bec9e1034e2e2"
+    },
+    {
+      "id": "Pilandok.Execution.Codex",
+      "sha256": "b98060662b1217f8549f72d86911abf2550a00494d249129dc5f94573cab8143"
+    },
+    {
+      "id": "Pilandok.Planning",
+      "sha256": "b9c12cee5d0563ab04f0eabb8ccb3707b2ffe33e5932ebf051e29dcb7bee8949"
+    },
+    {
+      "id": "Pilandok.Planning.AI",
+      "sha256": "c7b678728668c22757814e996524669f5d77b5f7e1d151da517d068aab11d9b3"
+    },
+    {
+      "id": "Pilandok.Planning.Durable",
+      "sha256": "a84596bf9c465f8465d301e21d1dd899f3d10c5d58b296c14bd1e66abd11aea6"
+    }
+  ],
+  "historicalClosure": {
+    "Penghou.Fuwen": "0.1.0-preview.11",
+    "Penghou.Fuwen.Compiler": "0.1.0-preview.11",
+    "Penghou.Fuwen.Zhinu": "0.1.0-preview.11",
+    "Penghou.Zhinu": "0.1.0-preview.14"
+  }
+}

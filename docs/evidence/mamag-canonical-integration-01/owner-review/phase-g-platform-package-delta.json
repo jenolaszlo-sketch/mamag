@@ -1,0 +1,244 @@
+{
+  "Mamag.Language.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.nuspec",
+      "lib/net10.0/Mamag.Language.dll",
+      "lib/net10.0/Mamag.Language.xml",
+      "lib/net8.0/Mamag.Language.dll",
+      "lib/net8.0/Mamag.Language.xml"
+    ]
+  },
+  "Mamag.Language.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.nuspec",
+      "lib/net10.0/Mamag.Language.pdb",
+      "lib/net8.0/Mamag.Language.pdb"
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Compiler.nuspec",
+      "lib/net10.0/Mamag.Language.Compiler.dll",
+      "lib/net10.0/Mamag.Language.Compiler.xml",
+      "lib/net8.0/Mamag.Language.Compiler.dll",
+      "lib/net8.0/Mamag.Language.Compiler.xml"
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Compiler.nuspec",
+      "lib/net10.0/Mamag.Language.Compiler.pdb",
+      "lib/net8.0/Mamag.Language.Compiler.pdb"
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Inference.Baize.nuspec",
+      "lib/net10.0/Mamag.Language.Inference.Baize.dll",
+      "lib/net10.0/Mamag.Language.Inference.Baize.xml",
+      "lib/net8.0/Mamag.Language.Inference.Baize.dll",
+      "lib/net8.0/Mamag.Language.Inference.Baize.xml"
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Inference.Baize.nuspec",
+      "lib/net10.0/Mamag.Language.Inference.Baize.pdb",
+      "lib/net8.0/Mamag.Language.Inference.Baize.pdb"
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Runtime.nuspec",
+      "lib/net10.0/Mamag.Language.Runtime.dll",
+      "lib/net10.0/Mamag.Language.Runtime.xml",
+      "lib/net8.0/Mamag.Language.Runtime.dll",
+      "lib/net8.0/Mamag.Language.Runtime.xml"
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Language.Runtime.nuspec",
+      "lib/net10.0/Mamag.Language.Runtime.pdb",
+      "lib/net8.0/Mamag.Language.Runtime.pdb"
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.nuspec",
+      "lib/net10.0/Mamag.Runtime.dll",
+      "lib/net10.0/Mamag.Runtime.xml",
+      "lib/net8.0/Mamag.Runtime.dll",
+      "lib/net8.0/Mamag.Runtime.xml"
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.nuspec",
+      "lib/net10.0/Mamag.Runtime.pdb",
+      "lib/net8.0/Mamag.Runtime.pdb"
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Agents.nuspec",
+      "lib/net10.0/Mamag.Runtime.Agents.dll",
+      "lib/net10.0/Mamag.Runtime.Agents.xml",
+      "lib/net8.0/Mamag.Runtime.Agents.dll",
+      "lib/net8.0/Mamag.Runtime.Agents.xml"
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Agents.nuspec",
+      "lib/net10.0/Mamag.Runtime.Agents.pdb",
+      "lib/net8.0/Mamag.Runtime.Agents.pdb"
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Hosting.nuspec",
+      "lib/net10.0/Mamag.Runtime.Hosting.dll",
+      "lib/net10.0/Mamag.Runtime.Hosting.xml",
+      "lib/net8.0/Mamag.Runtime.Hosting.dll",
+      "lib/net8.0/Mamag.Runtime.Hosting.xml"
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Hosting.nuspec",
+      "lib/net10.0/Mamag.Runtime.Hosting.pdb",
+      "lib/net8.0/Mamag.Runtime.Hosting.pdb"
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.xml",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.xml"
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb"
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.OpenTelemetry.nuspec",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.xml",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.xml"
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.OpenTelemetry.nuspec",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb"
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Sqlite.nuspec",
+      "lib/net10.0/Mamag.Runtime.Sqlite.dll",
+      "lib/net10.0/Mamag.Runtime.Sqlite.xml",
+      "lib/net8.0/Mamag.Runtime.Sqlite.dll",
+      "lib/net8.0/Mamag.Runtime.Sqlite.xml"
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Sqlite.nuspec",
+      "lib/net10.0/Mamag.Runtime.Sqlite.pdb",
+      "lib/net8.0/Mamag.Runtime.Sqlite.pdb"
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Testing.nuspec",
+      "lib/net10.0/Mamag.Runtime.Testing.dll",
+      "lib/net10.0/Mamag.Runtime.Testing.xml",
+      "lib/net8.0/Mamag.Runtime.Testing.dll",
+      "lib/net8.0/Mamag.Runtime.Testing.xml"
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg": {
+    "same_archive": false,
+    "only_ubuntu": [],
+    "only_windows": [],
+    "changed_payload": [
+      "Mamag.Runtime.Testing.nuspec",
+      "lib/net10.0/Mamag.Runtime.Testing.pdb",
+      "lib/net8.0/Mamag.Runtime.Testing.pdb"
+    ]
+  }
+}
