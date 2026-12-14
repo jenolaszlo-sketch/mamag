@@ -1,5 +1,5 @@
 #nullable enable
-const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ActivitySourceName = "Mamag.Runtime.Sqlite" -> string!
+const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ActivitySourceName = "Penghou.Zhinu.Sqlite" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.BusyCount = "zhinu.sqlite.store.busy" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ConnectionBusyCount = "zhinu.sqlite.connection.busy" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ConnectionFailureCount = "zhinu.sqlite.connection.failures" -> string!
@@ -7,7 +7,7 @@ const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ConnectionOpenActivity = "zhin
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.ConnectionOpenDuration = "zhinu.sqlite.connection.open.duration" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.FailureCount = "zhinu.sqlite.store.failures" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.InitializeActivity = "zhinu.sqlite.initialize" -> string!
-const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.MeterName = "Mamag.Runtime.Sqlite" -> string!
+const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.MeterName = "Penghou.Zhinu.Sqlite" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.StoreOperationActivity = "zhinu.sqlite.store.operation" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.StoreOperationDuration = "zhinu.sqlite.store.operation.duration" -> string!
 const Mamag.Runtime.Sqlite.ZhinuSqliteDiagnostics.StoreOperationName = "zhinu.sqlite.operation" -> string!
