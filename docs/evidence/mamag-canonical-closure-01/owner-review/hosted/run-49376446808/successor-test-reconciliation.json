@@ -1,0 +1,338 @@
+{
+  "ubuntu-latest/source": {
+    "status": "passed",
+    "baseline_files": 19,
+    "successor_files": 19,
+    "baseline_tests": 3833,
+    "successor_tests": 3847,
+    "successor_passed": 3845,
+    "lost_or_changed": [],
+    "new_or_changed": [
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.sqlite.tests.dll",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+        "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Default_backoff_grows_until_the_explicit_delay_cap",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.sqlite.tests.dll",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+        "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Default_backoff_grows_until_the_explicit_delay_cap",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Passed",
+        1
+      ]
+    ],
+    "not_passed": [
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "NotExecuted",
+        1
+      ]
+    ]
+  },
+  "ubuntu-latest/consumer": {
+    "status": "passed",
+    "baseline_files": 4,
+    "successor_files": 4,
+    "baseline_tests": 32,
+    "successor_tests": 32,
+    "successor_passed": 32,
+    "lost_or_changed": [],
+    "new_or_changed": [],
+    "not_passed": []
+  },
+  "windows-latest/source": {
+    "status": "passed",
+    "baseline_files": 19,
+    "successor_files": 19,
+    "baseline_tests": 3833,
+    "successor_tests": 3847,
+    "successor_passed": 3845,
+    "lost_or_changed": [],
+    "new_or_changed": [
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.sqlite.tests.dll",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+        "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Default_backoff_grows_until_the_explicit_delay_cap",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Passed",
+        1
+      ],
+      [
+        "net10.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.sqlite.tests.dll",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+        "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Default_backoff_grows_until_the_explicit_delay_cap",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+        "Passed",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.runtime.tests.dll",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+        "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+        "Passed",
+        1
+      ]
+    ],
+    "not_passed": [
+      [
+        "net10.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "NotExecuted",
+        1
+      ],
+      [
+        "net8.0",
+        "mamag.language.tests.dll",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+        "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+        "NotExecuted",
+        1
+      ]
+    ]
+  },
+  "windows-latest/consumer": {
+    "status": "passed",
+    "baseline_files": 4,
+    "successor_files": 4,
+    "baseline_tests": 32,
+    "successor_tests": 32,
+    "successor_passed": 32,
+    "lost_or_changed": [],
+    "new_or_changed": [],
+    "not_passed": []
+  }
+}

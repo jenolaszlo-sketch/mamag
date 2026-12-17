@@ -1,0 +1,84 @@
+{
+  "run_id": 49382258373,
+  "commit": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "outcome": "success",
+  "jobs": [
+    {
+      "job": "build (windows-latest)",
+      "id": 151983812044,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "1d3d659413800f0a26dd5653d2230e45d6a5ee6f5c775455ca5993b28c265134"
+    },
+    {
+      "job": "pilandok-baseline (windows-latest)",
+      "id": 151983812555,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "735cb4b6014d955830e18008d2cfec79003f724affcdbb861fbb4a9cfbb2e74c"
+    },
+    {
+      "job": "build (ubuntu-latest)",
+      "id": 151983812587,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "3090ab0519732b5d1916d4ffa46ab2b7817385c0fc99cb9f8d08d87e537f68d5"
+    },
+    {
+      "job": "pilandok-baseline (ubuntu-latest)",
+      "id": 151983812864,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "46c1b155dfa29fc6e6b64e6e2167e07b8d0add1a1b4429764af2e3906f6630dc"
+    },
+    {
+      "job": "native-mutation",
+      "id": 151983814742,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "residual-witnesses",
+      "id": 151983815414,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "durable-migration (ubuntu-latest)",
+      "id": 152001595319,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "07aac4854e8cd85d080bec20f643a550dd8bf49da513948a6fb91df3f96e4137"
+    },
+    {
+      "job": "durable-migration (windows-latest)",
+      "id": 152001595443,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "f216837fb7a4cc9e4f9dae219e201fe39a947d9716e6783eb78546e595862dad"
+    },
+    {
+      "job": "consumer-proof (ubuntu-latest)",
+      "id": 152001595459,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "b5fa71dadf4a306292e66b7324d924e6e487066215322e51291ebe335fadbc93"
+    },
+    {
+      "job": "consumer-proof (windows-latest)",
+      "id": 152001595809,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "2544a54cc69a7ebd6536590cad1eed5110b76afa0baffad4c03224637ab2bf8e"
+    },
+    {
+      "job": "release-candidate",
+      "id": 152004343692,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "53efb5181d08b8377e1054ee460aff23f17551735846aa2add24d1020a2555fd"
+    }
+  ]
+}

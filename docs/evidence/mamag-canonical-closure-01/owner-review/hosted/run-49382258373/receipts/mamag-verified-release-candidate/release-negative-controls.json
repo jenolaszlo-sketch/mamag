@@ -1,0 +1,57 @@
+[
+  {
+    "control": "wrong-source-commit",
+    "detected": true,
+    "reason": "Release manifest commit differs"
+  },
+  {
+    "control": "wrong-workflow-run",
+    "detected": true,
+    "reason": "Release manifest run differs"
+  },
+  {
+    "control": "missing-package",
+    "detected": true,
+    "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+  },
+  {
+    "control": "tampered-package-digest",
+    "detected": true,
+    "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+  },
+  {
+    "control": "missing-symbol",
+    "detected": true,
+    "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+  },
+  {
+    "control": "invalid-publication-order",
+    "detected": true,
+    "reason": "Release manifest publicationOrder differs"
+  },
+  {
+    "control": "packaged-public-member-changed",
+    "detected": true,
+    "reason": "Mamag.Runtime lib/net8.0/Mamag.Runtime.dll differs from the qualified build output"
+  },
+  {
+    "control": "same-source-symbol-swapped",
+    "detected": true,
+    "reason": "Mamag.Runtime lib/net8.0/Mamag.Runtime.pdb differs from the qualified build output"
+  },
+  {
+    "control": "packaged-dependency-altered",
+    "detected": true,
+    "reason": "Mamag.Runtime dependency closure differs"
+  },
+  {
+    "control": "unexpected-build-transitive-file",
+    "detected": true,
+    "reason": "Mamag.Runtime archive members differ: unexpected ['buildTransitive/extra.targets'], missing []"
+  },
+  {
+    "control": "physical-symbol-archive-absent",
+    "detected": true,
+    "reason": "Artifact set differs, missing ['Mamag.Runtime.0.1.0-preview.1.snupkg'], unexpected []"
+  }
+]

@@ -1,0 +1,1828 @@
+{
+  "Mamag.Language.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "5c085f8a17e57e53d12b28da0a8478b9eac494bb44849ca5e450eb044f359486",
+      "06f840618b9d7e013c071b7042fb43ecf4f1440e836b619c475395365d907bb0"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.nuspec",
+        "sizes": [
+          1095,
+          1115
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          477,
+          481
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.dll",
+        "sizes": [
+          429568,
+          429568
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.xml",
+        "sizes": [
+          216639,
+          219885
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.dll",
+        "sizes": [
+          429568,
+          429568
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.xml",
+        "sizes": [
+          216638,
+          219884
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          760,
+          768
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "2214243c20c0835af077f8e7821a80ab697f5b5446d4e17f777d8f867046ddfa",
+      "d2eb21b0706ea8c139d3b083962ffc935f7436ca5e93859ff42c581e66d708cc"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.nuspec",
+        "sizes": [
+          986,
+          1005
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          477,
+          481
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.pdb",
+        "sizes": [
+          95976,
+          95932
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.pdb",
+        "sizes": [
+          95732,
+          95756
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          760,
+          768
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "ca78ae5c60c18283cf445742ce3ec84950a560d870af5de0adc765ddb6dfecbc",
+      "d6627e372ae150e0ff42b1ac996ed3d3ced544e50c32bd986955263ad5fad0cb"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Compiler.nuspec",
+        "sizes": [
+          1308,
+          1332
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          486,
+          490
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Compiler.dll",
+        "sizes": [
+          281600,
+          281600
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Compiler.xml",
+        "sizes": [
+          37369,
+          37919
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Compiler.dll",
+        "sizes": [
+          280576,
+          280576
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Compiler.xml",
+        "sizes": [
+          37369,
+          37919
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          748,
+          756
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "b3605436d7d8ca0895641562411fa6c4977bfd53b5832e425f40c1e0353afc68",
+      "877b113531c76a351ed813dd4d8947d0335f910bb16aeea5dd6dcdccfb65737e"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Compiler.nuspec",
+        "sizes": [
+          1199,
+          1222
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          486,
+          490
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Compiler.pdb",
+        "sizes": [
+          75292,
+          75256
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Compiler.pdb",
+        "sizes": [
+          75012,
+          75024
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          748,
+          756
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "0d93ed817a268a2fd78ac6a4375f61e93ebeaa2a05b2eecaefd62d7415a2946f",
+      "68880cf94d77242d1694c4e0ccbf7f3dfff13fb888857b6f5075b48148b583af"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Inference.Baize.nuspec",
+        "sizes": [
+          2095,
+          2127
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          493,
+          497
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Inference.Baize.dll",
+        "sizes": [
+          117760,
+          117760
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Inference.Baize.xml",
+        "sizes": [
+          30662,
+          31104
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Inference.Baize.dll",
+        "sizes": [
+          117248,
+          117248
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Inference.Baize.xml",
+        "sizes": [
+          30662,
+          31104
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          758,
+          766
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "35459977272f1baa99e0402c764fe6397c2d415bc9b04821fd42afd9ba6638ba",
+      "fce3cfdc62bf72c61b0eaaf25608996173154de22ff92821692f0255031a016a"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Inference.Baize.nuspec",
+        "sizes": [
+          1986,
+          2017
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          493,
+          497
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Inference.Baize.pdb",
+        "sizes": [
+          31944,
+          31908
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Inference.Baize.pdb",
+        "sizes": [
+          31668,
+          31680
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          758,
+          766
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "3ea3f8c83b4683dd7b5d572635d77247a51167755fe57393c13533ec2441e7b1",
+      "44e2821a63d1fae5f5f50f0e0f955b2af56db20ec0569cfa5d630b395ff75a05"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Runtime.nuspec",
+        "sizes": [
+          2096,
+          2128
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          485,
+          489
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Runtime.dll",
+        "sizes": [
+          387584,
+          387584
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Runtime.xml",
+        "sizes": [
+          38737,
+          39310
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Runtime.dll",
+        "sizes": [
+          387584,
+          387584
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Runtime.xml",
+        "sizes": [
+          38737,
+          39310
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          743,
+          751
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "42dc0b28e62e555f9e1b7fa3bacd5851589f536ba014d635dc461e06f15847a2",
+      "d1cdc845bbb3485a358ee71a984f1c024d6a22c79910d849199984130a69ac12"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Language.Runtime.nuspec",
+        "sizes": [
+          1987,
+          2018
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          485,
+          489
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Language.Runtime.pdb",
+        "sizes": [
+          75004,
+          74972
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Language.Runtime.pdb",
+        "sizes": [
+          74736,
+          74748
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          743,
+          751
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "6d2b0d3b5aa151d5a95aa84a860faa7c0332ceb113d9fbff0e4459f66a790946",
+      "ab0379a0838cf6a2c385faea43ac63c887a4d527a4b7c79fa95bfc38662b46c2"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.nuspec",
+        "sizes": [
+          1521,
+          1547
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          476,
+          480
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.dll",
+        "sizes": [
+          907264,
+          907264
+        ],
+        "line_endings_only": false,
+        "common_prefix": 137
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.xml",
+        "sizes": [
+          216078,
+          219485
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.dll",
+        "sizes": [
+          907264,
+          907264
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.xml",
+        "sizes": [
+          216078,
+          219485
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          731,
+          739
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "1f6daa4360d77b7501cf1b1ea1b39804e63072d9dc83d70d5ceb670770ff2771",
+      "8b96593b3440b752373da1d314bbf2dd0a001c72093348da9c19e8eda528dae3"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.nuspec",
+        "sizes": [
+          1412,
+          1437
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          476,
+          480
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.pdb",
+        "sizes": [
+          172040,
+          172004
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.pdb",
+        "sizes": [
+          171772,
+          171780
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          731,
+          739
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "1e39322eee02b5e79db7343848f0e1b602809ca9a8d926f9f8fa926005cc014d",
+      "b9a4d79473e934b03a5fd542947e7bd07b10658f7791896abed7401a5ae42926"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Agents.nuspec",
+        "sizes": [
+          2104,
+          2135
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          483,
+          487
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Agents.dll",
+        "sizes": [
+          31232,
+          31232
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Agents.xml",
+        "sizes": [
+          7358,
+          7464
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Agents.dll",
+        "sizes": [
+          31232,
+          31232
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Agents.xml",
+        "sizes": [
+          7358,
+          7464
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          806,
+          814
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "9ef1c6ebc24e1b56d27c6e5f651cb63fd7e6b6f27c6deebd321d1f5f9dcaee5c",
+      "1a7f3fb962cfbdb35d99d14f50fc85cf1de96d8e2158e5c54ee0807f87befac7"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Agents.nuspec",
+        "sizes": [
+          1995,
+          2025
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          483,
+          487
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Agents.pdb",
+        "sizes": [
+          17036,
+          17000
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Agents.pdb",
+        "sizes": [
+          16816,
+          16824
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          806,
+          814
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "1584a29bd82fc955915dcb4e48b33f3efa0a87e3a3b7d40674f33a0f2b1a2b5e",
+      "5667903bd1cb3087a8dc774bcd9094b66e8143ac01478de439619557ff555584"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Hosting.nuspec",
+        "sizes": [
+          1962,
+          1992
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          484,
+          488
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.dll",
+        "sizes": [
+          28672,
+          28672
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.xml",
+        "sizes": [
+          3933,
+          3989
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.dll",
+        "sizes": [
+          28672,
+          28672
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.xml",
+        "sizes": [
+          3933,
+          3989
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          730,
+          738
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "f5f4aaf0911daa112030abdac7140ea6012c969f3162fcaa0485ebe1d111129d",
+      "105d64816f205bc0fd9c12c296e4d3c7182db6e52d728e55351eefd7bda4c668"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Hosting.nuspec",
+        "sizes": [
+          1853,
+          1882
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          484,
+          488
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.pdb",
+        "sizes": [
+          16160,
+          16124
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.pdb",
+        "sizes": [
+          15892,
+          15904
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          730,
+          738
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "20ad192eed9194d0d2056d4ebbf915e66fd458ff512a85b9f08fef3c04087754",
+      "bad83199b1b717ad98888180d5453b059bca7596074dbd7cf72638505de2a46d"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+        "sizes": [
+          1595,
+          1627
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          495,
+          499
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+        "sizes": [
+          12800,
+          12800
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.xml",
+        "sizes": [
+          1042,
+          1062
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+        "sizes": [
+          12800,
+          12800
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.xml",
+        "sizes": [
+          1042,
+          1062
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          746,
+          754
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "80ba4fe61a8838c0e5d5301bee4da5f01a51c6921959c63ff183f01ce4ce9c06",
+      "eab4c007e61c9b4bdd4749bdfdbab833c78165320e86be272cf302f8d943adc4"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+        "sizes": [
+          1486,
+          1517
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          495,
+          499
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+        "sizes": [
+          22260,
+          22224
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+        "sizes": [
+          21868,
+          21876
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          746,
+          754
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "5316708218ef8456c9e7d781859fe37504ce2431b93f051bfebae524ce93d7d3",
+      "cc610287cf1fc0f472823084d112814dde8ea0abeba9d55bc089c702e1c2c7af"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.OpenTelemetry.nuspec",
+        "sizes": [
+          1696,
+          1724
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          490,
+          494
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll",
+        "sizes": [
+          6144,
+          6144
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.OpenTelemetry.xml",
+        "sizes": [
+          664,
+          681
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll",
+        "sizes": [
+          6144,
+          6144
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.OpenTelemetry.xml",
+        "sizes": [
+          664,
+          681
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          724,
+          732
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "a4b3f273a7a129c225af0fb12d8ac469b0930bc89e19cc070f873e196ade44ab",
+      "8fca3e4a06398daf60364c7c999f5ba7bda904307f6e9a0a1570cd99a9ca290a"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.OpenTelemetry.nuspec",
+        "sizes": [
+          1587,
+          1614
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          490,
+          494
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb",
+        "sizes": [
+          13728,
+          13692
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb",
+        "sizes": [
+          13460,
+          13468
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          724,
+          732
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "a898adc35c8d296bceef258862de2fca67ca133d4e79c06e39dd769b17304032",
+      "5bc2f56e8adcb06529e9b54cf508dc4984365446b50f5265f5d99cfead4f545a"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Sqlite.nuspec",
+        "sizes": [
+          1926,
+          1956
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          483,
+          487
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Sqlite.dll",
+        "sizes": [
+          1060864,
+          1060864
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Sqlite.xml",
+        "sizes": [
+          24592,
+          24963
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Sqlite.dll",
+        "sizes": [
+          1061376,
+          1061376
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Sqlite.xml",
+        "sizes": [
+          24592,
+          24963
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          731,
+          739
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "09ef43825a842d128ffe724b2bd174decc53a2ed813c5f4061c551e431a1c27e",
+      "ebbffbd79b7315e0167a51296fe046e41389c272f1c56cdae8c7753eac8eb244"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Sqlite.nuspec",
+        "sizes": [
+          1817,
+          1846
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          483,
+          487
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Sqlite.pdb",
+        "sizes": [
+          147388,
+          147352
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Sqlite.pdb",
+        "sizes": [
+          147120,
+          147128
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          731,
+          739
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg": {
+    "archive_sha256": [
+      "2448db99a5cf79cf4b0c5699f9d500dfbf4ee60a81f4e8c919dacc9ba136acd0",
+      "f91f7cceb38adc947dd159696173031bbfaca0abe858ecbdfceb2243e7c517bf"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 9,
+    "compression_types": [
+      {
+        "8": 9
+      },
+      {
+        "8": 9
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Testing.nuspec",
+        "sizes": [
+          1462,
+          1488
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          582,
+          590
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          484,
+          488
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Testing.dll",
+        "sizes": [
+          71680,
+          71680
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Testing.xml",
+        "sizes": [
+          10668,
+          10840
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Testing.dll",
+        "sizes": [
+          71168,
+          71168
+        ],
+        "line_endings_only": false,
+        "common_prefix": 136
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Testing.xml",
+        "sizes": [
+          10668,
+          10840
+        ],
+        "line_endings_only": true,
+        "common_prefix": 21
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          704,
+          712
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg": {
+    "archive_sha256": [
+      "a8fa11c93b31cb4c8559347bf4dcc8960cc22f03f571773a297a0a5a1f0e66d8",
+      "e555012faa88324a8579334df52b6dc7f231d7fb040e007c0b0321298dfdddc7"
+    ],
+    "entry_order_equal": true,
+    "timestamp_differences": 6,
+    "compression_types": [
+      {
+        "8": 6
+      },
+      {
+        "8": 6
+      }
+    ],
+    "linux_only": [],
+    "windows_only": [],
+    "changed_entries": [
+      {
+        "entry": "Mamag.Runtime.Testing.nuspec",
+        "sizes": [
+          1353,
+          1378
+        ],
+        "line_endings_only": true,
+        "common_prefix": 41
+      },
+      {
+        "entry": "[Content_Types].xml",
+        "sizes": [
+          459,
+          465
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "_rels/.rels",
+        "sizes": [
+          484,
+          488
+        ],
+        "line_endings_only": true,
+        "common_prefix": 38
+      },
+      {
+        "entry": "lib/net10.0/Mamag.Runtime.Testing.pdb",
+        "sizes": [
+          22388,
+          22352
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "lib/net8.0/Mamag.Runtime.Testing.pdb",
+        "sizes": [
+          22108,
+          22116
+        ],
+        "line_endings_only": false,
+        "common_prefix": 112
+      },
+      {
+        "entry": "package/services/metadata/core-properties/nuget.psmdcp",
+        "sizes": [
+          704,
+          712
+        ],
+        "line_endings_only": false,
+        "common_prefix": 38
+      }
+    ]
+  }
+}

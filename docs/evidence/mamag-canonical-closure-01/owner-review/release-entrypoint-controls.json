@@ -1,0 +1,36 @@
+{
+  "commit": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "run": 49382258373,
+  "controls": [
+    {
+      "control": "missing-archive",
+      "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+      "exit": 1,
+      "observed_reason": "ValueError: Artifact set differs, missing ['Mamag.Runtime.0.1.0-preview.1.snupkg'], unexpected []"
+    },
+    {
+      "control": "changed-member",
+      "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+      "exit": 1,
+      "observed_reason": "ValueError: Mamag.Runtime lib/net8.0/Mamag.Runtime.dll differs from the qualified build output"
+    },
+    {
+      "control": "wrong-symbol",
+      "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+      "exit": 1,
+      "observed_reason": "ValueError: Mamag.Runtime lib/net8.0/Mamag.Runtime.pdb differs from the qualified build output"
+    },
+    {
+      "control": "dependency-metadata",
+      "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+      "exit": 1,
+      "observed_reason": "ValueError: Mamag.Runtime dependency closure differs"
+    },
+    {
+      "control": "unexpected-build-asset",
+      "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+      "exit": 1,
+      "observed_reason": "ValueError: Mamag.Runtime archive members differ: unexpected ['buildTransitive/unexpected.targets'], missing []"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "package": "Mamag.Language",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.language/0.1.0-preview.1/mamag.language.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:16.7543688+01:00"
+  },
+  {
+    "package": "Mamag.Language.Compiler",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.language.compiler/0.1.0-preview.1/mamag.language.compiler.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:17.0231811+01:00"
+  },
+  {
+    "package": "Mamag.Language.Inference.Baize",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.language.inference.baize/0.1.0-preview.1/mamag.language.inference.baize.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:17.3009792+01:00"
+  },
+  {
+    "package": "Mamag.Language.Runtime",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.language.runtime/0.1.0-preview.1/mamag.language.runtime.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:17.5972031+01:00"
+  },
+  {
+    "package": "Mamag.Runtime",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime/0.1.0-preview.1/mamag.runtime.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:18.0766478+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.Agents",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.agents/0.1.0-preview.1/mamag.runtime.agents.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:18.3446119+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.hosting/0.1.0-preview.1/mamag.runtime.hosting.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:18.6206354+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.Hosting.AspNetCore",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.hosting.aspnetcore/0.1.0-preview.1/mamag.runtime.hosting.aspnetcore.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:19.0362180+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.OpenTelemetry",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.opentelemetry/0.1.0-preview.1/mamag.runtime.opentelemetry.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:19.3318456+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.Sqlite",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.sqlite/0.1.0-preview.1/mamag.runtime.sqlite.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:19.5959765+01:00"
+  },
+  {
+    "package": "Mamag.Runtime.Testing",
+    "url": "https://api.nuget.org/v3-flatcontainer/mamag.runtime.testing/0.1.0-preview.1/mamag.runtime.testing.0.1.0-preview.1.nupkg",
+    "status": 404,
+    "proposedVersion": "0.1.0-preview.1",
+    "checkedAt": "2026-12-14T20:45:19.8852480+01:00"
+  }
+]

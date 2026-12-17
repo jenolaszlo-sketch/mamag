@@ -1,0 +1,56 @@
+{
+  "run_id": 49381405092,
+  "commit": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "outcome": "success",
+  "jobs": [
+    {
+      "job": "native-mutation",
+      "id": 151980795342,
+      "result": "success",
+      "package_diagnostics": [],
+      "log_sha256": "65800297ebcf2f1c10d93e753481cf5270c1c35a6dabc9771f2b0c441f66f726"
+    },
+    {
+      "job": "build",
+      "id": 151980798319,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "pilandok-baseline",
+      "id": 151980798852,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "durable-migration",
+      "id": 151980798941,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "consumer-proof",
+      "id": 151980799155,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "residual-witnesses",
+      "id": 151980799353,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    },
+    {
+      "job": "release-candidate",
+      "id": 151980800674,
+      "result": "skipped",
+      "package_diagnostics": [],
+      "log_sha256": null
+    }
+  ]
+}

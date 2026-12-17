@@ -1,0 +1,44 @@
+{
+  "exactWorkstationEquivalentAdmitted": false,
+  "registryId": "MAMAG-DEPENDENCY-SERVICING-01-WINDOWS",
+  "observedUtc": "2026-12-14T19:05:20.1091362+00:00",
+  "workspace": "D:/temp/MAMAG-DEPENDENCY-SERVICING-01-WINDOWS",
+  "budget": {
+    "class": "Heavy",
+    "physicalBytes": 3221225472,
+    "peakDBytes": 4294967296,
+    "maxProcesses": 64,
+    "peakCBytes": 2147483648,
+    "timeoutSeconds": 1500,
+    "workers": 2,
+    "commitBytes": 4294967296
+  },
+  "sample": {
+    "cFreeBytes": 29005086720,
+    "dFreeBytes": 127944187904,
+    "availablePhysicalBytes": 1624440832,
+    "availableCommitBytes": 6817783808
+  },
+  "newWorkspaceCreated": false,
+  "deniedWorkloadRepeated": false,
+  "admission": "denied",
+  "policy": [
+    "C: projected reserve",
+    "Physical RAM headroom",
+    "Commit headroom",
+    "One heavy or recovery workload at a time",
+    "Heavy workload 4 GiB physical admission"
+  ],
+  "localEnvironment": {
+    "sdk": "10.0.401",
+    "architecture": "x64",
+    "kernel": "10.0.26300",
+    "coreRuntime": [
+      "8.0.31",
+      "10.0.12"
+    ],
+    "os": "Windows",
+    "filesystem": "NTFS"
+  },
+  "executedLocal": false
+}

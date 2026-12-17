@@ -1,0 +1,156 @@
+[
+  {
+    "archive": "Mamag.Language.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Language.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Language.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Compiler.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Language.Compiler.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Compiler.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Language.Compiler.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Language.Inference.Baize.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Language.Inference.Baize.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Runtime.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Language.Runtime.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Language.Runtime.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Language.Runtime.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.Agents.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.Agents.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.Hosting.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.Hosting.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.Sqlite.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.Sqlite.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg",
+    "entry": "lib/net10.0/Mamag.Runtime.Testing.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  },
+  {
+    "archive": "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg",
+    "entry": "lib/net8.0/Mamag.Runtime.Testing.pdb",
+    "map": {
+      "/_/*": "https://raw.githubusercontent.com/jenolaszlo-sketch/mamag/cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a/*"
+    }
+  }
+]

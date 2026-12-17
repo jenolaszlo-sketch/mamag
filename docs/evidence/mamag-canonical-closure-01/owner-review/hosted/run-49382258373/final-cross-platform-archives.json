@@ -1,0 +1,310 @@
+{
+  "Mamag.Language.0.1.0-preview.1.nupkg": {
+    "first_sha256": "634678584ca1547c0f10c02854ce6ee46eb7a7aecac30a26661f7ed68b101700",
+    "second_sha256": "b58fbc13a4d2e5a6aff949ea6e355b823ae35075466c48376b7a93419f42fb86",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.dll",
+      "lib/net10.0/Mamag.Language.xml",
+      "lib/net8.0/Mamag.Language.dll",
+      "lib/net8.0/Mamag.Language.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.0.1.0-preview.1.snupkg": {
+    "first_sha256": "2fbc8d9801e519f29a6ba734a0130dece706a6838e6bf07f92725d3c314b1cd3",
+    "second_sha256": "a26e7a9abd76ada61a0a8005666c4ad966a9d13e1728c178d3535e64ab8132b2",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.pdb",
+      "lib/net8.0/Mamag.Language.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.nupkg": {
+    "first_sha256": "cfc5bee4f7c648c7acc9c0f26246916a1d3ef9dc3bddc7d7dfbe9ae6abb2a23a",
+    "second_sha256": "35151a38b27b3f6be9cda897c67eae19440a75229c265c22e52367e75617f3df",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Compiler.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Compiler.dll",
+      "lib/net10.0/Mamag.Language.Compiler.xml",
+      "lib/net8.0/Mamag.Language.Compiler.dll",
+      "lib/net8.0/Mamag.Language.Compiler.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Compiler.0.1.0-preview.1.snupkg": {
+    "first_sha256": "d6986c61c0cc34e2f40d8ea86fe18c870304a23df2ff2901850152686c814c2b",
+    "second_sha256": "a076ac587225a7c7ecfcc0927bddb3c73af8fef84e0501d90e37236c83d5ffd0",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Compiler.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Compiler.pdb",
+      "lib/net8.0/Mamag.Language.Compiler.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg": {
+    "first_sha256": "8f6a880d72925fdeded56f14394bb299d2448f92a1dac3e05124a8770f5b51ef",
+    "second_sha256": "980599ab193baba514a0e3712f1fba79e8effd80360cae356f5435383d54c831",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Inference.Baize.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Inference.Baize.dll",
+      "lib/net10.0/Mamag.Language.Inference.Baize.xml",
+      "lib/net8.0/Mamag.Language.Inference.Baize.dll",
+      "lib/net8.0/Mamag.Language.Inference.Baize.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg": {
+    "first_sha256": "91d87f91da725b9892f5d26513b11bf0323c1747c7d4b225bb4fa213ca0da865",
+    "second_sha256": "41c9a71249ec0b6eb12e37d1fc3488bdf5be4b74b61393ac8f14a9f27b0fe7da",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Inference.Baize.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Inference.Baize.pdb",
+      "lib/net8.0/Mamag.Language.Inference.Baize.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.nupkg": {
+    "first_sha256": "d5128e80e010a4a0340608bae7858af87efdbe87dfce0840cb74214461e07332",
+    "second_sha256": "55cb3e4629ca5ae864a2f9869d8d2696351320ab0e8ca289bd0a89782878c49c",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Runtime.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Runtime.dll",
+      "lib/net10.0/Mamag.Language.Runtime.xml",
+      "lib/net8.0/Mamag.Language.Runtime.dll",
+      "lib/net8.0/Mamag.Language.Runtime.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Language.Runtime.0.1.0-preview.1.snupkg": {
+    "first_sha256": "ba6abdcb26e21e250b6ad3ad4127352322f02d9bc216c5d0ec4d29010b36faab",
+    "second_sha256": "78cbb3d47db14aafc21da70208d40597f1bb97270e8008f784d4fbc5409ff300",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Language.Runtime.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Language.Runtime.pdb",
+      "lib/net8.0/Mamag.Language.Runtime.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.nupkg": {
+    "first_sha256": "08e1177bc22a8f876fc43aa41ed3ff91a44278cdd485cf85646739365a2941b3",
+    "second_sha256": "61d06c38c201afca8a52269ae6b7e82a87206ac7c037af0f089a9facb7aafcca",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.dll",
+      "lib/net10.0/Mamag.Runtime.xml",
+      "lib/net8.0/Mamag.Runtime.dll",
+      "lib/net8.0/Mamag.Runtime.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.0.1.0-preview.1.snupkg": {
+    "first_sha256": "2bbe936244b2874e3dd1d27a35b0135950850ac1eb456835a85626b666f1f32d",
+    "second_sha256": "574d408c9722754e412e2ecfe53319885aa7bbc0a4977f9c74096f560b07ea7f",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.pdb",
+      "lib/net8.0/Mamag.Runtime.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg": {
+    "first_sha256": "7251a90784d9ac993f532a9cd67a7abeb0ba0d56b8c0677bd319fdf76d80f43e",
+    "second_sha256": "640c930764f74177a2614795fa4d8faed8810130be1c9853fbc8492d09c9e245",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Agents.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Agents.dll",
+      "lib/net10.0/Mamag.Runtime.Agents.xml",
+      "lib/net8.0/Mamag.Runtime.Agents.dll",
+      "lib/net8.0/Mamag.Runtime.Agents.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg": {
+    "first_sha256": "7a6c3d67bcb4406f18629bc320034f2d9c62cd18729dba52abc5b5aec7a6ce9e",
+    "second_sha256": "8765a5e19e90f882dd3f6e14b790bd0df223f864de90b29fbd1c06bb66df1f05",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Agents.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Agents.pdb",
+      "lib/net8.0/Mamag.Runtime.Agents.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg": {
+    "first_sha256": "ae6a54ead1b51151d0ef69471b3afa261a3dc65b35beaad796a75d7df518e94a",
+    "second_sha256": "dbb0093bd919de698ccc62a0b9fde20e2d4ff27df228b6e3a85f7667f9bf97a6",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Hosting.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Hosting.dll",
+      "lib/net10.0/Mamag.Runtime.Hosting.xml",
+      "lib/net8.0/Mamag.Runtime.Hosting.dll",
+      "lib/net8.0/Mamag.Runtime.Hosting.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg": {
+    "first_sha256": "dce25fe632a11650d4f29cb7f025ff5e1eaf3f32b35a8d787d1065af91001ed7",
+    "second_sha256": "5fc5657e51f26700fd5f25743e70cb939ddfb39a019988e61f027a7daec2d0bd",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Hosting.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Hosting.pdb",
+      "lib/net8.0/Mamag.Runtime.Hosting.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg": {
+    "first_sha256": "b63f4f90d5035cefd24191b6f351c4d7b8905d90fa77fe9f76ada246f24706cf",
+    "second_sha256": "1325c95fd504f28ec7ebd1bea6d6a3cde3916c34a33f2ffe70d4041d41f4989d",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.xml",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.dll",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg": {
+    "first_sha256": "73eebaef814556715f4562f9c4efef03b4e0b910084d5b6e02a4ac0459c89577",
+    "second_sha256": "ca8014dde68ca2d73b62b4c6ee5c54263a4315733245da782da3207a193e0f77",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Hosting.AspNetCore.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+      "lib/net8.0/Mamag.Runtime.Hosting.AspNetCore.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg": {
+    "first_sha256": "b6e7bd27320454c3bab318294cd58cedee598ec5de7e89bc0bb28f17cc6f75d0",
+    "second_sha256": "529737744076d0b4b67e97bcaa583bc67c4b9ef49ee352335e01733280e9331d",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.OpenTelemetry.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.dll",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.xml",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.dll",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg": {
+    "first_sha256": "35df0c9f834b2f42c6f78b033401eb683d04d40e8be65a711c090fd22fde59b2",
+    "second_sha256": "516369529e4a35fe51f58309e0f7f30b0b6b0d60b75543d1879881ab0f752159",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.OpenTelemetry.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.OpenTelemetry.pdb",
+      "lib/net8.0/Mamag.Runtime.OpenTelemetry.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg": {
+    "first_sha256": "48ee0630c831e35619779f2be8f86bd4f680c12516cf19d18674968a1f626a7c",
+    "second_sha256": "df4b355d97486ddb437473b1c992b2be6b00ff3e329efa37c1b3a0654e4052ac",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Sqlite.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Sqlite.dll",
+      "lib/net10.0/Mamag.Runtime.Sqlite.xml",
+      "lib/net8.0/Mamag.Runtime.Sqlite.dll",
+      "lib/net8.0/Mamag.Runtime.Sqlite.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg": {
+    "first_sha256": "5a70c450681820ab6872154b0d87b3c8b9936ddbd4140ab088feee28c5e924ce",
+    "second_sha256": "ae65f2c16af63ce57b168b10dfc848d78495d9045d969960dbcbed6597ce53ce",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Sqlite.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Sqlite.pdb",
+      "lib/net8.0/Mamag.Runtime.Sqlite.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg": {
+    "first_sha256": "512801bbf06e442c18febb531658638627bcceaa37dbdcf045d03059f306483c",
+    "second_sha256": "b799a1740ae723b519c45418512464987e226f122f4bb5d0a3746262629d1bdd",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Testing.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Testing.dll",
+      "lib/net10.0/Mamag.Runtime.Testing.xml",
+      "lib/net8.0/Mamag.Runtime.Testing.dll",
+      "lib/net8.0/Mamag.Runtime.Testing.xml",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  },
+  "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg": {
+    "first_sha256": "169879582ba8beffdae566d400e6c812e2d0cff40b418daa70a01d1171bae3d2",
+    "second_sha256": "b9eb36b9efd96240d858c5da46b802aeff7e3191e7daeca030ec78d2b43877a8",
+    "same_bytes": false,
+    "changed_members": [
+      "Mamag.Runtime.Testing.nuspec",
+      "[Content_Types].xml",
+      "_rels/.rels",
+      "lib/net10.0/Mamag.Runtime.Testing.pdb",
+      "lib/net8.0/Mamag.Runtime.Testing.pdb",
+      "package/services/metadata/core-properties/nuget.psmdcp"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "checked": "2026-12-14T21:08:20.9909929+01:00",
+  "repository": {
+    "default_branch": "main",
+    "full_name": "jenolaszlo-sketch/mamag",
+    "id": 1335946076
+  },
+  "remote": "https://github.com/jenolaszlo-sketch/mamag.git",
+  "commit": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "tree": "97dad69421fbfd427689ccf70bf57d135d6bac7d",
+  "branch": "codex/mamag-canonical-closure-01",
+  "main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "remote_main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "remote_object": {
+    "parents": [
+      "da0bd6447e3901c2a3a741e03cd06696631cb011"
+    ],
+    "sha": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+    "tree": "97dad69421fbfd427689ccf70bf57d135d6bac7d"
+  },
+  "historical_import": {
+    "parents": [
+      "e1ca1e7b17f19566fcf4b71efee8970e264d54ee",
+      "c665466cdf190f023dec0efed55ddbcf669ca9c2"
+    ],
+    "sha": "0635fca534eed1a2103d89118d55af25487b657d",
+    "tree": "3f7d58e3cbedfca4134a502c617d5cae53e99864"
+  },
+  "original_tags": [
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.10",
+      "object": "c7c314febcb2a23faa882d08c81b7af130519034",
+      "commit": "4ac6f238cb3734f0597356fa09e8c23554563902",
+      "tree": "f8432be07ddffd38f032515384863bc1471a5115"
+    },
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.2",
+      "object": "ffc2ad70f62b83e735a8681aefad8038e953f6ca",
+      "commit": "4ff08e93dabe3dbea501e99f864c98aebd703cba",
+      "tree": "aa0e3f9d47d7adb729f4c2033403528a95d10fb3"
+    },
+    {
+      "repository": "jenolaszlo-sketch/mamag",
+      "ref": "refs/tags/v0.2.0-preview.4",
+      "object": "0a523826c2d7281164ee0b1826fcb1bbee2d6689",
+      "commit": "0a523826c2d7281164ee0b1826fcb1bbee2d6689",
+      "tree": "036ca2bbc0d239481cd58cbf1bc1402e6cfff4ae"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.10",
+      "object": "4c63a8b7c4ffaaae732f7ae8f24021c9b79a1a98",
+      "commit": "4c63a8b7c4ffaaae732f7ae8f24021c9b79a1a98",
+      "tree": "435d78ec03470746605ccef74ce06a8ef9ea821e"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.11",
+      "object": "8fe51d8566fb99d27a9b82152893a0caff5b1fd3",
+      "commit": "8fe51d8566fb99d27a9b82152893a0caff5b1fd3",
+      "tree": "36b1183eaee483ef833c183906047c246a655801"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.12",
+      "object": "672b07bc10393f53af7c901756dfce2daa28d841",
+      "commit": "20ddd7a2b3ad56d9d4402a918456a4b4ef68638c",
+      "tree": "19ab77718241177e45f5256353ad9292f46e82a4"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.13",
+      "object": "51a9f17a535ced8f8be7de499680a4eabceabc1e",
+      "commit": "603b2e78d3f3ff33e2152641ab0ca016a120552e",
+      "tree": "b827e83ef9f78b3976f43d7ed0b0285ef298e539"
+    },
+    {
+      "repository": "jenolaszlo-sketch/penghou-fuwen",
+      "ref": "refs/tags/v0.1.0-preview.20",
+      "object": "8cd6827dfe5223b16a2eeeb38ef49a7b5c06557b",
+      "commit": "0907fd125f953fc31ff3dfd4d34c3bbd8201a3f1",
+      "tree": "eea1688cf7a5e2b94df760277e551aad747660bf"
+    }
+  ],
+  "predecessor_refs": {
+    "main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+    "codex/mamag-source-reference-01": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+    "codex/mamag-compiled-registration-01": "f52fd027ec9a3aa9ca475fe4440e72cb1ccae33e",
+    "codex/mamag-compiled-registration-evidence-01": "879cf4951bc3caad53e7214d7347381b0f8eddea",
+    "codex/mamag-dependency-servicing-01": "a56250021ca1d38f2cf48ea6d9bda4e39318abff",
+    "codex/mamag-dependency-servicing-evidence-01": "42b2d23cc84e687151bba36fa8bfbb5c239f6c23",
+    "codex/mamag-canonical-integration-01": "1c7fa3851ec19e0ff9e282acdc9eeaf2b4f8df59"
+  },
+  "local_state": "clean",
+  "checkout_count": 1,
+  "unchangedProductProjectsAndApiBaselines": true
+}

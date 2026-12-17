@@ -1,0 +1,110 @@
+{
+  "ubuntu-latest/net8.0": {
+    "schema_version": 10,
+    "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+    "historical_retry_and_explicit_restore": false,
+    "branches": {
+      "baseline": {
+        "native_status": 1,
+        "compiled_status": 0,
+        "effects": 1
+      },
+      "successor": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      },
+      "incompatible": {
+        "native_status": 1,
+        "compiled_status": 3,
+        "effects": 1
+      },
+      "rollback": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      }
+    }
+  },
+  "ubuntu-latest/net10.0": {
+    "schema_version": 10,
+    "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+    "historical_retry_and_explicit_restore": false,
+    "branches": {
+      "baseline": {
+        "native_status": 1,
+        "compiled_status": 0,
+        "effects": 1
+      },
+      "successor": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      },
+      "incompatible": {
+        "native_status": 1,
+        "compiled_status": 3,
+        "effects": 1
+      },
+      "rollback": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      }
+    }
+  },
+  "windows-latest/net8.0": {
+    "schema_version": 10,
+    "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+    "historical_retry_and_explicit_restore": false,
+    "branches": {
+      "baseline": {
+        "native_status": 1,
+        "compiled_status": 0,
+        "effects": 1
+      },
+      "successor": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      },
+      "incompatible": {
+        "native_status": 1,
+        "compiled_status": 3,
+        "effects": 1
+      },
+      "rollback": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      }
+    }
+  },
+  "windows-latest/net10.0": {
+    "schema_version": 10,
+    "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+    "historical_retry_and_explicit_restore": false,
+    "branches": {
+      "baseline": {
+        "native_status": 1,
+        "compiled_status": 0,
+        "effects": 1
+      },
+      "successor": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      },
+      "incompatible": {
+        "native_status": 1,
+        "compiled_status": 3,
+        "effects": 1
+      },
+      "rollback": {
+        "native_status": 2,
+        "compiled_status": 2,
+        "effects": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,828 @@
+{
+  "candidate": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "candidate_tree": "97dad69421fbfd427689ccf70bf57d135d6bac7d",
+  "main": "89fc69e35c7d9f8c5335ebba0ad268da7773260b",
+  "canonical_integration": false,
+  "canonical_post_integration_ci": "NOT EXECUTED",
+  "qualified_ci": {
+    "run": 49382258373,
+    "status": "success",
+    "jobs": {
+      "build (windows-latest)": "success",
+      "pilandok-baseline (windows-latest)": "success",
+      "build (ubuntu-latest)": "success",
+      "pilandok-baseline (ubuntu-latest)": "success",
+      "native-mutation": "skipped",
+      "residual-witnesses": "skipped",
+      "durable-migration (ubuntu-latest)": "success",
+      "durable-migration (windows-latest)": "success",
+      "consumer-proof (ubuntu-latest)": "success",
+      "consumer-proof (windows-latest)": "success",
+      "release-candidate": "success"
+    }
+  },
+  "source_and_consumer_cells": {
+    "ubuntu-latest/source": {
+      "status": "passed",
+      "baseline_files": 19,
+      "successor_files": 19,
+      "baseline_tests": 3833,
+      "successor_tests": 3847,
+      "successor_passed": 3845,
+      "lost_or_changed": [],
+      "new_or_changed": [
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.sqlite.tests.dll",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+          "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Default_backoff_grows_until_the_explicit_delay_cap",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.sqlite.tests.dll",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+          "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Default_backoff_grows_until_the_explicit_delay_cap",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Passed",
+          1
+        ]
+      ],
+      "not_passed": [
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "NotExecuted",
+          1
+        ]
+      ]
+    },
+    "ubuntu-latest/consumer": {
+      "status": "passed",
+      "baseline_files": 4,
+      "successor_files": 4,
+      "baseline_tests": 32,
+      "successor_tests": 32,
+      "successor_passed": 32,
+      "lost_or_changed": [],
+      "new_or_changed": [],
+      "not_passed": []
+    },
+    "windows-latest/source": {
+      "status": "passed",
+      "baseline_files": 19,
+      "successor_files": 19,
+      "baseline_tests": 3833,
+      "successor_tests": 3847,
+      "successor_passed": 3845,
+      "lost_or_changed": [],
+      "new_or_changed": [
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.sqlite.tests.dll",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+          "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Default_backoff_grows_until_the_explicit_delay_cap",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Passed",
+          1
+        ],
+        [
+          "net10.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.sqlite.tests.dll",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests",
+          "Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Mamag.Runtime.Sqlite.Tests.DatabaseConstraintTests.Cancel_after_native_open_retires_connection_and_preserves_committed_database",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Default_backoff_grows_until_the_explicit_delay_cap",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Default_backoff_grows_until_the_explicit_delay_cap",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Null_failures_are_rejected_and_unfiltered_failures_can_retry",
+          "Passed",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.runtime.tests.dll",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests",
+          "Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Mamag.Runtime.Tests.RetryPolicyBoundaryTests.Validation_accepts_exact_boundaries_and_identifies_invalid_settings",
+          "Passed",
+          1
+        ]
+      ],
+      "not_passed": [
+        [
+          "net10.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "NotExecuted",
+          1
+        ],
+        [
+          "net8.0",
+          "mamag.language.tests.dll",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests",
+          "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "Mamag.Language.Tests.WorkflowGroupDefinitionTests.Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links",
+          "NotExecuted",
+          1
+        ]
+      ]
+    },
+    "windows-latest/consumer": {
+      "status": "passed",
+      "baseline_files": 4,
+      "successor_files": 4,
+      "baseline_tests": 32,
+      "successor_tests": 32,
+      "successor_passed": 32,
+      "lost_or_changed": [],
+      "new_or_changed": [],
+      "not_passed": []
+    }
+  },
+  "durable_recovery_cells": {
+    "ubuntu-latest/net8.0": {
+      "schema_version": 10,
+      "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+      "historical_retry_and_explicit_restore": true,
+      "branches": {
+        "baseline": {
+          "native_status": 1,
+          "compiled_status": 0,
+          "effects": 1
+        },
+        "successor": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "incompatible": {
+          "native_status": 1,
+          "compiled_status": 3,
+          "effects": 1
+        },
+        "rollback": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "rollback-before-restore": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        }
+      }
+    },
+    "ubuntu-latest/net10.0": {
+      "schema_version": 10,
+      "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+      "historical_retry_and_explicit_restore": true,
+      "branches": {
+        "baseline": {
+          "native_status": 1,
+          "compiled_status": 0,
+          "effects": 1
+        },
+        "successor": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "incompatible": {
+          "native_status": 1,
+          "compiled_status": 3,
+          "effects": 1
+        },
+        "rollback": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "rollback-before-restore": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        }
+      }
+    },
+    "windows-latest/net8.0": {
+      "schema_version": 10,
+      "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+      "historical_retry_and_explicit_restore": true,
+      "branches": {
+        "baseline": {
+          "native_status": 1,
+          "compiled_status": 0,
+          "effects": 1
+        },
+        "successor": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "incompatible": {
+          "native_status": 1,
+          "compiled_status": 3,
+          "effects": 1
+        },
+        "rollback": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "rollback-before-restore": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        }
+      }
+    },
+    "windows-latest/net10.0": {
+      "schema_version": 10,
+      "compiled_fingerprint": "sha256:fuwen-execution/v1:3e23e3c519a93e802ca7cd10609d4a5609e7f9299082a135b981f3c84cccf455",
+      "historical_retry_and_explicit_restore": true,
+      "branches": {
+        "baseline": {
+          "native_status": 1,
+          "compiled_status": 0,
+          "effects": 1
+        },
+        "successor": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "incompatible": {
+          "native_status": 1,
+          "compiled_status": 3,
+          "effects": 1
+        },
+        "rollback": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        },
+        "rollback-before-restore": {
+          "native_status": 2,
+          "compiled_status": 2,
+          "effects": 1
+        }
+      }
+    }
+  },
+  "verified_witnesses": {
+    "Directory_store_reads_and_accepts_duplicate_while_a_peer_holds_delete_access": [
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net10.0",
+        "status": "NotExecuted"
+      },
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net8.0",
+        "status": "NotExecuted"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      }
+    ],
+    "Cancelled_definition_write_neither_publishes_nor_changes_durable_bytes": [
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      }
+    ],
+    "Directory_store_refuses_publication_when_the_filesystem_rejects_hard_links": [
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net10.0",
+        "status": "NotExecuted"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net8.0",
+        "status": "NotExecuted"
+      }
+    ],
+    "Cancel_after_native_open_retires_connection_and_preserves_committed_database": [
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "ubuntu-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net10.0",
+        "status": "Passed"
+      },
+      {
+        "cell": "windows-latest/source",
+        "framework": "net8.0",
+        "status": "Passed"
+      }
+    ]
+  },
+  "current_restore_graphs": {
+    "ubuntu-latest": 54,
+    "windows-latest": 54
+  },
+  "native_reports": {
+    "runtime-retry": {
+      "baseline": {
+        "totalGenerated": 6099,
+        "killed": 6,
+        "survived": 1,
+        "excluded": 4924,
+        "noCoverage": 44,
+        "compileError": 1124,
+        "timedOut": 0
+      },
+      "successor": {
+        "totalGenerated": 6099,
+        "killed": 41,
+        "survived": 4,
+        "excluded": 4924,
+        "noCoverage": 6,
+        "compileError": 1124,
+        "timedOut": 0
+      },
+      "exact_identity_transitions": {
+        "Killed -> Killed": 6,
+        "NoCoverage -> Killed": 34,
+        "NoCoverage -> NoCoverage": 6,
+        "NoCoverage -> Survived": 4,
+        "Survived -> Killed": 1
+      }
+    },
+    "language-directory-store": {
+      "baseline": {
+        "totalGenerated": 4994,
+        "killed": 19,
+        "survived": 20,
+        "excluded": 4417,
+        "noCoverage": 28,
+        "compileError": 510,
+        "timedOut": 0
+      },
+      "successor": {
+        "totalGenerated": 4995,
+        "killed": 33,
+        "survived": 27,
+        "excluded": 4417,
+        "noCoverage": 8,
+        "compileError": 510,
+        "timedOut": 0
+      },
+      "exact_identity_transitions": {
+        "Killed -> Killed": 19,
+        "NoCoverage -> Killed": 12,
+        "NoCoverage -> NoCoverage": 8,
+        "NoCoverage -> Survived": 8,
+        "Survived -> Killed": 1,
+        "Survived -> Survived": 18
+      }
+    }
+  },
+  "release": {
+    "verified": true,
+    "version": "0.1.0-preview.1",
+    "number_of_packages": 11,
+    "negative_controls": [
+      {
+        "control": "wrong-source-commit",
+        "detected": true,
+        "reason": "Release manifest commit differs"
+      },
+      {
+        "control": "wrong-workflow-run",
+        "detected": true,
+        "reason": "Release manifest run differs"
+      },
+      {
+        "control": "missing-package",
+        "detected": true,
+        "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+      },
+      {
+        "control": "tampered-package-digest",
+        "detected": true,
+        "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+      },
+      {
+        "control": "missing-symbol",
+        "detected": true,
+        "reason": "Release manifest does not describe the complete verified package and symbol hashes"
+      },
+      {
+        "control": "invalid-publication-order",
+        "detected": true,
+        "reason": "Release manifest publicationOrder differs"
+      },
+      {
+        "control": "packaged-public-member-changed",
+        "detected": true,
+        "reason": "Mamag.Runtime lib/net8.0/Mamag.Runtime.dll differs from the qualified build output"
+      },
+      {
+        "control": "same-source-symbol-swapped",
+        "detected": true,
+        "reason": "Mamag.Runtime lib/net8.0/Mamag.Runtime.pdb differs from the qualified build output"
+      },
+      {
+        "control": "packaged-dependency-altered",
+        "detected": true,
+        "reason": "Mamag.Runtime dependency closure differs"
+      },
+      {
+        "control": "unexpected-build-transitive-file",
+        "detected": true,
+        "reason": "Mamag.Runtime archive members differ: unexpected ['buildTransitive/extra.targets'], missing []"
+      },
+      {
+        "control": "physical-symbol-archive-absent",
+        "detected": true,
+        "reason": "Artifact set differs, missing ['Mamag.Runtime.0.1.0-preview.1.snupkg'], unexpected []"
+      }
+    ],
+    "entrypoint_controls": {
+      "commit": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+      "run": 49382258373,
+      "controls": [
+        {
+          "control": "missing-archive",
+          "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+          "exit": 1,
+          "observed_reason": "ValueError: Artifact set differs, missing ['Mamag.Runtime.0.1.0-preview.1.snupkg'], unexpected []"
+        },
+        {
+          "control": "changed-member",
+          "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+          "exit": 1,
+          "observed_reason": "ValueError: Mamag.Runtime lib/net8.0/Mamag.Runtime.dll differs from the qualified build output"
+        },
+        {
+          "control": "wrong-symbol",
+          "archive": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+          "exit": 1,
+          "observed_reason": "ValueError: Mamag.Runtime lib/net8.0/Mamag.Runtime.pdb differs from the qualified build output"
+        },
+        {
+          "control": "dependency-metadata",
+          "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+          "exit": 1,
+          "observed_reason": "ValueError: Mamag.Runtime dependency closure differs"
+        },
+        {
+          "control": "unexpected-build-asset",
+          "archive": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+          "exit": 1,
+          "observed_reason": "ValueError: Mamag.Runtime archive members differ: unexpected ['buildTransitive/unexpected.targets'], missing []"
+        }
+      ]
+    },
+    "order": [
+      "Mamag.Language",
+      "Mamag.Runtime",
+      "Mamag.Language.Compiler",
+      "Mamag.Runtime.Hosting",
+      "Mamag.Runtime.Hosting.AspNetCore",
+      "Mamag.Runtime.Sqlite",
+      "Mamag.Language.Inference.Baize",
+      "Mamag.Language.Runtime",
+      "Mamag.Runtime.Agents",
+      "Mamag.Runtime.OpenTelemetry",
+      "Mamag.Runtime.Testing"
+    ]
+  },
+  "reproducibility": {
+    "independent_canonical_archive_matches": 22,
+    "cross_platform_byte_policy": "pending owner disposition"
+  },
+  "independent_review": {
+    "status": "OPEN",
+    "first_reviewed_candidate": "da0bd6447e3901c2a3a741e03cd06696631cb011",
+    "final_reviewed_candidate": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+    "basis": "Independent review and corrective review completed. Material durable retry scheduling, broader mutation qualification and historically exercised recovery behaviors remain open.",
+    "follow_up": {
+      "IR-01": "Closed in the read-only verifier scope. Exact hosted artifacts and five single-fault normal invocation controls verified.",
+      "IR-02": "Windows DELETE-sharing operator killed in the final native campaign. Broader campaigns and threshold disposition remain open.",
+      "IR-03": "Open, material. Accepted large delays can break durable failure scheduling or the timer wait.",
+      "IR-04": "Extended historical fixture passed four cells. Actual durable retries using the old policy and competing historical SQLite recovery remain open.",
+      "IR-05": "All 22 canonical artifacts reproduced in an independent clean build. The cross-platform equivalence policy remains open.",
+      "IR-06": "Directory-store filesystem and power-loss boundaries documented for deployers."
+    }
+  },
+  "gates": {
+    "G1": {
+      "status": "PASS",
+      "basis": "Sealed predecessor admitted, 106 entries rehashed; histories, refs and original tags verified."
+    },
+    "G2": {
+      "status": "OPEN",
+      "basis": "F-05b/SQLite scoped results retained. Q-05 remains scoped to the original preview risk acceptance. Material retry scheduling finding remains open."
+    },
+    "G3": {
+      "status": "OPEN",
+      "basis": "Genuine native campaigns and independent controls passed. Component thresholds and material survivor disposition remain open."
+    },
+    "G4": {
+      "status": "PARTIAL",
+      "basis": "Four historical recovery cells passed their executed cases. Durable workflow retries under a legacy policy and competing SQLite owners remain untested in those cells."
+    },
+    "G5": {
+      "status": "PASS",
+      "basis": "Exact source and consumer population checks, platform dependency closure."
+    },
+    "G6": {
+      "status": "OPEN",
+      "basis": "Local admission denied. Exact workstation behavior not demonstrated; hosted product scope recorded."
+    },
+    "G7": {
+      "status": "PARTIAL",
+      "basis": "Canonical independent builds and repeat packing matched. Acceptance of the recorded cross-platform artifact differences remains open."
+    },
+    "G8": {
+      "status": "PASS",
+      "basis": "Exact canonical release artifact closure and negative controls."
+    },
+    "G9": {
+      "status": "OPEN",
+      "first_reviewed_candidate": "da0bd6447e3901c2a3a741e03cd06696631cb011",
+      "final_reviewed_candidate": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+      "basis": "Independent review and corrective review completed. Material durable retry scheduling, broader mutation qualification and historically exercised recovery behaviors remain open.",
+      "follow_up": {
+        "IR-01": "Closed in the read-only verifier scope. Exact hosted artifacts and five single-fault normal invocation controls verified.",
+        "IR-02": "Windows DELETE-sharing operator killed in the final native campaign. Broader campaigns and threshold disposition remain open.",
+        "IR-03": "Open, material. Accepted large delays can break durable failure scheduling or the timer wait.",
+        "IR-04": "Extended historical fixture passed four cells. Actual durable retries using the old policy and competing historical SQLite recovery remain open.",
+        "IR-05": "All 22 canonical artifacts reproduced in an independent clean build. The cross-platform equivalence policy remains open.",
+        "IR-06": "Directory-store filesystem and power-loss boundaries documented for deployers."
+      }
+    },
+    "G10": {
+      "status": "PASS",
+      "basis": "Same canonical checkout, exact remote tip and preserved evidence; original ancestry and eight tags verified."
+    },
+    "G11": {
+      "status": "PASS",
+      "basis": "Historical publisher workflows disabled, read-only canonical verifier, no publication."
+    }
+  }
+}

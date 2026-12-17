@@ -1,0 +1,14 @@
+{
+  "status": "OPEN",
+  "first_reviewed_candidate": "da0bd6447e3901c2a3a741e03cd06696631cb011",
+  "final_reviewed_candidate": "cd2ae1b0de7ed925cb06c3f27ad7d8564fbd787a",
+  "basis": "Independent review and corrective review completed. Material durable retry scheduling, broader mutation qualification and historically exercised recovery behaviors remain open.",
+  "follow_up": {
+    "IR-01": "Closed in the read-only verifier scope. Exact hosted artifacts and five single-fault normal invocation controls verified.",
+    "IR-02": "Windows DELETE-sharing operator killed in the final native campaign. Broader campaigns and threshold disposition remain open.",
+    "IR-03": "Open, material. Accepted large delays can break durable failure scheduling or the timer wait.",
+    "IR-04": "Extended historical fixture passed four cells. Actual durable retries using the old policy and competing historical SQLite recovery remain open.",
+    "IR-05": "All 22 canonical artifacts reproduced in an independent clean build. The cross-platform equivalence policy remains open.",
+    "IR-06": "Directory-store filesystem and power-loss boundaries documented for deployers."
+  }
+}

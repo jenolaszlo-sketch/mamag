@@ -1,0 +1,10 @@
+{
+  "utc": {
+    "message": "The added or subtracted value results in an un-representable DateTime. (Parameter 't')",
+    "type": "System.ArgumentOutOfRangeException"
+  },
+  "timer": {
+    "message": "The value needs to translate in milliseconds to -1 (signifying an infinite timeout), 0, or a positive integer less than or equal to the maximum allowed timer duration. (Parameter 'delay')",
+    "type": "System.ArgumentOutOfRangeException"
+  }
+}

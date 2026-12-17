@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "repository": "jenolaszlo-sketch/mamag",
+  "commit": "da0bd6447e3901c2a3a741e03cd06696631cb011",
+  "run": 49376446808,
+  "attempt": 1,
+  "version": "0.1.0-preview.1",
+  "canonicalRunner": "ubuntu-26.04/linux-x64",
+  "publicationOrder": [
+    "Mamag.Language",
+    "Mamag.Runtime",
+    "Mamag.Language.Compiler",
+    "Mamag.Runtime.Hosting",
+    "Mamag.Runtime.Hosting.AspNetCore",
+    "Mamag.Runtime.Sqlite",
+    "Mamag.Language.Inference.Baize",
+    "Mamag.Language.Runtime",
+    "Mamag.Runtime.Agents",
+    "Mamag.Runtime.OpenTelemetry",
+    "Mamag.Runtime.Testing"
+  ],
+  "packages": {
+    "Mamag.Language": {
+      "package": {
+        "file": "Mamag.Language.0.1.0-preview.1.nupkg",
+        "bytes": 1310372,
+        "sha256": "370e92eeb4e5fd4ede0d178908b9c9625068a91559da3bd09bdc13aef3b3a40c",
+        "sha512": "44ae6a55afe889f3b99c0371c76eda554b2b6b2c396df114f34fab7badd630c418c25e1ba458d6dbc1c818f7cad35c5f9ae9af1c92e1f7316810dac91a388b2f"
+      },
+      "symbols": {
+        "file": "Mamag.Language.0.1.0-preview.1.snupkg",
+        "bytes": 195200,
+        "sha256": "0f784176493b02577320af8fbdd3a8661d40187dd2dce2a0055a7107f86485b3",
+        "sha512": "298b0fe38fc5bceffae16b4ad114640f98a17fe61f32c5577fe3c5e7475c899769aface2d29cf79200b3c98d9444a2203a8d947cb63455517436ac5cb5ba14a0"
+      },
+      "dependencies": {
+        "net10.0": {},
+        "net8.0": {}
+      },
+      "framework_references": {}
+    },
+    "Mamag.Language.Compiler": {
+      "package": {
+        "file": "Mamag.Language.Compiler.0.1.0-preview.1.nupkg",
+        "bytes": 655173,
+        "sha256": "25ecddaf1d7083d8c02a21345bf3a58aae1aa1b0d82130fa881e20a3a80b8540",
+        "sha512": "8249a2f2095c22de9c5ce8b7cb49884cdcd0086112b1cb4606fea720bc5767d6ee3994eb2fa97f52d0317b7c6eb329b94eb320865dd77e947ba5eaae0a41269f"
+      },
+      "symbols": {
+        "file": "Mamag.Language.Compiler.0.1.0-preview.1.snupkg",
+        "bytes": 154056,
+        "sha256": "ea0f7aabbaf88405752937460892297d75bf70f711c7954743c994f3821a9579",
+        "sha512": "66115a560e15b0f1b2c145d0f60ecbca568abb35ea6b0b944dc2f91a769312eddbf813ed6327f545edeca29b8e80faefa6e6cbe00f6aaac18c9f94f15888cb85"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Language": "0.1.0-preview.1"
+        },
+        "net8.0": {
+          "Mamag.Language": "0.1.0-preview.1"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Language.Inference.Baize": {
+      "package": {
+        "file": "Mamag.Language.Inference.Baize.0.1.0-preview.1.nupkg",
+        "bytes": 315465,
+        "sha256": "3285ebab59bb0ed60d88a618ce9607a7914a6f4aa3444a0988b44e21471f30ee",
+        "sha512": "8162e23d9a6ade7fe49c568144b04081b99c2c3efa9d315b36eb23791aa606a6aaae924e7b78f3a7471875e638d2a9ee5ad2a32301a1eee483f3f6a7fbe73400"
+      },
+      "symbols": {
+        "file": "Mamag.Language.Inference.Baize.0.1.0-preview.1.snupkg",
+        "bytes": 68206,
+        "sha256": "dc1b0b02b4935d6dd10906f64b285559f2e7afa0476fa2515fe0150efd85aac3",
+        "sha512": "ccd524f38afadc4fc6727947196f62aa2a40833057302b6219c28e0cd618d1428b734cbc37e3f9bb94e9fb3cd8d6088c76379451d8497382261d744f4b04cc0c"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Language.Compiler": "0.1.0-preview.1",
+          "Mamag.Language": "0.1.0-preview.1",
+          "Penghou.Baize": "0.3.0-preview.5",
+          "Penghou.Baize.Tools": "0.3.0-preview.5",
+          "Penghou.Nuwa": "1.0.0"
+        },
+        "net8.0": {
+          "Mamag.Language.Compiler": "0.1.0-preview.1",
+          "Mamag.Language": "0.1.0-preview.1",
+          "Penghou.Baize": "0.3.0-preview.5",
+          "Penghou.Baize.Tools": "0.3.0-preview.5",
+          "Penghou.Nuwa": "1.0.0"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Language.Runtime": {
+      "package": {
+        "file": "Mamag.Language.Runtime.0.1.0-preview.1.nupkg",
+        "bytes": 871673,
+        "sha256": "359c015cd2b7e73242f9ea0dc7395fb8c47312dfcd7e262ab6036ac079c6a79d",
+        "sha512": "673a97761f9a66736afeeb3c3e26906479280d9595cc5bcdb81ba469804efc2a0178b68577eec442fb773b04839d7bd1739d60bb1d371a16f76c93bf76ae8c03"
+      },
+      "symbols": {
+        "file": "Mamag.Language.Runtime.0.1.0-preview.1.snupkg",
+        "bytes": 154268,
+        "sha256": "29e6d310af3521c14928994006dbbdf96b2a5faa2c696f2f70aad0a950c79d3a",
+        "sha512": "be6d25da4f6b2a95e6292d8f6f14477762931b578604aa499aae13d869d9b6ac6f47ded639c5c8b24290ca70b797b80808403d9ed88bdc90368266235f5866c8"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Language.Compiler": "0.1.0-preview.1",
+          "Mamag.Language": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Data.Sqlite": "10.0.10",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.13"
+        },
+        "net8.0": {
+          "Mamag.Language.Compiler": "0.1.0-preview.1",
+          "Mamag.Language": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Data.Sqlite": "10.0.10",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.13"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime": {
+      "package": {
+        "file": "Mamag.Runtime.0.1.0-preview.1.nupkg",
+        "bytes": 2265029,
+        "sha256": "a90d05829f09d6690934d77aebf90d76a923d779b32ba8ccc37e1f248c118231",
+        "sha512": "2bbb440d27f41756d12068a135e3dc78a64b2073e128bcd635b97a4dd56d71d5ce2db3015ee4e98516990cbb8db52fec656907d0268d98a641cd9611517d68aa"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.0.1.0-preview.1.snupkg",
+        "bytes": 347686,
+        "sha256": "8d9472177a4d97bf0c0947b76d45b613e8e137b9fdf852a8a1537bc304085599",
+        "sha512": "4084d1a61140dee179539fd39d5854e9cf41dad0076d10fd1db9e4548e27ec3a6b3ede2b4b8bba2691806a04e4e00cc928bce29f24755f3ea8c93e65a28f9622"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.9",
+          "Penghou.Workflow.Abstractions": "[1.0.0]"
+        },
+        "net8.0": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.9",
+          "Penghou.Workflow.Abstractions": "[1.0.0]"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime.Agents": {
+      "package": {
+        "file": "Mamag.Runtime.Agents.0.1.0-preview.1.nupkg",
+        "bytes": 96260,
+        "sha256": "ef99f27a7ddb6cd254a3a99c2dd452344056e18bea52e635d403f01d684e53f5",
+        "sha512": "d71f0853ba720111df7f4b8373567f9a7192abd7dd83990384ea28d51a42c03316b479457ce51a1d75ac8c8a81f2eeb6268d18cf5eae09e293dbecffb4356229"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.Agents.0.1.0-preview.1.snupkg",
+        "bytes": 38433,
+        "sha256": "53005a6c65db7a57209dbef21904fe9e117fa5dbbce497b2823698fce1d89c9e",
+        "sha512": "3a2e8a16333d65b92bd91eb4f2e9ad1a2a5d5a260dbf4bfb1e98aebd81897d43b0e549c36310dcd1376782f4d4444b62deaf9d19e3b2e7ce88f7130a632ce381"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Agents.AI.Workflows": "1.17.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9"
+        },
+        "net8.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Agents.AI.Workflows": "1.17.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "System.Text.Json": "10.0.16"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime.Hosting": {
+      "package": {
+        "file": "Mamag.Runtime.Hosting.0.1.0-preview.1.nupkg",
+        "bytes": 84083,
+        "sha256": "67c5968bde2662e467c85b9ed96798b8810216548a61c4fcd891eb03e209a43d",
+        "sha512": "8c63b481bab81e9ff2940733e1b2a621bd61dcc995b11e5b0671d38a5c0f02bf1b74a6f55356b2bb0ff81e0041ed07d393e004296b38b92b332a2863a29d9422"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.Hosting.0.1.0-preview.1.snupkg",
+        "bytes": 36430,
+        "sha256": "46962c51527f4645da8763571abb0a5871a5e7aefe25333db8c58f5ba75c167b",
+        "sha512": "e250360c2bf228ef695c099cf5f9a4a1fa0db1eeb4a387f38700daad80184e7a38b172cc5bbd35ae52127ae60e09f46edf2241dfe638a123d3d7cc9e8792e386"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "Microsoft.Extensions.Hosting.Abstractions": "10.0.9",
+          "Microsoft.Extensions.Options": "10.0.9"
+        },
+        "net8.0": {
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "Microsoft.Extensions.Hosting.Abstractions": "10.0.9",
+          "Microsoft.Extensions.Options": "10.0.9"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime.Hosting.AspNetCore": {
+      "package": {
+        "file": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.nupkg",
+        "bytes": 46327,
+        "sha256": "ba087838f430c9c9bc293ba45152aaf21823cfc48ce549dad4a1ed5060bd5506",
+        "sha512": "a62e6120f9be82af37f9285aa66cbada1a98402c11fd95c30af1dc4db66e030df5a5a167ea8a5a2a6cbd2f8ae99883373e193466e78e7c058571fe6bc9b5d91f"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.Hosting.AspNetCore.0.1.0-preview.1.snupkg",
+        "bytes": 48228,
+        "sha256": "75a5138d6369cb23a879e0e2085cf202a8ded55a2cfe0466399e2505c9d2766a",
+        "sha512": "1a1d92fc89fcd3a1c5c4f5271302655e99510812aed3f5ebab899cc2f4f8c63d5cd264f254b8da243ab9864bc71476c01013bf521e33e7670f46f7c27ced7d1d"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime": "0.1.0-preview.1"
+        },
+        "net8.0": {
+          "Mamag.Runtime": "0.1.0-preview.1"
+        }
+      },
+      "framework_references": {
+        "net10.0": [
+          "Microsoft.AspNetCore.App"
+        ],
+        "net8.0": [
+          "Microsoft.AspNetCore.App"
+        ]
+      }
+    },
+    "Mamag.Runtime.OpenTelemetry": {
+      "package": {
+        "file": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.nupkg",
+        "bytes": 32283,
+        "sha256": "5c0318a9757a7f9f7ee87115c473fbf083088d6f72da2c2ecec927e2d2337732",
+        "sha512": "cfe3b7d9f34c4d8ecf9f6fd14e32539acc6da8f2c8b5910509e4cafcdcb16ffe03ad22d7f180c8092c852c481d3241889c40c25a646cb835440b3b6d9dd99084"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.OpenTelemetry.0.1.0-preview.1.snupkg",
+        "bytes": 31328,
+        "sha256": "a92b484acdfe93d6a7e7a98149814a13bfe2f23330af393ce132d5e8a2b08cad",
+        "sha512": "eb765226e206879de9f841d3e2095266c25ed5af9be266c8fb1cb95b85b30327b0c73d0a91cc1f2248f343456b3df27466c671e5e4476b67e1eb8f1985f662d2"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "OpenTelemetry.Extensions.Hosting": "1.17.0"
+        },
+        "net8.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "OpenTelemetry.Extensions.Hosting": "1.17.0"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime.Sqlite": {
+      "package": {
+        "file": "Mamag.Runtime.Sqlite.0.1.0-preview.1.nupkg",
+        "bytes": 2190763,
+        "sha256": "13de66c2730521d10fb47c1137c7ae05df8b4d27a88e08b4d537157b92a99b16",
+        "sha512": "8dbefa11ea55a8e8c45501246f442a17f04cf132aa871176cdb3ae2b51ca049dba9644395a3a8511fd46488ad14c1fc2f8b790cf1a8c4b6f46094297f1a15290"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.Sqlite.0.1.0-preview.1.snupkg",
+        "bytes": 298876,
+        "sha256": "c4db692d0670bffc48d00f756a2ca952aa8850161ae2d1a648a399b0d701d908",
+        "sha512": "4f1a8d1c1a34e4f06578f62d9aa316561a369928412e98adedf09e5f51ded1cb9aee91a20b879cbff10a69c66f8e7e0d9618ee4679e45c516cf8b9a75ef8a523"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Data.Sqlite": "10.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.12"
+        },
+        "net8.0": {
+          "Mamag.Runtime": "0.1.0-preview.1",
+          "Microsoft.Data.Sqlite": "10.0.10",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.9",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.12"
+        }
+      },
+      "framework_references": {}
+    },
+    "Mamag.Runtime.Testing": {
+      "package": {
+        "file": "Mamag.Runtime.Testing.0.1.0-preview.1.nupkg",
+        "bytes": 182531,
+        "sha256": "49929ff9e28c0953964339274fc6925e250b00d541c1c4ea81d1feb9ad4a48bb",
+        "sha512": "3191e1890ea1b1c59de4c3e1ff01f4df7cfd1acedf3671441af15237d054944fdf422b713ca026db0db1519732ca8827c96f34e9ea56f947326d77ef70f48e8e"
+      },
+      "symbols": {
+        "file": "Mamag.Runtime.Testing.0.1.0-preview.1.snupkg",
+        "bytes": 48340,
+        "sha256": "bdb554a14590578bd05762e7aede14edbc2cd1fc161ace2062b3d4b83a07ccae",
+        "sha512": "259512f8f75f7bf4cc246d487a880b488740285c36d107b5b546a5cc319c635aeef9b57289b958a6723a53984aebf9a3faccf96437dd2e6dbcff2645fa113d6d"
+      },
+      "dependencies": {
+        "net10.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1"
+        },
+        "net8.0": {
+          "Mamag.Runtime.Sqlite": "0.1.0-preview.1",
+          "Mamag.Runtime": "0.1.0-preview.1"
+        }
+      },
+      "framework_references": {}
+    }
+  },
+  "publicApiBaselines": {
+    "Mamag.Language/PublicAPI.Shipped.txt": "3c3b422dddb1efeb0fc5b228608fd8682452b2a9507d4031894bce3c4dedadbd",
+    "Mamag.Language/PublicAPI.Unshipped.txt": "50ab159de00f6dd0ff136a8fd52568d21c2df6661d202980674bfec5b1c803a3",
+    "Mamag.Language.Compiler/PublicAPI.Shipped.txt": "3c3b422dddb1efeb0fc5b228608fd8682452b2a9507d4031894bce3c4dedadbd",
+    "Mamag.Language.Compiler/PublicAPI.Unshipped.txt": "99fa1c6a934d1978f93907876ae672fc21ee208064a290478deb596141d0a722",
+    "Mamag.Language.Inference.Baize/PublicAPI.Shipped.txt": "3c3b422dddb1efeb0fc5b228608fd8682452b2a9507d4031894bce3c4dedadbd",
+    "Mamag.Language.Inference.Baize/PublicAPI.Unshipped.txt": "7e044578be79fe32ae988b6d96a9e75d8c172ef557f93bf7950c6ccb9eed8fad",
+    "Mamag.Language.Runtime/PublicAPI.Shipped.txt": "3c3b422dddb1efeb0fc5b228608fd8682452b2a9507d4031894bce3c4dedadbd",
+    "Mamag.Language.Runtime/PublicAPI.Unshipped.txt": "a3b9120b1d1aa3d10cee3001a8708bd11d475f8968b8bf31c9258e73f8e586ce",
+    "Mamag.Runtime/PublicAPI.Shipped.txt": "fd61cad8333f65cbcb7bb7bbd6943ade643cee3b7dc4caeec28d503d216c88ec",
+    "Mamag.Runtime/PublicAPI.Unshipped.txt": "e8eda593f62f2a141aaf0ecc4086eebd923ba87ff915976714beee24944611ed",
+    "Mamag.Runtime.Agents/PublicAPI.Shipped.txt": "d69ba2116370ebc8cf71a186b13184fb8a528a17fdf1283bcebe4a379009f3ee",
+    "Mamag.Runtime.Agents/PublicAPI.Unshipped.txt": "972ade62171911e5f2b9fcee12230730c4caf07aa21162f5611e5d7c17b39c6d",
+    "Mamag.Runtime.Hosting/PublicAPI.Shipped.txt": "784ceb0eae04a9b52f594e2fdfb6718db9140b1fba82182b93494820c970642a",
+    "Mamag.Runtime.Hosting/PublicAPI.Unshipped.txt": "7a590917a45e58f7979d10ff7d42cfd0fcb97dc829abead8048ddfd6c7ef237e",
+    "Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Shipped.txt": "6d1fa154f02c8664ebcf5558b5c459ccf603406832ef1fad51f5d5bc8c8032f0",
+    "Mamag.Runtime.Hosting.AspNetCore/PublicAPI.Unshipped.txt": "21d444754414af86b3d669e9ea73b41a57ece5a5d721ce7546c4fa73831b333a",
+    "Mamag.Runtime.OpenTelemetry/PublicAPI.Shipped.txt": "210ce623112fef5402e556157fb25e1f4fb5238cbc0194964580eb7fead72999",
+    "Mamag.Runtime.OpenTelemetry/PublicAPI.Unshipped.txt": "21d444754414af86b3d669e9ea73b41a57ece5a5d721ce7546c4fa73831b333a",
+    "Mamag.Runtime.Sqlite/PublicAPI.Shipped.txt": "4ae15b45d2adec7a22dc510d69a3e8e325b9151f771e729c9b78a7ab0a3ba0dc",
+    "Mamag.Runtime.Sqlite/PublicAPI.Unshipped.txt": "36fddfbc8832ed548e8bd5d3318f36df9a84cb8e1ebbf3b6c12a0997143c0646",
+    "Mamag.Runtime.Testing/PublicAPI.Shipped.txt": "5a8c7025c2f40ab1aa0bb5ea86c714050a1386a3f68c71be1f270a5409e1bb09",
+    "Mamag.Runtime.Testing/PublicAPI.Unshipped.txt": "861a9e33e0936a6ffcf1566ca6aba9ac82f20f53c2363dfbcedeee410ee45d8c"
+  }
+}

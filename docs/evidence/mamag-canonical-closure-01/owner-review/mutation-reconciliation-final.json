@@ -1,0 +1,3388 @@
+{
+  "runtime-retry": {
+    "baseline_canonical": {
+      "input": "D:\\a\\_temp\\mamag-mutation\\runtime-retry\\mutation-report.json",
+      "normalized": true,
+      "output": "D:\\a\\_temp\\mamag-mutation\\runtime-retry\\normalized.json",
+      "tool": "Stryker.NET",
+      "toolVersion": "4.2.0",
+      "population": {
+        "totalGenerated": 6099,
+        "killed": 6,
+        "survived": 1,
+        "excluded": 4924,
+        "noCoverage": 44,
+        "compileError": 1124,
+        "timedOut": 0
+      },
+      "denominator": 7,
+      "dkr": 0.857143,
+      "strictEffectiveness": 0.117647,
+      "nativeScore": 0.1,
+      "nativeScoreFormula": "Stryker.NET: Killed / TotalMutants",
+      "rawReportSha256": "C2FC473131AC454E7C9FAA0DC5F413404782F588206610BFC54E82D67E0171EF"
+    },
+    "successor_canonical": {
+      "input": "D:\\a\\_temp\\mamag-mutation\\runtime-retry\\mutation-report.json",
+      "normalized": true,
+      "output": "D:\\a\\_temp\\mamag-mutation\\runtime-retry\\normalized.json",
+      "tool": "Stryker.NET",
+      "toolVersion": "4.2.0",
+      "population": {
+        "totalGenerated": 6099,
+        "killed": 41,
+        "survived": 4,
+        "excluded": 4924,
+        "noCoverage": 6,
+        "compileError": 1124,
+        "timedOut": 0
+      },
+      "denominator": 45,
+      "dkr": 0.911111,
+      "strictEffectiveness": 0.803922,
+      "nativeScore": 0.67,
+      "nativeScoreFormula": "Stryker.NET: Killed / TotalMutants",
+      "rawReportSha256": "A21CD3AD777112AD2D8DDF3FA3A051DCA41C617B8ABEC90BF8E095EFE1A969A7"
+    },
+    "matched_executable_transitions": {
+      "Killed -> Killed": 6,
+      "NoCoverage -> Killed": 34,
+      "NoCoverage -> NoCoverage": 6,
+      "NoCoverage -> Survived": 4,
+      "Survived -> Killed": 1
+    },
+    "changed_status": [
+      {
+        "span": [
+          31,
+          9,
+          31,
+          54
+        ],
+        "operator": "Statement mutation",
+        "original": "ArgumentNullException.ThrowIfNull(exception);",
+        "replacement": ";",
+        "baseline": {
+          "id": "3343",
+          "status": "Survived",
+          "coveredBy": [
+            "e46ae068-f264-22c8-4ea0-f9b99a15c7ea"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "3343",
+          "status": "Killed",
+          "coveredBy": [
+            "8b856c81-3624-9e68-1f59-f850cb953552",
+            "e46ae068-f264-22c8-4ea0-f9b99a15c7ea"
+          ],
+          "killedBy": [
+            "8b856c81-3624-9e68-1f59-f850cb953552"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          33,
+          20,
+          33,
+          24
+        ],
+        "operator": "Boolean mutation",
+        "original": "true",
+        "replacement": "false",
+        "baseline": {
+          "id": "3346",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3346",
+          "status": "Killed",
+          "coveredBy": [
+            "8b856c81-3624-9e68-1f59-f850cb953552"
+          ],
+          "killedBy": [
+            "8b856c81-3624-9e68-1f59-f850cb953552"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          45,
+          13,
+          45,
+          28
+        ],
+        "operator": "Equality mutation",
+        "original": "MaxAttempts < 1",
+        "replacement": "MaxAttempts <= 1",
+        "baseline": {
+          "id": "3355",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3355",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          45,
+          13,
+          45,
+          28
+        ],
+        "operator": "Equality mutation",
+        "original": "MaxAttempts < 1",
+        "replacement": "MaxAttempts > 1",
+        "baseline": {
+          "id": "3354",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3354",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          45,
+          13,
+          45,
+          28
+        ],
+        "operator": "Negate expression",
+        "original": "MaxAttempts < 1",
+        "replacement": "!(MaxAttempts < 1)",
+        "baseline": {
+          "id": "3356",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3356",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          46,
+          13,
+          46,
+          72
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentOutOfRangeException(nameof(MaxAttempts));",
+        "replacement": ";",
+        "baseline": {
+          "id": "3357",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3357",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          47,
+          13,
+          47,
+          41
+        ],
+        "operator": "Equality mutation",
+        "original": "InitialDelay < TimeSpan.Zero",
+        "replacement": "InitialDelay <= TimeSpan.Zero",
+        "baseline": {
+          "id": "3359",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3359",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          47,
+          13,
+          47,
+          41
+        ],
+        "operator": "Equality mutation",
+        "original": "InitialDelay < TimeSpan.Zero",
+        "replacement": "InitialDelay > TimeSpan.Zero",
+        "baseline": {
+          "id": "3358",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3358",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          47,
+          13,
+          47,
+          41
+        ],
+        "operator": "Negate expression",
+        "original": "InitialDelay < TimeSpan.Zero",
+        "replacement": "!(InitialDelay < TimeSpan.Zero)",
+        "baseline": {
+          "id": "3360",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3360",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          48,
+          13,
+          48,
+          73
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentOutOfRangeException(nameof(InitialDelay));",
+        "replacement": ";",
+        "baseline": {
+          "id": "3361",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3361",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          49,
+          13,
+          49,
+          35
+        ],
+        "operator": "Equality mutation",
+        "original": "BackoffCoefficient < 1",
+        "replacement": "BackoffCoefficient <= 1",
+        "baseline": {
+          "id": "3365",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3365",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          49,
+          13,
+          49,
+          35
+        ],
+        "operator": "Equality mutation",
+        "original": "BackoffCoefficient < 1",
+        "replacement": "BackoffCoefficient > 1",
+        "baseline": {
+          "id": "3364",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3364",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          49,
+          13,
+          49,
+          71
+        ],
+        "operator": "Logical mutation",
+        "original": "BackoffCoefficient < 1 || double.IsNaN(BackoffCoefficient)",
+        "replacement": "BackoffCoefficient < 1 && double.IsNaN(BackoffCoefficient)",
+        "baseline": {
+          "id": "3362",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3362",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          49,
+          13,
+          49,
+          71
+        ],
+        "operator": "Negate expression",
+        "original": "BackoffCoefficient < 1 || double.IsNaN(BackoffCoefficient)",
+        "replacement": "!(BackoffCoefficient < 1 || double.IsNaN(BackoffCoefficient))",
+        "baseline": {
+          "id": "3363",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3363",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          50,
+          13,
+          50,
+          79
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentOutOfRangeException(nameof(BackoffCoefficient));",
+        "replacement": ";",
+        "baseline": {
+          "id": "3366",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3366",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          51,
+          13,
+          51,
+          41
+        ],
+        "operator": "Equality mutation",
+        "original": "MaximumDelay < TimeSpan.Zero",
+        "replacement": "MaximumDelay <= TimeSpan.Zero",
+        "baseline": {
+          "id": "3368",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3368",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          51,
+          13,
+          51,
+          41
+        ],
+        "operator": "Equality mutation",
+        "original": "MaximumDelay < TimeSpan.Zero",
+        "replacement": "MaximumDelay > TimeSpan.Zero",
+        "baseline": {
+          "id": "3367",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3367",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          51,
+          13,
+          51,
+          41
+        ],
+        "operator": "Negate expression",
+        "original": "MaximumDelay < TimeSpan.Zero",
+        "replacement": "!(MaximumDelay < TimeSpan.Zero)",
+        "baseline": {
+          "id": "3369",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3369",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          52,
+          13,
+          52,
+          73
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentOutOfRangeException(nameof(MaximumDelay));",
+        "replacement": ";",
+        "baseline": {
+          "id": "3370",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3370",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          13,
+          53,
+          69
+        ],
+        "operator": "Logical mutation",
+        "original": "JitterFactor is < 0 or > 1 || double.IsNaN(JitterFactor)",
+        "replacement": "JitterFactor is < 0 or > 1 && double.IsNaN(JitterFactor)",
+        "baseline": {
+          "id": "3371",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3371",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          13,
+          53,
+          69
+        ],
+        "operator": "Negate expression",
+        "original": "JitterFactor is < 0 or > 1 || double.IsNaN(JitterFactor)",
+        "replacement": "!(JitterFactor is < 0 or > 1 || double.IsNaN(JitterFactor))",
+        "baseline": {
+          "id": "3372",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3372",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          29,
+          53,
+          32
+        ],
+        "operator": "Equality mutation",
+        "original": "< 0",
+        "replacement": "<= 0",
+        "baseline": {
+          "id": "3376",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3376",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          29,
+          53,
+          32
+        ],
+        "operator": "Equality mutation",
+        "original": "< 0",
+        "replacement": "> 0",
+        "baseline": {
+          "id": "3375",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3375",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          29,
+          53,
+          39
+        ],
+        "operator": "Equality mutation",
+        "original": "< 0 or > 1",
+        "replacement": "not < 0 or > 1",
+        "baseline": {
+          "id": "3373",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3373",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          36,
+          53,
+          39
+        ],
+        "operator": "Equality mutation",
+        "original": "> 1",
+        "replacement": "< 1",
+        "baseline": {
+          "id": "3377",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3377",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          53,
+          36,
+          53,
+          39
+        ],
+        "operator": "Equality mutation",
+        "original": "> 1",
+        "replacement": ">= 1",
+        "baseline": {
+          "id": "3378",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3378",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          54,
+          13,
+          54,
+          73
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentOutOfRangeException(nameof(JitterFactor));",
+        "replacement": ";",
+        "baseline": {
+          "id": "3379",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3379",
+          "status": "Killed",
+          "coveredBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "killedBy": [
+            "b040e0c4-c31a-3bc7-acdd-6bbaa6d585ce"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          59,
+          21,
+          60,
+          73
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "InitialDelay.Ticks *\n            Math.Pow(BackoffCoefficient, Math.Max(0, failedAttempt - 1))",
+        "replacement": "InitialDelay.Ticks /\n            Math.Pow(BackoffCoefficient, Math.Max(0, failedAttempt - 1))",
+        "baseline": {
+          "id": "3381",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3381",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          60,
+          42,
+          60,
+          50
+        ],
+        "operator": "Linq method mutation (Max() to Min())",
+        "original": "Math.Max",
+        "replacement": "Math.Min",
+        "baseline": {
+          "id": "3382",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3382",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          60,
+          54,
+          60,
+          71
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "failedAttempt - 1",
+        "replacement": "failedAttempt + 1",
+        "baseline": {
+          "id": "3383",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3383",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          28,
+          61,
+          36
+        ],
+        "operator": "Linq method mutation (Min() to Max())",
+        "original": "Math.Min",
+        "replacement": "Math.Max",
+        "baseline": {
+          "id": "3384",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3384",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          63,
+          13,
+          63,
+          61
+        ],
+        "operator": "Logical mutation",
+        "original": "MaximumDelay is not null && delay > MaximumDelay",
+        "replacement": "MaximumDelay is not null || delay > MaximumDelay",
+        "baseline": {
+          "id": "3385",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3385",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          63,
+          13,
+          63,
+          61
+        ],
+        "operator": "Negate expression",
+        "original": "MaximumDelay is not null && delay > MaximumDelay",
+        "replacement": "!(MaximumDelay is not null && delay > MaximumDelay)",
+        "baseline": {
+          "id": "3386",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3386",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          63,
+          29,
+          63,
+          37
+        ],
+        "operator": "Equality mutation",
+        "original": "not null",
+        "replacement": "null",
+        "baseline": {
+          "id": "3387",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3387",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          63,
+          41,
+          63,
+          61
+        ],
+        "operator": "Equality mutation",
+        "original": "delay > MaximumDelay",
+        "replacement": "delay < MaximumDelay",
+        "baseline": {
+          "id": "3388",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3388",
+          "status": "Killed",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          63,
+          41,
+          63,
+          61
+        ],
+        "operator": "Equality mutation",
+        "original": "delay > MaximumDelay",
+        "replacement": "delay >= MaximumDelay",
+        "baseline": {
+          "id": "3389",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3389",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "equivalent at equality: the cap assigns the identical TimeSpan value"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Equality mutation",
+        "original": "JitterFactor > 0",
+        "replacement": "JitterFactor < 0",
+        "baseline": {
+          "id": "3390",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3390",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Equality mutation",
+        "original": "JitterFactor > 0",
+        "replacement": "JitterFactor >= 0",
+        "baseline": {
+          "id": "3391",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3391",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Negate expression",
+        "original": "JitterFactor > 0",
+        "replacement": "!(JitterFactor > 0)",
+        "baseline": {
+          "id": "3392",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3392",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      }
+    ],
+    "removed_or_rewritten": [],
+    "new_or_shifted": [],
+    "all_successor_undetected": [
+      {
+        "span": [
+          63,
+          41,
+          63,
+          61
+        ],
+        "operator": "Equality mutation",
+        "original": "delay > MaximumDelay",
+        "replacement": "delay >= MaximumDelay",
+        "baseline": {
+          "id": "3389",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3389",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "equivalent at equality: the cap assigns the identical TimeSpan value"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Equality mutation",
+        "original": "JitterFactor > 0",
+        "replacement": "JitterFactor < 0",
+        "baseline": {
+          "id": "3390",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3390",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Equality mutation",
+        "original": "JitterFactor > 0",
+        "replacement": "JitterFactor >= 0",
+        "baseline": {
+          "id": "3391",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3391",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          65,
+          13,
+          65,
+          29
+        ],
+        "operator": "Negate expression",
+        "original": "JitterFactor > 0",
+        "replacement": "!(JitterFactor > 0)",
+        "baseline": {
+          "id": "3392",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3392",
+          "status": "Survived",
+          "coveredBy": [
+            "e3e43854-a411-fd54-a8a4-bdf2129fc6c7"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          67,
+          26,
+          67,
+          77
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "(Random.Shared.NextDouble() * 2 - 1) * JitterFactor",
+        "replacement": "(Random.Shared.NextDouble() * 2 - 1) / JitterFactor",
+        "baseline": {
+          "id": "3394",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3394",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          67,
+          27,
+          67,
+          57
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "Random.Shared.NextDouble() * 2",
+        "replacement": "Random.Shared.NextDouble() / 2",
+        "baseline": {
+          "id": "3396",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3396",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          67,
+          27,
+          67,
+          61
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "Random.Shared.NextDouble() * 2 - 1",
+        "replacement": "Random.Shared.NextDouble() * 2 + 1",
+        "baseline": {
+          "id": "3395",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3395",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          68,
+          40,
+          68,
+          66
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "delay.Ticks * (1 + jitter)",
+        "replacement": "delay.Ticks / (1 + jitter)",
+        "baseline": {
+          "id": "3397",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3397",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          68,
+          55,
+          68,
+          65
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "1 + jitter",
+        "replacement": "1 - jitter",
+        "baseline": {
+          "id": "3398",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3398",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      },
+      {
+        "span": [
+          69,
+          40,
+          69,
+          48
+        ],
+        "operator": "Linq method mutation (Max() to Min())",
+        "original": "Math.Max",
+        "replacement": "Math.Min",
+        "baseline": {
+          "id": "3399",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "3399",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "jitter boundary or missing deterministic witness"
+      }
+    ],
+    "identity_method": "Exact operator, original bytes and replacement on unchanged source lines, with line offsets aligned."
+  },
+  "language-directory-store": {
+    "baseline_canonical": {
+      "input": "D:\\a\\_temp\\mamag-mutation\\language-directory-store\\mutation-report.json",
+      "normalized": true,
+      "output": "D:\\a\\_temp\\mamag-mutation\\language-directory-store\\normalized.json",
+      "tool": "Stryker.NET",
+      "toolVersion": "4.2.0",
+      "population": {
+        "totalGenerated": 4994,
+        "killed": 19,
+        "survived": 20,
+        "excluded": 4417,
+        "noCoverage": 28,
+        "compileError": 510,
+        "timedOut": 0
+      },
+      "denominator": 39,
+      "dkr": 0.487179,
+      "strictEffectiveness": 0.283582,
+      "nativeScore": 0.38,
+      "nativeScoreFormula": "Stryker.NET: Killed / TotalMutants",
+      "rawReportSha256": "A1E70428322C266A2D581FBF951A6641BF64C42B22F44C050F81F71B19BE724B"
+    },
+    "successor_canonical": {
+      "input": "D:\\a\\_temp\\mamag-mutation\\language-directory-store\\mutation-report.json",
+      "normalized": true,
+      "output": "D:\\a\\_temp\\mamag-mutation\\language-directory-store\\normalized.json",
+      "tool": "Stryker.NET",
+      "toolVersion": "4.2.0",
+      "population": {
+        "totalGenerated": 4995,
+        "killed": 33,
+        "survived": 27,
+        "excluded": 4417,
+        "noCoverage": 8,
+        "compileError": 510,
+        "timedOut": 0
+      },
+      "denominator": 60,
+      "dkr": 0.55,
+      "strictEffectiveness": 0.485294,
+      "nativeScore": 0.66,
+      "nativeScoreFormula": "Stryker.NET: Killed / TotalMutants",
+      "rawReportSha256": "31B84FC0079D668402BCA8D6E451D12D6F49E43A0B5E4283D4CD0C4E84170A92"
+    },
+    "matched_executable_transitions": {
+      "Killed -> Killed": 19,
+      "NoCoverage -> Killed": 12,
+      "NoCoverage -> NoCoverage": 8,
+      "NoCoverage -> Survived": 8,
+      "Survived -> Killed": 1,
+      "Survived -> Survived": 18
+    },
+    "changed_status": [
+      {
+        "span": [
+          43,
+          9,
+          43,
+          55
+        ],
+        "operator": "Statement mutation",
+        "original": "ArgumentNullException.ThrowIfNull(definition);",
+        "replacement": ";",
+        "baseline": {
+          "id": "223",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "223",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          50,
+          66,
+          50,
+          118
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "FuwenContracts.MaximumCanonicalPlanBytes + 1_048_576",
+        "replacement": "FuwenContracts.MaximumCanonicalPlanBytes - 1_048_576",
+        "baseline": {
+          "id": "225",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "225",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          50,
+          154,
+          50,
+          159
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "226",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "226",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          51,
+          16,
+          51,
+          105
+        ],
+        "operator": "Conditional (false) mutation",
+        "original": "bytes is null ? null : GroupedWorkflowDefinitionDocument.LoadVerified(fingerprint, bytes)",
+        "replacement": "(false?null :GroupedWorkflowDefinitionDocument.LoadVerified(fingerprint, bytes))",
+        "baseline": {
+          "id": "228",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "228",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          51,
+          16,
+          51,
+          105
+        ],
+        "operator": "Conditional (true) mutation",
+        "original": "bytes is null ? null : GroupedWorkflowDefinitionDocument.LoadVerified(fingerprint, bytes)",
+        "replacement": "(true?null :GroupedWorkflowDefinitionDocument.LoadVerified(fingerprint, bytes))",
+        "baseline": {
+          "id": "227",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "227",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          51,
+          25,
+          51,
+          29
+        ],
+        "operator": "Equality mutation",
+        "original": "null",
+        "replacement": "not null",
+        "baseline": {
+          "id": "229",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "229",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          13,
+          61,
+          76
+        ],
+        "operator": "Logical mutation",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64",
+        "replacement": "fingerprint is null && fingerprint.Length != prefix.Length + 64",
+        "baseline": {
+          "id": "238",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "238",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          61,
+          13,
+          61,
+          137
+        ],
+        "operator": "Logical mutation",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "replacement": "fingerprint is null || fingerprint.Length != prefix.Length + 64 && !fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "baseline": {
+          "id": "237",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "237",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          61,
+          13,
+          62,
+          87
+        ],
+        "operator": "Logical mutation",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)\n            || fingerprint.AsSpan(prefix.Length).ContainsAnyExcept(\"0123456789abcdef\")",
+        "replacement": "fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)\n            && fingerprint.AsSpan(prefix.Length).ContainsAnyExcept(\"0123456789abcdef\")",
+        "baseline": {
+          "id": "235",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "235",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          13,
+          62,
+          87
+        ],
+        "operator": "Negate expression",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)\n            || fingerprint.AsSpan(prefix.Length).ContainsAnyExcept(\"0123456789abcdef\")",
+        "replacement": "!(fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)\n            || fingerprint.AsSpan(prefix.Length).ContainsAnyExcept(\"0123456789abcdef\"))",
+        "baseline": {
+          "id": "236",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "236",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          28,
+          61,
+          32
+        ],
+        "operator": "Equality mutation",
+        "original": "null",
+        "replacement": "not null",
+        "baseline": {
+          "id": "239",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "239",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          36,
+          61,
+          76
+        ],
+        "operator": "Equality mutation",
+        "original": "fingerprint.Length != prefix.Length + 64",
+        "replacement": "fingerprint.Length == prefix.Length + 64",
+        "baseline": {
+          "id": "240",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "240",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          58,
+          61,
+          76
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "prefix.Length + 64",
+        "replacement": "prefix.Length - 64",
+        "baseline": {
+          "id": "241",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "241",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          61,
+          80,
+          61,
+          137
+        ],
+        "operator": "LogicalNotExpression to un-LogicalNotExpression mutation",
+        "original": "!fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "replacement": "fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "baseline": {
+          "id": "242",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "242",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          62,
+          68,
+          62,
+          86
+        ],
+        "operator": "String mutation",
+        "original": "\"0123456789abcdef\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "243",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "243",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          62,
+          89,
+          62,
+          181
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new ArgumentException(\"Invalid grouped definition fingerprint.\", nameof(fingerprint));",
+        "replacement": ";",
+        "baseline": {
+          "id": "244",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "244",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "killedBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          62,
+          117,
+          62,
+          158
+        ],
+        "operator": "String mutation",
+        "original": "\"Invalid grouped definition fingerprint.\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "245",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "245",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          63,
+          40,
+          63,
+          48
+        ],
+        "operator": "String mutation",
+        "original": "\"group-\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "246",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "246",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          63,
+          72,
+          63,
+          79
+        ],
+        "operator": "String mutation",
+        "original": "\".json\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "247",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "247",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          91,
+          17,
+          91,
+          76
+        ],
+        "operator": "Logical mutation",
+        "original": "existing is null || !existing.AsSpan().SequenceEqual(bytes)",
+        "replacement": "existing is null && !existing.AsSpan().SequenceEqual(bytes)",
+        "baseline": {
+          "id": "273",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "274",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          92,
+          17,
+          92,
+          87
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new WorkflowDefinitionConflictException(Path.GetFileName(path));",
+        "replacement": ";",
+        "baseline": {
+          "id": "277",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "278",
+          "status": "Killed",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae"
+          ],
+          "killedBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae"
+          ],
+          "statusReason": null
+        }
+      }
+    ],
+    "removed_or_rewritten": [
+      {
+        "span": [
+          66,
+          5,
+          77,
+          6
+        ],
+        "operator": "Block removal mutation",
+        "original": "{\n        cancellationToken.ThrowIfCancellationRequested();\n        try\n        {\n            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read, 4096, useAsync: true);\n            if (stream.Length > maximum) throw new WorkflowDefinitionIntegrityException(\"Stored definition exceeds its byte budget.\");\n            var bytes = new byte[checked((int)stream.Length)];\n            await stream.ReadExactlyAsync(bytes, cancellationToken).ConfigureAwait(false);\n            return bytes;\n        }\n        catch (FileNotFoundException) { return null; }\n    }",
+        "replacement": "{}",
+        "baseline": {
+          "id": "248",
+          "status": "Ignored",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": "Removed by block already covered filter"
+        },
+        "successor": null
+      },
+      {
+        "span": [
+          69,
+          9,
+          75,
+          10
+        ],
+        "operator": "Block removal mutation",
+        "original": "{\n            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read, 4096, useAsync: true);\n            if (stream.Length > maximum) throw new WorkflowDefinitionIntegrityException(\"Stored definition exceeds its byte budget.\");\n            var bytes = new byte[checked((int)stream.Length)];\n            await stream.ReadExactlyAsync(bytes, cancellationToken).ConfigureAwait(false);\n            return bytes;\n        }",
+        "replacement": "{}",
+        "baseline": {
+          "id": "250",
+          "status": "Ignored",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": "Removed by block already covered filter"
+        },
+        "successor": null
+      },
+      {
+        "span": [
+          70,
+          123,
+          70,
+          127
+        ],
+        "operator": "Boolean mutation",
+        "original": "true",
+        "replacement": "false",
+        "baseline": {
+          "id": "251",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": null
+      }
+    ],
+    "new_or_shifted": [
+      {
+        "span": [
+          66,
+          5,
+          78,
+          6
+        ],
+        "operator": "Block removal mutation",
+        "original": "{\n        cancellationToken.ThrowIfCancellationRequested();\n        try\n        {\n            // A Windows no-replace publisher can hold delete access while discovering the existing file.\n            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete, 4096, useAsync: true);\n            if (stream.Length > maximum) throw new WorkflowDefinitionIntegrityException(\"Stored definition exceeds its byte budget.\");\n            var bytes = new byte[checked((int)stream.Length)];\n            await stream.ReadExactlyAsync(bytes, cancellationToken).ConfigureAwait(false);\n            return bytes;\n        }\n        catch (FileNotFoundException) { return null; }\n    }",
+        "replacement": "{}",
+        "baseline": null,
+        "successor": {
+          "id": "248",
+          "status": "Ignored",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": "Removed by block already covered filter"
+        }
+      },
+      {
+        "span": [
+          69,
+          9,
+          76,
+          10
+        ],
+        "operator": "Block removal mutation",
+        "original": "{\n            // A Windows no-replace publisher can hold delete access while discovering the existing file.\n            await using var stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read | FileShare.Delete, 4096, useAsync: true);\n            if (stream.Length > maximum) throw new WorkflowDefinitionIntegrityException(\"Stored definition exceeds its byte budget.\");\n            var bytes = new byte[checked((int)stream.Length)];\n            await stream.ReadExactlyAsync(bytes, cancellationToken).ConfigureAwait(false);\n            return bytes;\n        }",
+        "replacement": "{}",
+        "baseline": null,
+        "successor": {
+          "id": "250",
+          "status": "Ignored",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": "Removed by block already covered filter"
+        }
+      },
+      {
+        "span": [
+          71,
+          91,
+          71,
+          124
+        ],
+        "operator": "Bitwise mutation",
+        "original": "FileShare.Read | FileShare.Delete",
+        "replacement": "FileShare.Read & FileShare.Delete",
+        "baseline": null,
+        "successor": {
+          "id": "251",
+          "status": "Killed",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "statusReason": null
+        }
+      },
+      {
+        "span": [
+          71,
+          142,
+          71,
+          146
+        ],
+        "operator": "Boolean mutation",
+        "original": "true",
+        "replacement": "false",
+        "baseline": null,
+        "successor": {
+          "id": "252",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      }
+    ],
+    "all_successor_undetected": [
+      {
+        "span": [
+          23,
+          9,
+          23,
+          62
+        ],
+        "operator": "Statement mutation",
+        "original": "ArgumentException.ThrowIfNullOrWhiteSpace(directory);",
+        "replacement": ";",
+        "baseline": {
+          "id": "213",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "213",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "construction or input-validation boundary"
+      },
+      {
+        "span": [
+          25,
+          9,
+          25,
+          51
+        ],
+        "operator": "Statement mutation",
+        "original": "Directory.CreateDirectory(this.directory);",
+        "replacement": ";",
+        "baseline": {
+          "id": "214",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "214",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "construction or input-validation boundary"
+      },
+      {
+        "span": [
+          30,
+          9,
+          30,
+          55
+        ],
+        "operator": "Statement mutation",
+        "original": "ArgumentNullException.ThrowIfNull(definition);",
+        "replacement": ";",
+        "baseline": {
+          "id": "216",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "216",
+          "status": "Survived",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "construction or input-validation boundary"
+      },
+      {
+        "span": [
+          37,
+          150,
+          37,
+          155
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "218",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "218",
+          "status": "Survived",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          43,
+          9,
+          43,
+          55
+        ],
+        "operator": "Statement mutation",
+        "original": "ArgumentNullException.ThrowIfNull(definition);",
+        "replacement": ";",
+        "baseline": {
+          "id": "223",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "223",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          50,
+          66,
+          50,
+          118
+        ],
+        "operator": "Arithmetic mutation",
+        "original": "FuwenContracts.MaximumCanonicalPlanBytes + 1_048_576",
+        "replacement": "FuwenContracts.MaximumCanonicalPlanBytes - 1_048_576",
+        "baseline": {
+          "id": "225",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "225",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          50,
+          154,
+          50,
+          159
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "226",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "226",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          55,
+          9,
+          55,
+          72
+        ],
+        "operator": "Statement mutation",
+        "original": "WorkflowPlanIdentity.ValidateExecutionFingerprint(fingerprint);",
+        "replacement": ";",
+        "baseline": {
+          "id": "231",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "231",
+          "status": "Survived",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          56,
+          40,
+          56,
+          47
+        ],
+        "operator": "String mutation",
+        "original": "\"plan-\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "232",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "232",
+          "status": "Survived",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          56,
+          71,
+          56,
+          78
+        ],
+        "operator": "String mutation",
+        "original": "\".json\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "233",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "233",
+          "status": "Survived",
+          "coveredBy": [
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          61,
+          13,
+          61,
+          76
+        ],
+        "operator": "Logical mutation",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64",
+        "replacement": "fingerprint is null && fingerprint.Length != prefix.Length + 64",
+        "baseline": {
+          "id": "238",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "238",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          61,
+          13,
+          61,
+          137
+        ],
+        "operator": "Logical mutation",
+        "original": "fingerprint is null || fingerprint.Length != prefix.Length + 64 || !fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "replacement": "fingerprint is null || fingerprint.Length != prefix.Length + 64 && !fingerprint.StartsWith(prefix, StringComparison.Ordinal)",
+        "baseline": {
+          "id": "237",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "237",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          62,
+          117,
+          62,
+          158
+        ],
+        "operator": "String mutation",
+        "original": "\"Invalid grouped definition fingerprint.\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "245",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "245",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          63,
+          40,
+          63,
+          48
+        ],
+        "operator": "String mutation",
+        "original": "\"group-\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "246",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "246",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          63,
+          72,
+          63,
+          79
+        ],
+        "operator": "String mutation",
+        "original": "\".json\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "247",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "247",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "content verification, lookup or key-projection boundary"
+      },
+      {
+        "span": [
+          67,
+          9,
+          67,
+          58
+        ],
+        "operator": "Statement mutation",
+        "original": "cancellationToken.ThrowIfCancellationRequested();",
+        "replacement": ";",
+        "baseline": {
+          "id": "249",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "249",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          71,
+          142,
+          71,
+          146
+        ],
+        "operator": "Boolean mutation",
+        "original": "true",
+        "replacement": "false",
+        "baseline": null,
+        "successor": {
+          "id": "252",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          72,
+          42,
+          72,
+          135
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new WorkflowDefinitionIntegrityException(\"Stored definition exceeds its byte budget.\");",
+        "replacement": ";",
+        "baseline": {
+          "id": "255",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "256",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          72,
+          89,
+          72,
+          133
+        ],
+        "operator": "String mutation",
+        "original": "\"Stored definition exceeds its byte budget.\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "256",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "257",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          73,
+          34,
+          73,
+          61
+        ],
+        "operator": "Remove checked expression",
+        "original": "checked((int)stream.Length)",
+        "replacement": "(int)stream.Length",
+        "baseline": {
+          "id": "257",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "258",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "potentially redundant under the size guard; equivalence unproven"
+      },
+      {
+        "span": [
+          74,
+          84,
+          74,
+          89
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "259",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "260",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          77,
+          39,
+          77,
+          55
+        ],
+        "operator": "Block removal mutation",
+        "original": "{ return null; }",
+        "replacement": "{}",
+        "baseline": {
+          "id": "260",
+          "status": "Survived",
+          "coveredBy": [
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "261",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          81,
+          9,
+          81,
+          58
+        ],
+        "operator": "Statement mutation",
+        "original": "cancellationToken.ThrowIfCancellationRequested();",
+        "replacement": ";",
+        "baseline": {
+          "id": "262",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "263",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a",
+            "bc465c95-3cba-87e2-a503-68658764dde0"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          82,
+          29,
+          82,
+          32
+        ],
+        "operator": "String mutation",
+        "original": "\".\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "264",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "265",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          82,
+          59,
+          82,
+          62
+        ],
+        "operator": "String mutation",
+        "original": "\"N\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "265",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "266",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          82,
+          66,
+          82,
+          72
+        ],
+        "operator": "String mutation",
+        "original": "\".tmp\"",
+        "replacement": "\"\"",
+        "baseline": {
+          "id": "266",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "267",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          85,
+          92,
+          85,
+          97
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "269",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "270",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          86,
+          13,
+          86,
+          62
+        ],
+        "operator": "Statement mutation",
+        "original": "cancellationToken.ThrowIfCancellationRequested();",
+        "replacement": ";",
+        "baseline": {
+          "id": "270",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "271",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          90,
+          103,
+          90,
+          108
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "272",
+          "status": "Survived",
+          "coveredBy": [
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "successor": {
+          "id": "273",
+          "status": "Survived",
+          "coveredBy": [
+            "03ca65fd-ad90-fb39-d8e1-67d38bec461d",
+            "57fdadbe-9c14-6443-fc2c-192e8786fdae",
+            "342ae4d3-0717-dd18-1f2b-d2755b76cddf",
+            "a8937603-bc59-3f2c-c6de-c9e518b1a82a"
+          ],
+          "killedBy": [],
+          "statusReason": null
+        },
+        "classification": "read, write, retirement or conflict behavior witness"
+      },
+      {
+        "span": [
+          115,
+          13,
+          115,
+          50
+        ],
+        "operator": "Equality mutation",
+        "original": "CreateUnixHardLink(staged, path) == 0",
+        "replacement": "CreateUnixHardLink(staged, path) != 0",
+        "baseline": {
+          "id": "290",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "291",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      },
+      {
+        "span": [
+          116,
+          20,
+          116,
+          24
+        ],
+        "operator": "Boolean mutation",
+        "original": "true",
+        "replacement": "false",
+        "baseline": {
+          "id": "291",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "292",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      },
+      {
+        "span": [
+          120,
+          13,
+          120,
+          35
+        ],
+        "operator": "Equality mutation",
+        "original": "error == alreadyExists",
+        "replacement": "error != alreadyExists",
+        "baseline": {
+          "id": "292",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "293",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      },
+      {
+        "span": [
+          121,
+          20,
+          121,
+          25
+        ],
+        "operator": "Boolean mutation",
+        "original": "false",
+        "replacement": "true",
+        "baseline": {
+          "id": "293",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "294",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      },
+      {
+        "span": [
+          124,
+          9,
+          124,
+          126
+        ],
+        "operator": "Statement mutation",
+        "original": "throw new IOException($\"Could not atomically publish definition '{Path.GetFileName(path)}': {cause.Message}\", cause);",
+        "replacement": ";",
+        "baseline": {
+          "id": "294",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "295",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      },
+      {
+        "span": [
+          124,
+          31,
+          124,
+          117
+        ],
+        "operator": "String mutation",
+        "original": "$\"Could not atomically publish definition '{Path.GetFileName(path)}': {cause.Message}\"",
+        "replacement": "$\"\"",
+        "baseline": {
+          "id": "295",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "successor": {
+          "id": "296",
+          "status": "NoCoverage",
+          "coveredBy": [],
+          "killedBy": [],
+          "statusReason": "Not covered by any test."
+        },
+        "classification": "Unix-only publication contract outside Windows native coverage"
+      }
+    ],
+    "identity_method": "Exact operator, original bytes and replacement on unchanged source lines, with line offsets aligned."
+  }
+}
